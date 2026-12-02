@@ -1,0 +1,18 @@
+{
+  "model": "qwen2.5:3b",
+  "ollama_endpoint": "http://127.0.0.1:11434/api/chat",
+  "params": {
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "num_predict": 220,
+    "num_ctx": 4096
+  },
+  "repeats": 2,
+  "source_stockfish_json": "C:\\Users\\mouad\\Documents\\ChatGPT\\Chess pfa\\TEST_14_PYTHON_VERIFIE_FACTS\\01_FACTS_VERIFIES.json",
+  "started_local": "2026-11-27 01:23:09",
+  "planned": 40,
+  "completed_before_run": 0,
+  "completed_total": 40,
+  "completed_this_run": 40,
+  "finished_local": "2026-11-27 01:25:50"
+}

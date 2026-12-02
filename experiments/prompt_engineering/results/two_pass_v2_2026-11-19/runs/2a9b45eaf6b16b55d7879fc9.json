@@ -1,0 +1,31 @@
+{
+  "scenario": "S02",
+  "configuration": "A",
+  "provider": "ollama",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "191317ea50a8216c3710ce928f3654e987563a04b1dd402a8fe752f2a815fc25",
+  "requested_model": "qwen3:0.6b",
+  "id": "2a9b45eaf6b16b55d7879fc9",
+  "started_utc": "2026-11-19T19:26:00.414357+00:00",
+  "category": "move",
+  "examples": [],
+  "context_hash": "4eda9e410286607c257ff8c6da94b525f77ba5d7f15083b03508b3faf161e92d",
+  "parameters": {
+    "options": {
+      "temperature": 0.3,
+      "num_predict": 2048,
+      "num_ctx": 8192
+    },
+    "think": false
+  },
+  "model": null,
+  "answer": null,
+  "raw_answer": null,
+  "usage": null,
+  "status": "api_error",
+  "error": "ConnectError",
+  "automatic_flags": [],
+  "provider_called": "ollama",
+  "latency_ms": 2052
+}

@@ -1,0 +1,548 @@
+{
+  "question": "Pourquoi h3 est-il intéressant dans cette position ?",
+  "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+  "drafts": [
+    {
+      "response": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-b0b8cd71-7ac8-4921-9411-4471de131b69",
+            "function": {
+              "name": "get_position_context",
+              "arguments": "{\"reference\":\"current\"}"
+            }
+          }
+        ]
+      },
+      "repair": null,
+      "evidence": {
+        "analyses_stockfish": {},
+        "faits_python": {},
+        "hypotheses": {}
+      }
+    },
+    {
+      "response": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "index": 0,
+            "id": "call-e855e759-6b65-4557-b473-0c84f7a4bf2a",
+            "function": {
+              "name": "analyze_position",
+              "arguments": "{\"reference\":\"current\",\"count\":3}"
+            }
+          }
+        ]
+      },
+      "repair": null,
+      "evidence": {
+        "analyses_stockfish": {},
+        "faits_python": {
+          "e1": {
+            "kind": "observation",
+            "text": "Le pion e4 des Blancs est sans défense directe et attaqué depuis f6. C’est une cible à surveiller. La possibilité d’une prise dépend du trait et des réponses.",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5"
+          },
+          "e2": {
+            "kind": "observation",
+            "text": "Le contrôle des pions des Noirs ne révèle ni pion isolé ni pion attaqué sans défense directe. Ce contrôle limité ne suffit pas à exclure une faiblesse tactique.",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5"
+          },
+          "e3": {
+            "kind": "observation",
+            "text": "Pour les Blancs, je n’ai pas établi de cible centrale immédiate à partir des pions. Comparez l’activité des pièces avant de choisir un plan plus précis.",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5"
+          },
+          "e4": {
+            "kind": "observation",
+            "text": "Pour les Noirs, je n’ai pas établi de cible centrale immédiate à partir des pions. Comparez l’activité des pièces avant de choisir un plan plus précis.",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5"
+          }
+        },
+        "hypotheses": {}
+      }
+    },
+    {
+      "response": {
+        "role": "assistant",
+        "content": "Dans la position actuelle (FEN : `r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5`), le coup **h3** (h2‑h3) peut être envisagé pour plusieurs raisons stratégiques et tactiques. Voici une analyse structurée :\n\n### 1. Sécuriser le roi et préparer le roque roque\n- Le roi blanc se trouve encore sur **e1**. Jouer h3 prépare le roque sur la case **g1** (roque long) ou du moins ouvre la file **h** pour le tour tout en renforçant la case **g3**.\n- Dans la configuration actuelle, le pion h2 n’a pas encore avancé ; h3 peut servir de « protection » avant de roquer, en évitant que le pion h ne soit poussé plus tard et ne laisse le roi exposé.\n\n### 2. Contester la case **g4** et limiter les idées noires de fou\n- Après **Nh4** (cavalier sur h4), les Noirs ont joué **Be7**. Le fou noir sur e7 surveille la case **g4** et peut soutenir des attaques contre le roi blanc (par exemple via **Qg4** ou des coups de fou comme **Bg4**).\n- En avançant **h3**, on ferme la diagonale **h3‑g4‑f5**, rendant plus difficile l’arrivée d’un fou noir sur g4 ou la pression sur le pion e4. Cela limite également les motifs de **Bh6** ou de **Qh5** qui cherchent à exploiter le flanc roi.\n\n### 3. Préparer **g4** et contrôler le centre\n- Le coup h3 prépare souvent **g4** (pion g2‑g4), qui attaque le fou sur e7 et contrôle les cases **f5** et **h5**. Dans la position actuelle, un futur **g4** pourrait affaiblir le roi noir (s’il a roqué sur le côté dame) et ouvrir des lignes pour les pièces blanches.\n- Cela peut aussi soutenir une avancée du cavalier vers **f5** ou **g6**, selon la suite de la partie.\n\n### 4. Éviter les tactiques tactiques immédiates\n- Vérifier les attaques directes : le coup h3 ne crée pas de menace tactique immédiate (prise, échec, etc.). C’est un coup « prophylactique » qui vise à améliorer la structure des pions et la sécurité du roi avant d’engager une attaque plus agressive.\n- Les analyses Stockfish montrent que les lignes les plus fortes pour Blancs (ex. 5. Nf5, 5. d3, 5. Nc3) ne dépendent pas de h3 ; elles visent à exploiter le fou noir sur e7 ou le cavalier sur f6. Cependant, h3 peut être joué **avant** ou **après** ces coups pour consolider les acquis.\n\n### 5. Exemple de déroulement typique\n1. **h3** – prépare le roque et ferme la diagonale g4.  \n2. **g4** – attaque le fou sur e7, contrôle f5/h5.  \n3. **Fg5** ou **Nf5** – selon la réponse noire, on peut exercer une pression sur le centre et le roi adverse.  \n\n### En résumé\n- **h3** est intéressant car il **sécurise le roi**, **prépara le roque**, **ferme la diagonale g4** et **permet par la suite des avancées comme g4** pour exercer une pression sur le flanc roi adverse.  \n- C’est un coup **prophylactique** et positionnel, qui s’inscrit dans une stratégie de développement harmonieux plutôt que dans une tactique immédiate.\n\nSi vous souhaitez approfondir une variante précise (par exemple après **h3** suivi de **g4**, ou comparer avec d’autres coups comme **d3** ou **Nc3**), n’hésitez pas à le demander !",
+        "refusal": null,
+        "reasoning": null
+      },
+      "repair": null,
+      "evidence": {
+        "analyses_stockfish": {
+          "e5": {
+            "kind": "engine",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+            "side_to_move": "Blancs",
+            "line": [
+              {
+                "san": "Nf5",
+                "uci": "h4f5",
+                "number": 5,
+                "white": true
+              },
+              {
+                "san": "Bf8",
+                "uci": "e7f8",
+                "number": 5,
+                "white": false
+              },
+              {
+                "san": "Bg2",
+                "uci": "f1g2",
+                "number": 6,
+                "white": true
+              },
+              {
+                "san": "Nxe4",
+                "uci": "f6e4",
+                "number": 6,
+                "white": false
+              },
+              {
+                "san": "Qg4",
+                "uci": "d1g4",
+                "number": 7,
+                "white": true
+              },
+              {
+                "san": "g6",
+                "uci": "g7g6",
+                "number": 7,
+                "white": false
+              }
+            ],
+            "san": "5. Nf5 5… Bf8 6. Bg2 6… Nxe4 7. Qg4 7… g6",
+            "events": [
+              "Après Nf5, la pièce déplacée attaque fou en e7, pion en g7.",
+              "Nxe4 capture une pièce (pion) en e4.",
+              "Après Nxe4, la pièce déplacée attaque pion en d2, pion en f2, pion en g3.",
+              "Après Qg4, la pièce déplacée attaque cavalier en e4, pion en g7.",
+              "Après g6, la pièce déplacée attaque cavalier en f5.",
+              "g6 avance le pion de g7 à g6. Depuis g6, ce pion contrôle f5, h5.",
+              "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation."
+            ],
+            "scope": "all_legal_moves",
+            "roots": [],
+            "depth": 15,
+            "score_white": {
+              "cp": -121,
+              "mate": null,
+              "winner": null
+            },
+            "score_statement": "Évaluation · -1,21 (point de vue des Blancs, profondeur 15).",
+            "rank": 1,
+            "hypothesis": null
+          },
+          "e6": {
+            "kind": "engine",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+            "side_to_move": "Blancs",
+            "line": [
+              {
+                "san": "d3",
+                "uci": "d2d3",
+                "number": 5,
+                "white": true
+              },
+              {
+                "san": "d5",
+                "uci": "d7d5",
+                "number": 5,
+                "white": false
+              },
+              {
+                "san": "exd5",
+                "uci": "e4d5",
+                "number": 6,
+                "white": true
+              },
+              {
+                "san": "Nxd5",
+                "uci": "f6d5",
+                "number": 6,
+                "white": false
+              },
+              {
+                "san": "Nf3",
+                "uci": "h4f3",
+                "number": 7,
+                "white": true
+              },
+              {
+                "san": "Bg4",
+                "uci": "c8g4",
+                "number": 7,
+                "white": false
+              }
+            ],
+            "san": "5. d3 5… d5 6. exd5 6… Nxd5 7. Nf3 7… Bg4",
+            "events": [
+              "d3 avance le pion de d2 à d3. Depuis d3, ce pion contrôle c4, e4.",
+              "Après d5, la pièce déplacée attaque pion en e4.",
+              "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+              "exd5 capture une pièce (pion) en d5.",
+              "Après exd5, la pièce déplacée attaque cavalier en c6.",
+              "Nxd5 capture une pièce (pion) en d5.",
+              "Après Nf3, la pièce déplacée attaque pion en e5.",
+              "Après Bg4, la pièce déplacée attaque cavalier en f3."
+            ],
+            "scope": "all_legal_moves",
+            "roots": [],
+            "depth": 15,
+            "score_white": {
+              "cp": -145,
+              "mate": null,
+              "winner": null
+            },
+            "score_statement": "Évaluation · -1,45 (point de vue des Blancs, profondeur 15).",
+            "rank": 2,
+            "hypothesis": null
+          },
+          "e7": {
+            "kind": "engine",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+            "side_to_move": "Blancs",
+            "line": [
+              {
+                "san": "Nc3",
+                "uci": "b1c3",
+                "number": 5,
+                "white": true
+              },
+              {
+                "san": "d5",
+                "uci": "d7d5",
+                "number": 5,
+                "white": false
+              },
+              {
+                "san": "exd5",
+                "uci": "e4d5",
+                "number": 6,
+                "white": true
+              },
+              {
+                "san": "Nxd5",
+                "uci": "f6d5",
+                "number": 6,
+                "white": false
+              },
+              {
+                "san": "Bg2",
+                "uci": "f1g2",
+                "number": 7,
+                "white": true
+              },
+              {
+                "san": "Nxc3",
+                "uci": "d5c3",
+                "number": 7,
+                "white": false
+              }
+            ],
+            "san": "5. Nc3 5… d5 6. exd5 6… Nxd5 7. Bg2 7… Nxc3",
+            "events": [
+              "Après d5, la pièce déplacée attaque pion en e4.",
+              "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+              "exd5 capture une pièce (pion) en d5.",
+              "Après exd5, la pièce déplacée attaque cavalier en c6.",
+              "Nxd5 capture une pièce (pion) en d5.",
+              "Après Nxd5, la pièce déplacée attaque cavalier en c3.",
+              "Après Bg2, la pièce déplacée attaque cavalier en d5.",
+              "Nxc3 capture une pièce (cavalier) en c3.",
+              "Après Nxc3, la pièce déplacée attaque dame en d1, pion en a2.",
+              "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 3 point(s) en faveur des Noirs dans cette continuation."
+            ],
+            "scope": "all_legal_moves",
+            "roots": [],
+            "depth": 15,
+            "score_white": {
+              "cp": -149,
+              "mate": null,
+              "winner": null
+            },
+            "score_statement": "Évaluation · -1,49 (point de vue des Blancs, profondeur 15).",
+            "rank": 3,
+            "hypothesis": null
+          }
+        },
+        "faits_python": {
+          "e1": {
+            "kind": "observation",
+            "text": "Le pion e4 des Blancs est sans défense directe et attaqué depuis f6. C’est une cible à surveiller. La possibilité d’une prise dépend du trait et des réponses.",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5"
+          },
+          "e2": {
+            "kind": "observation",
+            "text": "Le contrôle des pions des Noirs ne révèle ni pion isolé ni pion attaqué sans défense directe. Ce contrôle limité ne suffit pas à exclure une faiblesse tactique.",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5"
+          },
+          "e3": {
+            "kind": "observation",
+            "text": "Pour les Blancs, je n’ai pas établi de cible centrale immédiate à partir des pions. Comparez l’activité des pièces avant de choisir un plan plus précis.",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5"
+          },
+          "e4": {
+            "kind": "observation",
+            "text": "Pour les Noirs, je n’ai pas établi de cible centrale immédiate à partir des pions. Comparez l’activité des pièces avant de choisir un plan plus précis.",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5"
+          }
+        },
+        "hypotheses": {}
+      }
+    },
+    {
+      "response": {
+        "role": "assistant",
+        "content": "Dans la position actuelle (après **Nh4** et **Be7**), le coup **h3** se présente comme une manœuvre typique du système Système London / Système de la colonne vertébrale, où les Blancs cherchent à contrôler la case **g4** et à préparer des plans sur le flanc roi. Voici les raisons principales :\n\n1. **Empêcher …g5** – Le cavalier noir sur h4 menace …g5, qui ouvrirait des lignes contre le roi blanc et créerait des cases faibles sur la case f3. En jouant h3, les Blancs verrouillent temporairement cette avancée, forçant le cavalier à redescendre (…Nh5‑g3 ou …Nh5‑f4) ou à échanger contre le pion h2.\n\n2. **Sécuriser le roi** – Le pion h3 protège la case g4 et renforce la structure de pions autour du roi, ce qui peut être utile si les Blancs décident plus tard de jouer Fg2 ou de roquer sur le côté dame.\n\n3. **Préparer g4** – Dans beaucoup de structures London, h3 est le premier pas vers un futur g4, qui vise à étouffer l'activité noire sur le flanc roi et à ouvrir le fichier h pour le tour.\n\n4. **Contre‑jeu potentiel** – Si les Noirs jouent …g5, les Blancs peuvent répondre hxg4, fxg4 et ainsi obtenir une structure de pions qui, bien qu'asymétrique, peut offrir des cases de tir pour les pièces (notamment le fou de case claire sur g2).\n\nEn résumé, h3 est un coup « prophylactic » (préventif) qui freine l'avance …g5, renforce la sécurité du roi et s'inscrit dans la logique typique des structures où le cavalier noir a déjà investi h4. C'est un coup qui ne change pas immédiatement l'équilibre matériel mais qui influence le plan à moyen terme.\n\nSi tu veux approfondir une variante précise (par exemple après h3 …g5 hxg4 fxg4) ou analyser les coups légaux qui en découlent, n'hésite pas !",
+        "refusal": null,
+        "reasoning": null
+      },
+      "repair": {
+        "regle": "position_move_or_line_unverified",
+        "fragment": "- Après **Nh4** (cavalier sur h4), les Noirs ont joué **Be7**"
+      },
+      "evidence": {
+        "analyses_stockfish": {
+          "e5": {
+            "kind": "engine",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+            "side_to_move": "Blancs",
+            "line": [
+              {
+                "san": "Nf5",
+                "uci": "h4f5",
+                "number": 5,
+                "white": true
+              },
+              {
+                "san": "Bf8",
+                "uci": "e7f8",
+                "number": 5,
+                "white": false
+              },
+              {
+                "san": "Bg2",
+                "uci": "f1g2",
+                "number": 6,
+                "white": true
+              },
+              {
+                "san": "Nxe4",
+                "uci": "f6e4",
+                "number": 6,
+                "white": false
+              },
+              {
+                "san": "Qg4",
+                "uci": "d1g4",
+                "number": 7,
+                "white": true
+              },
+              {
+                "san": "g6",
+                "uci": "g7g6",
+                "number": 7,
+                "white": false
+              }
+            ],
+            "san": "5. Nf5 5… Bf8 6. Bg2 6… Nxe4 7. Qg4 7… g6",
+            "events": [
+              "Après Nf5, la pièce déplacée attaque fou en e7, pion en g7.",
+              "Nxe4 capture une pièce (pion) en e4.",
+              "Après Nxe4, la pièce déplacée attaque pion en d2, pion en f2, pion en g3.",
+              "Après Qg4, la pièce déplacée attaque cavalier en e4, pion en g7.",
+              "Après g6, la pièce déplacée attaque cavalier en f5.",
+              "g6 avance le pion de g7 à g6. Depuis g6, ce pion contrôle f5, h5.",
+              "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation."
+            ],
+            "scope": "all_legal_moves",
+            "roots": [],
+            "depth": 15,
+            "score_white": {
+              "cp": -121,
+              "mate": null,
+              "winner": null
+            },
+            "score_statement": "Évaluation · -1,21 (point de vue des Blancs, profondeur 15).",
+            "rank": 1,
+            "hypothesis": null
+          },
+          "e6": {
+            "kind": "engine",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+            "side_to_move": "Blancs",
+            "line": [
+              {
+                "san": "d3",
+                "uci": "d2d3",
+                "number": 5,
+                "white": true
+              },
+              {
+                "san": "d5",
+                "uci": "d7d5",
+                "number": 5,
+                "white": false
+              },
+              {
+                "san": "exd5",
+                "uci": "e4d5",
+                "number": 6,
+                "white": true
+              },
+              {
+                "san": "Nxd5",
+                "uci": "f6d5",
+                "number": 6,
+                "white": false
+              },
+              {
+                "san": "Nf3",
+                "uci": "h4f3",
+                "number": 7,
+                "white": true
+              },
+              {
+                "san": "Bg4",
+                "uci": "c8g4",
+                "number": 7,
+                "white": false
+              }
+            ],
+            "san": "5. d3 5… d5 6. exd5 6… Nxd5 7. Nf3 7… Bg4",
+            "events": [
+              "d3 avance le pion de d2 à d3. Depuis d3, ce pion contrôle c4, e4.",
+              "Après d5, la pièce déplacée attaque pion en e4.",
+              "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+              "exd5 capture une pièce (pion) en d5.",
+              "Après exd5, la pièce déplacée attaque cavalier en c6.",
+              "Nxd5 capture une pièce (pion) en d5.",
+              "Après Nf3, la pièce déplacée attaque pion en e5.",
+              "Après Bg4, la pièce déplacée attaque cavalier en f3."
+            ],
+            "scope": "all_legal_moves",
+            "roots": [],
+            "depth": 15,
+            "score_white": {
+              "cp": -145,
+              "mate": null,
+              "winner": null
+            },
+            "score_statement": "Évaluation · -1,45 (point de vue des Blancs, profondeur 15).",
+            "rank": 2,
+            "hypothesis": null
+          },
+          "e7": {
+            "kind": "engine",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+            "side_to_move": "Blancs",
+            "line": [
+              {
+                "san": "Nc3",
+                "uci": "b1c3",
+                "number": 5,
+                "white": true
+              },
+              {
+                "san": "d5",
+                "uci": "d7d5",
+                "number": 5,
+                "white": false
+              },
+              {
+                "san": "exd5",
+                "uci": "e4d5",
+                "number": 6,
+                "white": true
+              },
+              {
+                "san": "Nxd5",
+                "uci": "f6d5",
+                "number": 6,
+                "white": false
+              },
+              {
+                "san": "Bg2",
+                "uci": "f1g2",
+                "number": 7,
+                "white": true
+              },
+              {
+                "san": "Nxc3",
+                "uci": "d5c3",
+                "number": 7,
+                "white": false
+              }
+            ],
+            "san": "5. Nc3 5… d5 6. exd5 6… Nxd5 7. Bg2 7… Nxc3",
+            "events": [
+              "Après d5, la pièce déplacée attaque pion en e4.",
+              "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+              "exd5 capture une pièce (pion) en d5.",
+              "Après exd5, la pièce déplacée attaque cavalier en c6.",
+              "Nxd5 capture une pièce (pion) en d5.",
+              "Après Nxd5, la pièce déplacée attaque cavalier en c3.",
+              "Après Bg2, la pièce déplacée attaque cavalier en d5.",
+              "Nxc3 capture une pièce (cavalier) en c3.",
+              "Après Nxc3, la pièce déplacée attaque dame en d1, pion en a2.",
+              "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 3 point(s) en faveur des Noirs dans cette continuation."
+            ],
+            "scope": "all_legal_moves",
+            "roots": [],
+            "depth": 15,
+            "score_white": {
+              "cp": -149,
+              "mate": null,
+              "winner": null
+            },
+            "score_statement": "Évaluation · -1,49 (point de vue des Blancs, profondeur 15).",
+            "rank": 3,
+            "hypothesis": null
+          }
+        },
+        "faits_python": {
+          "e1": {
+            "kind": "observation",
+            "text": "Le pion e4 des Blancs est sans défense directe et attaqué depuis f6. C’est une cible à surveiller. La possibilité d’une prise dépend du trait et des réponses.",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5"
+          },
+          "e2": {
+            "kind": "observation",
+            "text": "Le contrôle des pions des Noirs ne révèle ni pion isolé ni pion attaqué sans défense directe. Ce contrôle limité ne suffit pas à exclure une faiblesse tactique.",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5"
+          },
+          "e3": {
+            "kind": "observation",
+            "text": "Pour les Blancs, je n’ai pas établi de cible centrale immédiate à partir des pions. Comparez l’activité des pièces avant de choisir un plan plus précis.",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5"
+          },
+          "e4": {
+            "kind": "observation",
+            "text": "Pour les Noirs, je n’ai pas établi de cible centrale immédiate à partir des pions. Comparez l’activité des pièces avant de choisir un plan plus précis.",
+            "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5"
+          }
+        },
+        "hypotheses": {}
+      }
+    }
+  ],
+  "result": {
+    "source": "repli local",
+    "fallback_reason": "position_move_or_line_unverified"
+  }
+}

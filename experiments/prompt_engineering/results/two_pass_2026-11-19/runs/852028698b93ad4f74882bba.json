@@ -1,0 +1,98 @@
+{
+  "scenario": "S02",
+  "configuration": "A",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "191317ea50a8216c3710ce928f3654e987563a04b1dd402a8fe752f2a815fc25",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "852028698b93ad4f74882bba",
+  "started_utc": "2026-11-19T19:23:39.484421+00:00",
+  "category": "move",
+  "examples": [],
+  "context_hash": "4eda9e410286607c257ff8c6da94b525f77ba5d7f15083b03508b3faf161e92d",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": "C'est une excellente question, surtout au début de la partie. Développer le cavalier en **f3** (ou en c4 selon les ouvertures) est l'une des premières règles fondamentales des échecs. Voici les raisons principales, classées par ordre d'importance :\n\n### 1. Le développement des pièces\nL'objectif premier au début de la partie est de sortir les pièces (cavaliers, fous) de leur case de départ pour les placer sur des cases actives. Les cavaliers en f1 et en a1 sont \"coincés\" derrière les pions. Jouer **1. e4** ouvre la diagonale pour les fous, mais laisse les cavaliers en position statique. **Nf3** permet au cavalier de rejoindre rapidement une case centrale (g5, e5, c5, ou encore f3 lui-même qui contrôle le centre).\n\n### 2. Le contrôle du centre\nLe cavalier en f3 contrôle immédiatement des cases cruciales du centre : **e5**, **d4**, **g4** et **h5**. En jouant Nf3, vous menacez le pion e5 adverse et vous préparez des avancées centrales comme **d4**. C'est un moyen très efficace d'occuper le centre sans avancer ses propres pions trop tôt.\n\n### 3. La sécurité du Roi (Rochade)\nLe développement des cavaliers et des fous est indispensable avant de roquer. Si vous ne développez pas vos pièces, votre roi reste au centre, exposé au milieu de la bataille. En jouant Nf3, vous préparez le roque sur le côté roi (0-0), ce qui est vital pour la sécurité.\n\n### 4. La préparation des attaques\nUne fois le cavalier en f3, il devient un pion d'attaque. Par exemple, si l'adversaire joue ... d5, vous pouvez répondre par **exd5** ou **c4**, utilisant la pression du cavalier. De même, le cavalier en f3 est souvent la pièce clé pour lancer des attaques sur le flanc roi (via g4-g5 ou h4-h5).\n\n### 5. La flexibilité\nContrairement à un pion, le cavalier peut être déplacé plusieurs fois sans \"perdre\" de terrain. Si l'adversaire réagit par **... Nc6** (comme dans votre exemple), vous avez déjà rempli votre objectif : vos pièces sont sorties, vous contrôlez le centre et vous êtes prêt à roquer.\n\n---\n\n### En résumé\nJouer **Nf3** après **1. e4 e5** est le coup standard (la \"Partie ouverte\" ou *Open Game*). Il remplit les trois critères du début de partie :\n*   **Sortir une pièce** (le cavalier).\n*   **Contrôler le centre** (cases e5, d4).\n*   **Préparer la roque** et la sécurité du roi.\n\nC'est le coup le plus naturel et le plus solide pour commencer une partie d'échecs.",
+  "raw_answer": "C'est une excellente question, surtout au début de la partie. Développer le cavalier en **f3** (ou en c4 selon les ouvertures) est l'une des premières règles fondamentales des échecs. Voici les raisons principales, classées par ordre d'importance :\n\n### 1. Le développement des pièces\nL'objectif premier au début de la partie est de sortir les pièces (cavaliers, fous) de leur case de départ pour les placer sur des cases actives. Les cavaliers en f1 et en a1 sont \"coincés\" derrière les pions. Jouer **1. e4** ouvre la diagonale pour les fous, mais laisse les cavaliers en position statique. **Nf3** permet au cavalier de rejoindre rapidement une case centrale (g5, e5, c5, ou encore f3 lui-même qui contrôle le centre).\n\n### 2. Le contrôle du centre\nLe cavalier en f3 contrôle immédiatement des cases cruciales du centre : **e5**, **d4**, **g4** et **h5**. En jouant Nf3, vous menacez le pion e5 adverse et vous préparez des avancées centrales comme **d4**. C'est un moyen très efficace d'occuper le centre sans avancer ses propres pions trop tôt.\n\n### 3. La sécurité du Roi (Rochade)\nLe développement des cavaliers et des fous est indispensable avant de roquer. Si vous ne développez pas vos pièces, votre roi reste au centre, exposé au milieu de la bataille. En jouant Nf3, vous préparez le roque sur le côté roi (0-0), ce qui est vital pour la sécurité.\n\n### 4. La préparation des attaques\nUne fois le cavalier en f3, il devient un pion d'attaque. Par exemple, si l'adversaire joue ... d5, vous pouvez répondre par **exd5** ou **c4**, utilisant la pression du cavalier. De même, le cavalier en f3 est souvent la pièce clé pour lancer des attaques sur le flanc roi (via g4-g5 ou h4-h5).\n\n### 5. La flexibilité\nContrairement à un pion, le cavalier peut être déplacé plusieurs fois sans \"perdre\" de terrain. Si l'adversaire réagit par **... Nc6** (comme dans votre exemple), vous avez déjà rempli votre objectif : vos pièces sont sorties, vous contrôlez le centre et vous êtes prêt à roquer.\n\n---\n\n### En résumé\nJouer **Nf3** après **1. e4 e5** est le coup standard (la \"Partie ouverte\" ou *Open Game*). Il remplit les trois critères du début de partie :\n*   **Sortir une pièce** (le cavalier).\n*   **Contrôler le centre** (cases e5, d4).\n*   **Préparer la roque** et la sécurité du roi.\n\nC'est le coup le plus naturel et le plus solide pour commencer une partie d'échecs.",
+  "usage": {
+    "prompt_tokens": 1653,
+    "completion_tokens": 644,
+    "total_tokens": 2297,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "status": "generated",
+  "error": null,
+  "automatic_flags": [
+    {
+      "rule": "position_move_or_line_unverified",
+      "source": "production_validator",
+      "confirmed_by_human": false
+    }
+  ],
+  "request_ms": 4711,
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reported_model": "nvidia/nemotron-3.5-lightning:free",
+  "final_verification": {
+    "errors": [
+      {
+        "rule": "position_move_or_line_unverified",
+        "fragment": "En jouant Nf3, vous préparez le roque sur le côté roi (0-0), ce qui est vital pour la sécurité"
+      },
+      {
+        "rule": "attacked_square_mismatch",
+        "fragment": "cavalier en f3 controle immediatement des cases cruciales du centre : e5, d4, g4 et h5",
+        "detail": {
+          "origin": "f3",
+          "target": "g4"
+        }
+      },
+      {
+        "rule": "attacked_square_mismatch",
+        "fragment": "cavalier en f3 controle immediatement des cases cruciales du centre : e5, d4, g4 et h5",
+        "detail": {
+          "origin": "f3",
+          "target": "h5"
+        }
+      }
+    ],
+    "warnings": [
+      {
+        "rule": "strategic_interpretations_require_review"
+      }
+    ],
+    "claims_checked": 9,
+    "scope": "recognized_deterministic_claims_only",
+    "writing": {
+      "exact_repetitions": 0,
+      "formulaic_praise": 1
+    },
+    "passed_detected_checks": false
+  },
+  "provider_called": "openrouter",
+  "latency_ms": 4743
+}

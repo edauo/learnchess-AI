@@ -1,0 +1,21 @@
+{
+  "wikibooks": {
+    "title": "Wikibooks Chess · référence générale",
+    "url": "https://en.wikibooks.org/wiki/Chess",
+    "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+  },
+  "cpw": {
+    "title": "Chess Programming Wiki · Evaluation",
+    "url": "https://www.chessprogramming.org/Evaluation",
+    "usage": "Lien de référence technique. Aucun texte ingéré."
+  },
+  "lichess": {
+    "title": "Lichess Open Database · échantillons publics",
+    "url": "https://database.lichess.org/",
+    "license": "CC0-1.0"
+  },
+  "original": {
+    "title": "LearnChess AI Mini · exemple original",
+    "license": "CC0-1.0"
+  }
+}

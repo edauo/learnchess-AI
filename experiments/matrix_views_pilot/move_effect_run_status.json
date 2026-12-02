@@ -1,0 +1,18 @@
+{
+  "model": "qwen2.5:3b",
+  "provider": "Ollama local direct API",
+  "endpoint": "http://127.0.0.1:11434/api/chat",
+  "params": {
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "num_predict": 220,
+    "num_ctx": 4096
+  },
+  "repeats": 2,
+  "planned": 12,
+  "completed_before_run": 0,
+  "started_local": "2026-11-27 01:36:10",
+  "completed_total": 12,
+  "completed_this_run": 12,
+  "finished_local": "2026-11-27 01:37:14"
+}

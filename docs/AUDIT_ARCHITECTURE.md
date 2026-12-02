@@ -1,0 +1,23 @@
+# Audit de l’architecture du coach
+
+Audit en lecture seule du prototype `test`, le 14 novembre 2026. Les scénarios ont été rejoués via l’API FastAPI en mémoire, avec Stockfish local. Le navigateur n’a pas été piloté. Son traitement des réponses et de l’historique a été lu dans le code et reproduit dans le rejeu API.
+
+| Étape | Fichier et fonction | Comportement actuel |
+| --- | --- | --- |
+| 1. Réception | `frontend/app.js`, gestionnaire de `chat-form`, `payload` | Envoie la question, le mode, le fournisseur, l’indice, la révision, le FEN de départ, les coups UCI jusqu’au curseur, `followup` et jusqu’à trois paires question-réponse. |
+| 2. Reconstruction | `backend/main.py`, `ask`, `CoachRequest`, `checked_position`. `backend/chess_analysis.py`, `position` | Valide le FEN puis rejoue les coups légaux. Le FEN courant et la révision sont renvoyés avec la réponse. Un FEN chargé seul ne contient pas la partie qui l’a précédé. |
+| 3. Intention | `backend/conversation.py`, `scope`. `backend/coach_orchestrator.py`, `coach`, `intent`, `guided_mode`. `backend/coach_intent.py`, `analysis_intent` | Règles textuelles pour séparer théorie, constat échiquéen et calcul. Les coups reconnus, le camp et la demande d’indice ou de réponse directe influencent le parcours. Certaines branches reviennent avant tout appel au modèle. |
+| 4. Références conversationnelles | `backend/dialogue.py`, `previous_topic`. `backend/coach_orchestrator.py`, `coach`, `general_answer` | Une relance reconnue reprend une question précédente. Le parcours de théorie ne transmet les échanges complets à `discuss` que si un sujet de relance a été résolu. Le parcours de position transmet à `choose` un contexte ciblé, parfois une question précédente, sans la suite des réponses. |
+| 5. Analyse | `backend/coach_orchestrator.py`, `coach`. `backend/stockfish_service.py`, `Stockfish.analyse`, `_analyse` | `python-chess` suffit aux faits de plateau et à certains diagnostics de pièces. Stockfish est utilisé pour les continuations, comparaisons ou conséquences. Le dernier coup est analysé depuis la position qui le précède. Une menace adverse peut être examinée en passant fictivement le trait, avec indication de l’hypothèse. Le moteur est partagé et les recherches sont sérialisées. |
+| 6. Recherche | `rag/retriever.py`, `retrieve`, `references`, `prompt_context` | La recherche reçoit question et indice de sujet ou de coup selon la branche. Elle classe jusqu’à deux passages par termes, priorités de concepts et, si activée et disponible, similarité vectorielle Ollama. Un index vectoriel plus ancien que le lexical est écarté. L’échec des embeddings laisse le lexical fonctionner. |
+| 7. Fournisseur | `backend/llm_service.py`, `discuss`, `choose`, `complete` | En théorie, le modèle peut rédiger une réponse libre dans une enveloppe JSON. En position, il choisit des identifiants de faits et un style. Ollama utilise `/api/chat`, NVIDIA passe par OpenRouter avec la clé configurée. Analyse locale utilise les faits et les fiches sans appel de génération. |
+| 8. Validation | `backend/response_validator.py`, `validated_line`, `validate_selection`, `validate_discussion`, `validate_opening_examples` | Les variantes Stockfish sont rejouées. La sélection d’identifiants est contrôlée strictement. La prose générale subit des filtres textuels, et certaines lignes d’ouverture numérotées sont rejouées si une fiche d’ouverture accompagne la réponse. Le parcours général vérifie aussi la similarité avec les réponses précédentes lors d’une relance reconnue. |
+| 9. Rendu et repli | `backend/coach_orchestrator.py`, `general_answer`, `explain_activity`, `coach`. `frontend/app.js`, gestionnaire de `chat-form`, `change`. `frontend/position.mjs`, `isCurrent` | Le serveur rend les preuves positionnelles et peut répondre localement après un échec de fournisseur ou de validation. Le chat affiche le texte et la source. Il vérifie révision et FEN avant d’afficher une réponse. Un changement de plateau vide le contexte conversationnel transmis, même si les messages restent visibles. |
+
+## Comportements à préserver
+
+- Rejeu légal des coups, vérification de la SAN, séparation des principes documentaires et des preuves positionnelles.
+- Échiquier, analyse continue, modes local/Ollama/NVIDIA et fonctionnement du coach sans RAG.
+- Rejet d’une réponse calculée pour une autre révision, y compris quand le FEN est redevenu identique. Ce contrôle passe dans la suite JavaScript existante.
+
+Les résultats reproductibles et les causes observées figurent dans [le diagnostic](DIAGNOSTIC_CONVERSATION.md). Les corrections proposées figurent dans [le plan](PLAN_CORRECTIONS.md).

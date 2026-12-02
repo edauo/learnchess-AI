@@ -1,0 +1,5270 @@
+{
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "calls_planned": 480,
+  "cells": [
+    {
+      "scenario": "S01",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "e2bdd9387c37cb042f19336a67f6b510306204b261d5579548007068578786c6"
+    },
+    {
+      "scenario": "S01",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "e2bdd9387c37cb042f19336a67f6b510306204b261d5579548007068578786c6"
+    },
+    {
+      "scenario": "S01",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "e2bdd9387c37cb042f19336a67f6b510306204b261d5579548007068578786c6"
+    },
+    {
+      "scenario": "S01",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "0eda78ae9d8b53f6cb54aa5b563688d775cde05c0550a1e8e2eb04594239429b"
+    },
+    {
+      "scenario": "S01",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "0eda78ae9d8b53f6cb54aa5b563688d775cde05c0550a1e8e2eb04594239429b"
+    },
+    {
+      "scenario": "S01",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "0eda78ae9d8b53f6cb54aa5b563688d775cde05c0550a1e8e2eb04594239429b"
+    },
+    {
+      "scenario": "S01",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "02a36fa98bd7f5b694ed3355f2717cebe05bf6e3d30f2a5da8b1352f18d0aaf1"
+    },
+    {
+      "scenario": "S01",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "02a36fa98bd7f5b694ed3355f2717cebe05bf6e3d30f2a5da8b1352f18d0aaf1"
+    },
+    {
+      "scenario": "S01",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "02a36fa98bd7f5b694ed3355f2717cebe05bf6e3d30f2a5da8b1352f18d0aaf1"
+    },
+    {
+      "scenario": "S01",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "move_e4",
+        "move_nf3",
+        "compare_knights"
+      ],
+      "prompt_hash": "64f0585864a4089a150a8eea8506323fd1b426b05e97faa3f09d100bcf00f44e"
+    },
+    {
+      "scenario": "S01",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "move_e4",
+        "move_nf3",
+        "compare_knights"
+      ],
+      "prompt_hash": "64f0585864a4089a150a8eea8506323fd1b426b05e97faa3f09d100bcf00f44e"
+    },
+    {
+      "scenario": "S01",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "move_e4",
+        "move_nf3",
+        "compare_knights"
+      ],
+      "prompt_hash": "64f0585864a4089a150a8eea8506323fd1b426b05e97faa3f09d100bcf00f44e"
+    },
+    {
+      "scenario": "S01",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "e2bdd9387c37cb042f19336a67f6b510306204b261d5579548007068578786c6"
+    },
+    {
+      "scenario": "S01",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "e2bdd9387c37cb042f19336a67f6b510306204b261d5579548007068578786c6"
+    },
+    {
+      "scenario": "S01",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "e2bdd9387c37cb042f19336a67f6b510306204b261d5579548007068578786c6"
+    },
+    {
+      "scenario": "S01",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "0eda78ae9d8b53f6cb54aa5b563688d775cde05c0550a1e8e2eb04594239429b"
+    },
+    {
+      "scenario": "S01",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "0eda78ae9d8b53f6cb54aa5b563688d775cde05c0550a1e8e2eb04594239429b"
+    },
+    {
+      "scenario": "S01",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "0eda78ae9d8b53f6cb54aa5b563688d775cde05c0550a1e8e2eb04594239429b"
+    },
+    {
+      "scenario": "S01",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "02a36fa98bd7f5b694ed3355f2717cebe05bf6e3d30f2a5da8b1352f18d0aaf1"
+    },
+    {
+      "scenario": "S01",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "02a36fa98bd7f5b694ed3355f2717cebe05bf6e3d30f2a5da8b1352f18d0aaf1"
+    },
+    {
+      "scenario": "S01",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "02a36fa98bd7f5b694ed3355f2717cebe05bf6e3d30f2a5da8b1352f18d0aaf1"
+    },
+    {
+      "scenario": "S01",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "move_e4",
+        "move_nf3",
+        "compare_knights"
+      ],
+      "prompt_hash": "64f0585864a4089a150a8eea8506323fd1b426b05e97faa3f09d100bcf00f44e"
+    },
+    {
+      "scenario": "S01",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "move_e4",
+        "move_nf3",
+        "compare_knights"
+      ],
+      "prompt_hash": "64f0585864a4089a150a8eea8506323fd1b426b05e97faa3f09d100bcf00f44e"
+    },
+    {
+      "scenario": "S01",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "move_e4",
+        "move_nf3",
+        "compare_knights"
+      ],
+      "prompt_hash": "64f0585864a4089a150a8eea8506323fd1b426b05e97faa3f09d100bcf00f44e"
+    },
+    {
+      "scenario": "S02",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "191317ea50a8216c3710ce928f3654e987563a04b1dd402a8fe752f2a815fc25"
+    },
+    {
+      "scenario": "S02",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "191317ea50a8216c3710ce928f3654e987563a04b1dd402a8fe752f2a815fc25"
+    },
+    {
+      "scenario": "S02",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "191317ea50a8216c3710ce928f3654e987563a04b1dd402a8fe752f2a815fc25"
+    },
+    {
+      "scenario": "S02",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "981045a815008079d524e9b7b71fad80d22b065cf4740e7dc3ff0384bf473696"
+    },
+    {
+      "scenario": "S02",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "981045a815008079d524e9b7b71fad80d22b065cf4740e7dc3ff0384bf473696"
+    },
+    {
+      "scenario": "S02",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "981045a815008079d524e9b7b71fad80d22b065cf4740e7dc3ff0384bf473696"
+    },
+    {
+      "scenario": "S02",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "7ce63d8b5be2b0daa2155cd1fe62c0e9f01e600b6315c7910042dcc19514b9f8"
+    },
+    {
+      "scenario": "S02",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "7ce63d8b5be2b0daa2155cd1fe62c0e9f01e600b6315c7910042dcc19514b9f8"
+    },
+    {
+      "scenario": "S02",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "7ce63d8b5be2b0daa2155cd1fe62c0e9f01e600b6315c7910042dcc19514b9f8"
+    },
+    {
+      "scenario": "S02",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "move_e4",
+        "compare_knights"
+      ],
+      "prompt_hash": "cb12bf530f27efbe1480bf97b5beb5472aa3421d9960873a54869e7dbd036fe2"
+    },
+    {
+      "scenario": "S02",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "move_e4",
+        "compare_knights"
+      ],
+      "prompt_hash": "cb12bf530f27efbe1480bf97b5beb5472aa3421d9960873a54869e7dbd036fe2"
+    },
+    {
+      "scenario": "S02",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "move_e4",
+        "compare_knights"
+      ],
+      "prompt_hash": "cb12bf530f27efbe1480bf97b5beb5472aa3421d9960873a54869e7dbd036fe2"
+    },
+    {
+      "scenario": "S02",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "191317ea50a8216c3710ce928f3654e987563a04b1dd402a8fe752f2a815fc25"
+    },
+    {
+      "scenario": "S02",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "191317ea50a8216c3710ce928f3654e987563a04b1dd402a8fe752f2a815fc25"
+    },
+    {
+      "scenario": "S02",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "191317ea50a8216c3710ce928f3654e987563a04b1dd402a8fe752f2a815fc25"
+    },
+    {
+      "scenario": "S02",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "981045a815008079d524e9b7b71fad80d22b065cf4740e7dc3ff0384bf473696"
+    },
+    {
+      "scenario": "S02",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "981045a815008079d524e9b7b71fad80d22b065cf4740e7dc3ff0384bf473696"
+    },
+    {
+      "scenario": "S02",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "981045a815008079d524e9b7b71fad80d22b065cf4740e7dc3ff0384bf473696"
+    },
+    {
+      "scenario": "S02",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "7ce63d8b5be2b0daa2155cd1fe62c0e9f01e600b6315c7910042dcc19514b9f8"
+    },
+    {
+      "scenario": "S02",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "7ce63d8b5be2b0daa2155cd1fe62c0e9f01e600b6315c7910042dcc19514b9f8"
+    },
+    {
+      "scenario": "S02",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "7ce63d8b5be2b0daa2155cd1fe62c0e9f01e600b6315c7910042dcc19514b9f8"
+    },
+    {
+      "scenario": "S02",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "move_e4",
+        "compare_knights"
+      ],
+      "prompt_hash": "cb12bf530f27efbe1480bf97b5beb5472aa3421d9960873a54869e7dbd036fe2"
+    },
+    {
+      "scenario": "S02",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "move_e4",
+        "compare_knights"
+      ],
+      "prompt_hash": "cb12bf530f27efbe1480bf97b5beb5472aa3421d9960873a54869e7dbd036fe2"
+    },
+    {
+      "scenario": "S02",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "move_e4",
+        "compare_knights"
+      ],
+      "prompt_hash": "cb12bf530f27efbe1480bf97b5beb5472aa3421d9960873a54869e7dbd036fe2"
+    },
+    {
+      "scenario": "S03",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "11fd771ebf816601820800cc23ae8087e372c7bb6c03cb44678fe5ccd5100535"
+    },
+    {
+      "scenario": "S03",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "11fd771ebf816601820800cc23ae8087e372c7bb6c03cb44678fe5ccd5100535"
+    },
+    {
+      "scenario": "S03",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "11fd771ebf816601820800cc23ae8087e372c7bb6c03cb44678fe5ccd5100535"
+    },
+    {
+      "scenario": "S03",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "53a3f0cc60689fe1ad7aa4eaabe143f86ba6ca4551caca52c6d4b4756f5811f4"
+    },
+    {
+      "scenario": "S03",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "53a3f0cc60689fe1ad7aa4eaabe143f86ba6ca4551caca52c6d4b4756f5811f4"
+    },
+    {
+      "scenario": "S03",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "53a3f0cc60689fe1ad7aa4eaabe143f86ba6ca4551caca52c6d4b4756f5811f4"
+    },
+    {
+      "scenario": "S03",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "8924b02862dec7ea9265ed1cbf20fe89a66866d072cd69fd4284abd824b285bb"
+    },
+    {
+      "scenario": "S03",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "8924b02862dec7ea9265ed1cbf20fe89a66866d072cd69fd4284abd824b285bb"
+    },
+    {
+      "scenario": "S03",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "8924b02862dec7ea9265ed1cbf20fe89a66866d072cd69fd4284abd824b285bb"
+    },
+    {
+      "scenario": "S03",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "move_e4",
+        "analogy_rook",
+        "error_f3"
+      ],
+      "prompt_hash": "efee133154a52bf2e63d4cb1a167df0d5c2b030d0a9af3aa648bdd58ac363628"
+    },
+    {
+      "scenario": "S03",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "move_e4",
+        "analogy_rook",
+        "error_f3"
+      ],
+      "prompt_hash": "efee133154a52bf2e63d4cb1a167df0d5c2b030d0a9af3aa648bdd58ac363628"
+    },
+    {
+      "scenario": "S03",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "move_e4",
+        "analogy_rook",
+        "error_f3"
+      ],
+      "prompt_hash": "efee133154a52bf2e63d4cb1a167df0d5c2b030d0a9af3aa648bdd58ac363628"
+    },
+    {
+      "scenario": "S03",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "11fd771ebf816601820800cc23ae8087e372c7bb6c03cb44678fe5ccd5100535"
+    },
+    {
+      "scenario": "S03",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "11fd771ebf816601820800cc23ae8087e372c7bb6c03cb44678fe5ccd5100535"
+    },
+    {
+      "scenario": "S03",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "11fd771ebf816601820800cc23ae8087e372c7bb6c03cb44678fe5ccd5100535"
+    },
+    {
+      "scenario": "S03",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "53a3f0cc60689fe1ad7aa4eaabe143f86ba6ca4551caca52c6d4b4756f5811f4"
+    },
+    {
+      "scenario": "S03",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "53a3f0cc60689fe1ad7aa4eaabe143f86ba6ca4551caca52c6d4b4756f5811f4"
+    },
+    {
+      "scenario": "S03",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "53a3f0cc60689fe1ad7aa4eaabe143f86ba6ca4551caca52c6d4b4756f5811f4"
+    },
+    {
+      "scenario": "S03",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "8924b02862dec7ea9265ed1cbf20fe89a66866d072cd69fd4284abd824b285bb"
+    },
+    {
+      "scenario": "S03",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "8924b02862dec7ea9265ed1cbf20fe89a66866d072cd69fd4284abd824b285bb"
+    },
+    {
+      "scenario": "S03",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "8924b02862dec7ea9265ed1cbf20fe89a66866d072cd69fd4284abd824b285bb"
+    },
+    {
+      "scenario": "S03",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "move_e4",
+        "analogy_rook",
+        "error_f3"
+      ],
+      "prompt_hash": "efee133154a52bf2e63d4cb1a167df0d5c2b030d0a9af3aa648bdd58ac363628"
+    },
+    {
+      "scenario": "S03",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "move_e4",
+        "analogy_rook",
+        "error_f3"
+      ],
+      "prompt_hash": "efee133154a52bf2e63d4cb1a167df0d5c2b030d0a9af3aa648bdd58ac363628"
+    },
+    {
+      "scenario": "S03",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "move_e4",
+        "analogy_rook",
+        "error_f3"
+      ],
+      "prompt_hash": "efee133154a52bf2e63d4cb1a167df0d5c2b030d0a9af3aa648bdd58ac363628"
+    },
+    {
+      "scenario": "S04",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "7a3aca0389d25c6536c57eed2b75d00a899b1aa482fe4419e75d71220445d5c0"
+    },
+    {
+      "scenario": "S04",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "7a3aca0389d25c6536c57eed2b75d00a899b1aa482fe4419e75d71220445d5c0"
+    },
+    {
+      "scenario": "S04",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "7a3aca0389d25c6536c57eed2b75d00a899b1aa482fe4419e75d71220445d5c0"
+    },
+    {
+      "scenario": "S04",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "85d274a564b5312f7c2783e1df8e33bca1f6d9212a6098f1fe76273eea5d2124"
+    },
+    {
+      "scenario": "S04",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "85d274a564b5312f7c2783e1df8e33bca1f6d9212a6098f1fe76273eea5d2124"
+    },
+    {
+      "scenario": "S04",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "85d274a564b5312f7c2783e1df8e33bca1f6d9212a6098f1fe76273eea5d2124"
+    },
+    {
+      "scenario": "S04",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "0efbf081307c9e673cef5ee46c215405fc387068d696e481a7a1530176fd208d"
+    },
+    {
+      "scenario": "S04",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "0efbf081307c9e673cef5ee46c215405fc387068d696e481a7a1530176fd208d"
+    },
+    {
+      "scenario": "S04",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "0efbf081307c9e673cef5ee46c215405fc387068d696e481a7a1530176fd208d"
+    },
+    {
+      "scenario": "S04",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "move_e4",
+        "error_f3",
+        "move_nf3"
+      ],
+      "prompt_hash": "77cf393c5147b8de91d444dadd9186c7ace123d31886e57fa7dc8f8b8d96a71a"
+    },
+    {
+      "scenario": "S04",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "move_e4",
+        "error_f3",
+        "move_nf3"
+      ],
+      "prompt_hash": "77cf393c5147b8de91d444dadd9186c7ace123d31886e57fa7dc8f8b8d96a71a"
+    },
+    {
+      "scenario": "S04",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "move_e4",
+        "error_f3",
+        "move_nf3"
+      ],
+      "prompt_hash": "77cf393c5147b8de91d444dadd9186c7ace123d31886e57fa7dc8f8b8d96a71a"
+    },
+    {
+      "scenario": "S04",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "7a3aca0389d25c6536c57eed2b75d00a899b1aa482fe4419e75d71220445d5c0"
+    },
+    {
+      "scenario": "S04",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "7a3aca0389d25c6536c57eed2b75d00a899b1aa482fe4419e75d71220445d5c0"
+    },
+    {
+      "scenario": "S04",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "7a3aca0389d25c6536c57eed2b75d00a899b1aa482fe4419e75d71220445d5c0"
+    },
+    {
+      "scenario": "S04",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "85d274a564b5312f7c2783e1df8e33bca1f6d9212a6098f1fe76273eea5d2124"
+    },
+    {
+      "scenario": "S04",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "85d274a564b5312f7c2783e1df8e33bca1f6d9212a6098f1fe76273eea5d2124"
+    },
+    {
+      "scenario": "S04",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "85d274a564b5312f7c2783e1df8e33bca1f6d9212a6098f1fe76273eea5d2124"
+    },
+    {
+      "scenario": "S04",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "0efbf081307c9e673cef5ee46c215405fc387068d696e481a7a1530176fd208d"
+    },
+    {
+      "scenario": "S04",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "0efbf081307c9e673cef5ee46c215405fc387068d696e481a7a1530176fd208d"
+    },
+    {
+      "scenario": "S04",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "0efbf081307c9e673cef5ee46c215405fc387068d696e481a7a1530176fd208d"
+    },
+    {
+      "scenario": "S04",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "move_e4",
+        "error_f3",
+        "move_nf3"
+      ],
+      "prompt_hash": "77cf393c5147b8de91d444dadd9186c7ace123d31886e57fa7dc8f8b8d96a71a"
+    },
+    {
+      "scenario": "S04",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "move_e4",
+        "error_f3",
+        "move_nf3"
+      ],
+      "prompt_hash": "77cf393c5147b8de91d444dadd9186c7ace123d31886e57fa7dc8f8b8d96a71a"
+    },
+    {
+      "scenario": "S04",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "move_e4",
+        "error_f3",
+        "move_nf3"
+      ],
+      "prompt_hash": "77cf393c5147b8de91d444dadd9186c7ace123d31886e57fa7dc8f8b8d96a71a"
+    },
+    {
+      "scenario": "S05",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "1bb936703d9fe46560eb19e50d7fd71255ad5741105f5ebd43edbe053815ebc8"
+    },
+    {
+      "scenario": "S05",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "1bb936703d9fe46560eb19e50d7fd71255ad5741105f5ebd43edbe053815ebc8"
+    },
+    {
+      "scenario": "S05",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "1bb936703d9fe46560eb19e50d7fd71255ad5741105f5ebd43edbe053815ebc8"
+    },
+    {
+      "scenario": "S05",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "3f8857b20d63c4401f4424f7370c03d30811a3a97049d0af2a624cc3dc924533"
+    },
+    {
+      "scenario": "S05",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "3f8857b20d63c4401f4424f7370c03d30811a3a97049d0af2a624cc3dc924533"
+    },
+    {
+      "scenario": "S05",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "3f8857b20d63c4401f4424f7370c03d30811a3a97049d0af2a624cc3dc924533"
+    },
+    {
+      "scenario": "S05",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "7174b2c24d9b151b2fd2e11d56a08ec7455fdc7bf42e892c7c8d38b555489339"
+    },
+    {
+      "scenario": "S05",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "7174b2c24d9b151b2fd2e11d56a08ec7455fdc7bf42e892c7c8d38b555489339"
+    },
+    {
+      "scenario": "S05",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "7174b2c24d9b151b2fd2e11d56a08ec7455fdc7bf42e892c7c8d38b555489339"
+    },
+    {
+      "scenario": "S05",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "error_f3",
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "cefa4570dd6ee517b9309e32b54e9ec6a89b9c1830a96b934e2cc9d06fd51656"
+    },
+    {
+      "scenario": "S05",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "error_f3",
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "cefa4570dd6ee517b9309e32b54e9ec6a89b9c1830a96b934e2cc9d06fd51656"
+    },
+    {
+      "scenario": "S05",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "error_f3",
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "cefa4570dd6ee517b9309e32b54e9ec6a89b9c1830a96b934e2cc9d06fd51656"
+    },
+    {
+      "scenario": "S05",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "1bb936703d9fe46560eb19e50d7fd71255ad5741105f5ebd43edbe053815ebc8"
+    },
+    {
+      "scenario": "S05",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "1bb936703d9fe46560eb19e50d7fd71255ad5741105f5ebd43edbe053815ebc8"
+    },
+    {
+      "scenario": "S05",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "1bb936703d9fe46560eb19e50d7fd71255ad5741105f5ebd43edbe053815ebc8"
+    },
+    {
+      "scenario": "S05",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "3f8857b20d63c4401f4424f7370c03d30811a3a97049d0af2a624cc3dc924533"
+    },
+    {
+      "scenario": "S05",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "3f8857b20d63c4401f4424f7370c03d30811a3a97049d0af2a624cc3dc924533"
+    },
+    {
+      "scenario": "S05",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "3f8857b20d63c4401f4424f7370c03d30811a3a97049d0af2a624cc3dc924533"
+    },
+    {
+      "scenario": "S05",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "7174b2c24d9b151b2fd2e11d56a08ec7455fdc7bf42e892c7c8d38b555489339"
+    },
+    {
+      "scenario": "S05",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "7174b2c24d9b151b2fd2e11d56a08ec7455fdc7bf42e892c7c8d38b555489339"
+    },
+    {
+      "scenario": "S05",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "7174b2c24d9b151b2fd2e11d56a08ec7455fdc7bf42e892c7c8d38b555489339"
+    },
+    {
+      "scenario": "S05",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "error_f3",
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "cefa4570dd6ee517b9309e32b54e9ec6a89b9c1830a96b934e2cc9d06fd51656"
+    },
+    {
+      "scenario": "S05",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "error_f3",
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "cefa4570dd6ee517b9309e32b54e9ec6a89b9c1830a96b934e2cc9d06fd51656"
+    },
+    {
+      "scenario": "S05",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "error_f3",
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "cefa4570dd6ee517b9309e32b54e9ec6a89b9c1830a96b934e2cc9d06fd51656"
+    },
+    {
+      "scenario": "S06",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "4c9fc295a56e5283e10179234d3ab055a47aa2106bb5c46b271063001793989f"
+    },
+    {
+      "scenario": "S06",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "4c9fc295a56e5283e10179234d3ab055a47aa2106bb5c46b271063001793989f"
+    },
+    {
+      "scenario": "S06",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "4c9fc295a56e5283e10179234d3ab055a47aa2106bb5c46b271063001793989f"
+    },
+    {
+      "scenario": "S06",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "8fe9f184775a1fb8c0a88efe323c55ea0182e684feef5c83fba79284aa9309f6"
+    },
+    {
+      "scenario": "S06",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "8fe9f184775a1fb8c0a88efe323c55ea0182e684feef5c83fba79284aa9309f6"
+    },
+    {
+      "scenario": "S06",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "8fe9f184775a1fb8c0a88efe323c55ea0182e684feef5c83fba79284aa9309f6"
+    },
+    {
+      "scenario": "S06",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "9df24a934628be9d79491e0b58f965b122991982b99647326ea420774699de07"
+    },
+    {
+      "scenario": "S06",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "9df24a934628be9d79491e0b58f965b122991982b99647326ea420774699de07"
+    },
+    {
+      "scenario": "S06",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "9df24a934628be9d79491e0b58f965b122991982b99647326ea420774699de07"
+    },
+    {
+      "scenario": "S06",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "tactic_mate",
+        "error_f3"
+      ],
+      "prompt_hash": "7f465c833da46e8cc7482b973617456d3411dc176f24e7d7092470d99f5c4904"
+    },
+    {
+      "scenario": "S06",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "tactic_mate",
+        "error_f3"
+      ],
+      "prompt_hash": "7f465c833da46e8cc7482b973617456d3411dc176f24e7d7092470d99f5c4904"
+    },
+    {
+      "scenario": "S06",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "tactic_mate",
+        "error_f3"
+      ],
+      "prompt_hash": "7f465c833da46e8cc7482b973617456d3411dc176f24e7d7092470d99f5c4904"
+    },
+    {
+      "scenario": "S06",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "4c9fc295a56e5283e10179234d3ab055a47aa2106bb5c46b271063001793989f"
+    },
+    {
+      "scenario": "S06",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "4c9fc295a56e5283e10179234d3ab055a47aa2106bb5c46b271063001793989f"
+    },
+    {
+      "scenario": "S06",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "4c9fc295a56e5283e10179234d3ab055a47aa2106bb5c46b271063001793989f"
+    },
+    {
+      "scenario": "S06",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "8fe9f184775a1fb8c0a88efe323c55ea0182e684feef5c83fba79284aa9309f6"
+    },
+    {
+      "scenario": "S06",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "8fe9f184775a1fb8c0a88efe323c55ea0182e684feef5c83fba79284aa9309f6"
+    },
+    {
+      "scenario": "S06",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "8fe9f184775a1fb8c0a88efe323c55ea0182e684feef5c83fba79284aa9309f6"
+    },
+    {
+      "scenario": "S06",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "9df24a934628be9d79491e0b58f965b122991982b99647326ea420774699de07"
+    },
+    {
+      "scenario": "S06",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "9df24a934628be9d79491e0b58f965b122991982b99647326ea420774699de07"
+    },
+    {
+      "scenario": "S06",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "9df24a934628be9d79491e0b58f965b122991982b99647326ea420774699de07"
+    },
+    {
+      "scenario": "S06",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "tactic_mate",
+        "error_f3"
+      ],
+      "prompt_hash": "7f465c833da46e8cc7482b973617456d3411dc176f24e7d7092470d99f5c4904"
+    },
+    {
+      "scenario": "S06",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "tactic_mate",
+        "error_f3"
+      ],
+      "prompt_hash": "7f465c833da46e8cc7482b973617456d3411dc176f24e7d7092470d99f5c4904"
+    },
+    {
+      "scenario": "S06",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "tactic_mate",
+        "error_f3"
+      ],
+      "prompt_hash": "7f465c833da46e8cc7482b973617456d3411dc176f24e7d7092470d99f5c4904"
+    },
+    {
+      "scenario": "S07",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "0dfd99f1230850c064870ebd4e4e465663369064f2bac6c2bd16e5bebb49bb1b"
+    },
+    {
+      "scenario": "S07",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "0dfd99f1230850c064870ebd4e4e465663369064f2bac6c2bd16e5bebb49bb1b"
+    },
+    {
+      "scenario": "S07",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "0dfd99f1230850c064870ebd4e4e465663369064f2bac6c2bd16e5bebb49bb1b"
+    },
+    {
+      "scenario": "S07",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "03b3d0c99c97cc98e5fcff796cb1c7522bad1eb22011c6bb19d511f21c4ab548"
+    },
+    {
+      "scenario": "S07",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "03b3d0c99c97cc98e5fcff796cb1c7522bad1eb22011c6bb19d511f21c4ab548"
+    },
+    {
+      "scenario": "S07",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "03b3d0c99c97cc98e5fcff796cb1c7522bad1eb22011c6bb19d511f21c4ab548"
+    },
+    {
+      "scenario": "S07",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "fbcefc254f031c2bfe63e75bc9636695411717ab62dd6e30700e51b5fb14917e"
+    },
+    {
+      "scenario": "S07",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "fbcefc254f031c2bfe63e75bc9636695411717ab62dd6e30700e51b5fb14917e"
+    },
+    {
+      "scenario": "S07",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "fbcefc254f031c2bfe63e75bc9636695411717ab62dd6e30700e51b5fb14917e"
+    },
+    {
+      "scenario": "S07",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "d850d78fb528f951b2ac7a5894fccb372290a0d82d520315ea7eaa25e3117604"
+    },
+    {
+      "scenario": "S07",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "d850d78fb528f951b2ac7a5894fccb372290a0d82d520315ea7eaa25e3117604"
+    },
+    {
+      "scenario": "S07",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "d850d78fb528f951b2ac7a5894fccb372290a0d82d520315ea7eaa25e3117604"
+    },
+    {
+      "scenario": "S07",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "0dfd99f1230850c064870ebd4e4e465663369064f2bac6c2bd16e5bebb49bb1b"
+    },
+    {
+      "scenario": "S07",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "0dfd99f1230850c064870ebd4e4e465663369064f2bac6c2bd16e5bebb49bb1b"
+    },
+    {
+      "scenario": "S07",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "0dfd99f1230850c064870ebd4e4e465663369064f2bac6c2bd16e5bebb49bb1b"
+    },
+    {
+      "scenario": "S07",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "03b3d0c99c97cc98e5fcff796cb1c7522bad1eb22011c6bb19d511f21c4ab548"
+    },
+    {
+      "scenario": "S07",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "03b3d0c99c97cc98e5fcff796cb1c7522bad1eb22011c6bb19d511f21c4ab548"
+    },
+    {
+      "scenario": "S07",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "03b3d0c99c97cc98e5fcff796cb1c7522bad1eb22011c6bb19d511f21c4ab548"
+    },
+    {
+      "scenario": "S07",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "fbcefc254f031c2bfe63e75bc9636695411717ab62dd6e30700e51b5fb14917e"
+    },
+    {
+      "scenario": "S07",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "fbcefc254f031c2bfe63e75bc9636695411717ab62dd6e30700e51b5fb14917e"
+    },
+    {
+      "scenario": "S07",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "fbcefc254f031c2bfe63e75bc9636695411717ab62dd6e30700e51b5fb14917e"
+    },
+    {
+      "scenario": "S07",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "d850d78fb528f951b2ac7a5894fccb372290a0d82d520315ea7eaa25e3117604"
+    },
+    {
+      "scenario": "S07",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "d850d78fb528f951b2ac7a5894fccb372290a0d82d520315ea7eaa25e3117604"
+    },
+    {
+      "scenario": "S07",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "d850d78fb528f951b2ac7a5894fccb372290a0d82d520315ea7eaa25e3117604"
+    },
+    {
+      "scenario": "S08",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "58ad2c34aeef7eb549f54c9c3bdf6380e59c8ec3dd7b88f762f67c12cdf5354a"
+    },
+    {
+      "scenario": "S08",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "58ad2c34aeef7eb549f54c9c3bdf6380e59c8ec3dd7b88f762f67c12cdf5354a"
+    },
+    {
+      "scenario": "S08",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "58ad2c34aeef7eb549f54c9c3bdf6380e59c8ec3dd7b88f762f67c12cdf5354a"
+    },
+    {
+      "scenario": "S08",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "784947adad9b71801907badf01ab6cdaa80b0a85b254b5b4eed27f3b3894a686"
+    },
+    {
+      "scenario": "S08",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "784947adad9b71801907badf01ab6cdaa80b0a85b254b5b4eed27f3b3894a686"
+    },
+    {
+      "scenario": "S08",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "784947adad9b71801907badf01ab6cdaa80b0a85b254b5b4eed27f3b3894a686"
+    },
+    {
+      "scenario": "S08",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "272e356319000747a9d6f02bfb42e71bfa36e7911b7286a4e3d5c160a4c25a1d"
+    },
+    {
+      "scenario": "S08",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "272e356319000747a9d6f02bfb42e71bfa36e7911b7286a4e3d5c160a4c25a1d"
+    },
+    {
+      "scenario": "S08",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "272e356319000747a9d6f02bfb42e71bfa36e7911b7286a4e3d5c160a4c25a1d"
+    },
+    {
+      "scenario": "S08",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "objection_attack",
+        "error_f3",
+        "socratic_scan"
+      ],
+      "prompt_hash": "180188aacf9af2c3f216dc8f71bd92005a17da8ab48656dde117296d6f8d0da5"
+    },
+    {
+      "scenario": "S08",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "objection_attack",
+        "error_f3",
+        "socratic_scan"
+      ],
+      "prompt_hash": "180188aacf9af2c3f216dc8f71bd92005a17da8ab48656dde117296d6f8d0da5"
+    },
+    {
+      "scenario": "S08",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "objection_attack",
+        "error_f3",
+        "socratic_scan"
+      ],
+      "prompt_hash": "180188aacf9af2c3f216dc8f71bd92005a17da8ab48656dde117296d6f8d0da5"
+    },
+    {
+      "scenario": "S08",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "58ad2c34aeef7eb549f54c9c3bdf6380e59c8ec3dd7b88f762f67c12cdf5354a"
+    },
+    {
+      "scenario": "S08",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "58ad2c34aeef7eb549f54c9c3bdf6380e59c8ec3dd7b88f762f67c12cdf5354a"
+    },
+    {
+      "scenario": "S08",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "58ad2c34aeef7eb549f54c9c3bdf6380e59c8ec3dd7b88f762f67c12cdf5354a"
+    },
+    {
+      "scenario": "S08",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "784947adad9b71801907badf01ab6cdaa80b0a85b254b5b4eed27f3b3894a686"
+    },
+    {
+      "scenario": "S08",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "784947adad9b71801907badf01ab6cdaa80b0a85b254b5b4eed27f3b3894a686"
+    },
+    {
+      "scenario": "S08",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "784947adad9b71801907badf01ab6cdaa80b0a85b254b5b4eed27f3b3894a686"
+    },
+    {
+      "scenario": "S08",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "272e356319000747a9d6f02bfb42e71bfa36e7911b7286a4e3d5c160a4c25a1d"
+    },
+    {
+      "scenario": "S08",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "272e356319000747a9d6f02bfb42e71bfa36e7911b7286a4e3d5c160a4c25a1d"
+    },
+    {
+      "scenario": "S08",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "272e356319000747a9d6f02bfb42e71bfa36e7911b7286a4e3d5c160a4c25a1d"
+    },
+    {
+      "scenario": "S08",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "objection_attack",
+        "error_f3",
+        "socratic_scan"
+      ],
+      "prompt_hash": "180188aacf9af2c3f216dc8f71bd92005a17da8ab48656dde117296d6f8d0da5"
+    },
+    {
+      "scenario": "S08",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "objection_attack",
+        "error_f3",
+        "socratic_scan"
+      ],
+      "prompt_hash": "180188aacf9af2c3f216dc8f71bd92005a17da8ab48656dde117296d6f8d0da5"
+    },
+    {
+      "scenario": "S08",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "objection_attack",
+        "error_f3",
+        "socratic_scan"
+      ],
+      "prompt_hash": "180188aacf9af2c3f216dc8f71bd92005a17da8ab48656dde117296d6f8d0da5"
+    },
+    {
+      "scenario": "S09",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "61c70f30b1283ac5ebae540026d3f5ba1e8c934d6cd4c18c49aeb426ee8acfe1"
+    },
+    {
+      "scenario": "S09",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "61c70f30b1283ac5ebae540026d3f5ba1e8c934d6cd4c18c49aeb426ee8acfe1"
+    },
+    {
+      "scenario": "S09",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "61c70f30b1283ac5ebae540026d3f5ba1e8c934d6cd4c18c49aeb426ee8acfe1"
+    },
+    {
+      "scenario": "S09",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "ddfb207e2493cb0a4efd9ccefaaaa6c571255ff90266a329f7a76fb3f5ad8be6"
+    },
+    {
+      "scenario": "S09",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "ddfb207e2493cb0a4efd9ccefaaaa6c571255ff90266a329f7a76fb3f5ad8be6"
+    },
+    {
+      "scenario": "S09",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "ddfb207e2493cb0a4efd9ccefaaaa6c571255ff90266a329f7a76fb3f5ad8be6"
+    },
+    {
+      "scenario": "S09",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "9fea81e5e0dfd73df557d165e61756a8e1a5302ce6a1bd52bb6237c480f4f966"
+    },
+    {
+      "scenario": "S09",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "9fea81e5e0dfd73df557d165e61756a8e1a5302ce6a1bd52bb6237c480f4f966"
+    },
+    {
+      "scenario": "S09",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "9fea81e5e0dfd73df557d165e61756a8e1a5302ce6a1bd52bb6237c480f4f966"
+    },
+    {
+      "scenario": "S09",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "strategy_piece",
+        "objection_file",
+        "analogy_rook"
+      ],
+      "prompt_hash": "e08654880e84feb31fc389a6fe2704707c8843b146e19443c1a843a1aca8328b"
+    },
+    {
+      "scenario": "S09",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "strategy_piece",
+        "objection_file",
+        "analogy_rook"
+      ],
+      "prompt_hash": "e08654880e84feb31fc389a6fe2704707c8843b146e19443c1a843a1aca8328b"
+    },
+    {
+      "scenario": "S09",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "strategy_piece",
+        "objection_file",
+        "analogy_rook"
+      ],
+      "prompt_hash": "e08654880e84feb31fc389a6fe2704707c8843b146e19443c1a843a1aca8328b"
+    },
+    {
+      "scenario": "S09",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "61c70f30b1283ac5ebae540026d3f5ba1e8c934d6cd4c18c49aeb426ee8acfe1"
+    },
+    {
+      "scenario": "S09",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "61c70f30b1283ac5ebae540026d3f5ba1e8c934d6cd4c18c49aeb426ee8acfe1"
+    },
+    {
+      "scenario": "S09",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "61c70f30b1283ac5ebae540026d3f5ba1e8c934d6cd4c18c49aeb426ee8acfe1"
+    },
+    {
+      "scenario": "S09",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "ddfb207e2493cb0a4efd9ccefaaaa6c571255ff90266a329f7a76fb3f5ad8be6"
+    },
+    {
+      "scenario": "S09",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "ddfb207e2493cb0a4efd9ccefaaaa6c571255ff90266a329f7a76fb3f5ad8be6"
+    },
+    {
+      "scenario": "S09",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "ddfb207e2493cb0a4efd9ccefaaaa6c571255ff90266a329f7a76fb3f5ad8be6"
+    },
+    {
+      "scenario": "S09",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "9fea81e5e0dfd73df557d165e61756a8e1a5302ce6a1bd52bb6237c480f4f966"
+    },
+    {
+      "scenario": "S09",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "9fea81e5e0dfd73df557d165e61756a8e1a5302ce6a1bd52bb6237c480f4f966"
+    },
+    {
+      "scenario": "S09",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "9fea81e5e0dfd73df557d165e61756a8e1a5302ce6a1bd52bb6237c480f4f966"
+    },
+    {
+      "scenario": "S09",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "strategy_piece",
+        "objection_file",
+        "analogy_rook"
+      ],
+      "prompt_hash": "e08654880e84feb31fc389a6fe2704707c8843b146e19443c1a843a1aca8328b"
+    },
+    {
+      "scenario": "S09",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "strategy_piece",
+        "objection_file",
+        "analogy_rook"
+      ],
+      "prompt_hash": "e08654880e84feb31fc389a6fe2704707c8843b146e19443c1a843a1aca8328b"
+    },
+    {
+      "scenario": "S09",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "strategy_piece",
+        "objection_file",
+        "analogy_rook"
+      ],
+      "prompt_hash": "e08654880e84feb31fc389a6fe2704707c8843b146e19443c1a843a1aca8328b"
+    },
+    {
+      "scenario": "S10",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "5f8376948e378b88ef640c16244ce35c645526d16435c042dc4b6ed0256e6cb4"
+    },
+    {
+      "scenario": "S10",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "5f8376948e378b88ef640c16244ce35c645526d16435c042dc4b6ed0256e6cb4"
+    },
+    {
+      "scenario": "S10",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "5f8376948e378b88ef640c16244ce35c645526d16435c042dc4b6ed0256e6cb4"
+    },
+    {
+      "scenario": "S10",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "4386bb39b56501b132668acd942b3272d1fe6de906a91d0187d601303d332033"
+    },
+    {
+      "scenario": "S10",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "4386bb39b56501b132668acd942b3272d1fe6de906a91d0187d601303d332033"
+    },
+    {
+      "scenario": "S10",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "4386bb39b56501b132668acd942b3272d1fe6de906a91d0187d601303d332033"
+    },
+    {
+      "scenario": "S10",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "2e2ee93ca4d5225a8959ea314fa1ea75cc7b6b56092f536cd756cc80e545e4a6"
+    },
+    {
+      "scenario": "S10",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "2e2ee93ca4d5225a8959ea314fa1ea75cc7b6b56092f536cd756cc80e545e4a6"
+    },
+    {
+      "scenario": "S10",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "2e2ee93ca4d5225a8959ea314fa1ea75cc7b6b56092f536cd756cc80e545e4a6"
+    },
+    {
+      "scenario": "S10",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "strategy_piece",
+        "analogy_rook",
+        "objection_file"
+      ],
+      "prompt_hash": "0b8287ef127958001141e875f47c174de7ccf5a733ea9ad9240563cbb21d6349"
+    },
+    {
+      "scenario": "S10",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "strategy_piece",
+        "analogy_rook",
+        "objection_file"
+      ],
+      "prompt_hash": "0b8287ef127958001141e875f47c174de7ccf5a733ea9ad9240563cbb21d6349"
+    },
+    {
+      "scenario": "S10",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "strategy_piece",
+        "analogy_rook",
+        "objection_file"
+      ],
+      "prompt_hash": "0b8287ef127958001141e875f47c174de7ccf5a733ea9ad9240563cbb21d6349"
+    },
+    {
+      "scenario": "S10",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "5f8376948e378b88ef640c16244ce35c645526d16435c042dc4b6ed0256e6cb4"
+    },
+    {
+      "scenario": "S10",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "5f8376948e378b88ef640c16244ce35c645526d16435c042dc4b6ed0256e6cb4"
+    },
+    {
+      "scenario": "S10",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "5f8376948e378b88ef640c16244ce35c645526d16435c042dc4b6ed0256e6cb4"
+    },
+    {
+      "scenario": "S10",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "4386bb39b56501b132668acd942b3272d1fe6de906a91d0187d601303d332033"
+    },
+    {
+      "scenario": "S10",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "4386bb39b56501b132668acd942b3272d1fe6de906a91d0187d601303d332033"
+    },
+    {
+      "scenario": "S10",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "4386bb39b56501b132668acd942b3272d1fe6de906a91d0187d601303d332033"
+    },
+    {
+      "scenario": "S10",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "2e2ee93ca4d5225a8959ea314fa1ea75cc7b6b56092f536cd756cc80e545e4a6"
+    },
+    {
+      "scenario": "S10",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "2e2ee93ca4d5225a8959ea314fa1ea75cc7b6b56092f536cd756cc80e545e4a6"
+    },
+    {
+      "scenario": "S10",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "2e2ee93ca4d5225a8959ea314fa1ea75cc7b6b56092f536cd756cc80e545e4a6"
+    },
+    {
+      "scenario": "S10",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "strategy_piece",
+        "analogy_rook",
+        "objection_file"
+      ],
+      "prompt_hash": "0b8287ef127958001141e875f47c174de7ccf5a733ea9ad9240563cbb21d6349"
+    },
+    {
+      "scenario": "S10",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "strategy_piece",
+        "analogy_rook",
+        "objection_file"
+      ],
+      "prompt_hash": "0b8287ef127958001141e875f47c174de7ccf5a733ea9ad9240563cbb21d6349"
+    },
+    {
+      "scenario": "S10",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "strategy_piece",
+        "analogy_rook",
+        "objection_file"
+      ],
+      "prompt_hash": "0b8287ef127958001141e875f47c174de7ccf5a733ea9ad9240563cbb21d6349"
+    },
+    {
+      "scenario": "S11",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "cff1599254ddba3ca36c2513f4d32cbd73c3932c49821d01192b6d9a43339a16"
+    },
+    {
+      "scenario": "S11",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "cff1599254ddba3ca36c2513f4d32cbd73c3932c49821d01192b6d9a43339a16"
+    },
+    {
+      "scenario": "S11",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "cff1599254ddba3ca36c2513f4d32cbd73c3932c49821d01192b6d9a43339a16"
+    },
+    {
+      "scenario": "S11",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "f5f30f38c5c638760838096cd9b19817d3077c882d30b0e55ed9769f530831a6"
+    },
+    {
+      "scenario": "S11",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "f5f30f38c5c638760838096cd9b19817d3077c882d30b0e55ed9769f530831a6"
+    },
+    {
+      "scenario": "S11",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "f5f30f38c5c638760838096cd9b19817d3077c882d30b0e55ed9769f530831a6"
+    },
+    {
+      "scenario": "S11",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "179c677a04c3d21abb85f26fd8f0b28f4d449673df5659ee46e609d989869ed1"
+    },
+    {
+      "scenario": "S11",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "179c677a04c3d21abb85f26fd8f0b28f4d449673df5659ee46e609d989869ed1"
+    },
+    {
+      "scenario": "S11",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "179c677a04c3d21abb85f26fd8f0b28f4d449673df5659ee46e609d989869ed1"
+    },
+    {
+      "scenario": "S11",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "strategy_piece",
+        "objection_file",
+        "analogy_rook"
+      ],
+      "prompt_hash": "4ed9afd773a49cb1aca7af515c6931d60e7537f13c0795f1ceed70d0e0e55584"
+    },
+    {
+      "scenario": "S11",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "strategy_piece",
+        "objection_file",
+        "analogy_rook"
+      ],
+      "prompt_hash": "4ed9afd773a49cb1aca7af515c6931d60e7537f13c0795f1ceed70d0e0e55584"
+    },
+    {
+      "scenario": "S11",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "strategy_piece",
+        "objection_file",
+        "analogy_rook"
+      ],
+      "prompt_hash": "4ed9afd773a49cb1aca7af515c6931d60e7537f13c0795f1ceed70d0e0e55584"
+    },
+    {
+      "scenario": "S11",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "cff1599254ddba3ca36c2513f4d32cbd73c3932c49821d01192b6d9a43339a16"
+    },
+    {
+      "scenario": "S11",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "cff1599254ddba3ca36c2513f4d32cbd73c3932c49821d01192b6d9a43339a16"
+    },
+    {
+      "scenario": "S11",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "cff1599254ddba3ca36c2513f4d32cbd73c3932c49821d01192b6d9a43339a16"
+    },
+    {
+      "scenario": "S11",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "f5f30f38c5c638760838096cd9b19817d3077c882d30b0e55ed9769f530831a6"
+    },
+    {
+      "scenario": "S11",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "f5f30f38c5c638760838096cd9b19817d3077c882d30b0e55ed9769f530831a6"
+    },
+    {
+      "scenario": "S11",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "f5f30f38c5c638760838096cd9b19817d3077c882d30b0e55ed9769f530831a6"
+    },
+    {
+      "scenario": "S11",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "179c677a04c3d21abb85f26fd8f0b28f4d449673df5659ee46e609d989869ed1"
+    },
+    {
+      "scenario": "S11",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "179c677a04c3d21abb85f26fd8f0b28f4d449673df5659ee46e609d989869ed1"
+    },
+    {
+      "scenario": "S11",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "179c677a04c3d21abb85f26fd8f0b28f4d449673df5659ee46e609d989869ed1"
+    },
+    {
+      "scenario": "S11",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "strategy_piece",
+        "objection_file",
+        "analogy_rook"
+      ],
+      "prompt_hash": "4ed9afd773a49cb1aca7af515c6931d60e7537f13c0795f1ceed70d0e0e55584"
+    },
+    {
+      "scenario": "S11",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "strategy_piece",
+        "objection_file",
+        "analogy_rook"
+      ],
+      "prompt_hash": "4ed9afd773a49cb1aca7af515c6931d60e7537f13c0795f1ceed70d0e0e55584"
+    },
+    {
+      "scenario": "S11",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "strategy_piece",
+        "objection_file",
+        "analogy_rook"
+      ],
+      "prompt_hash": "4ed9afd773a49cb1aca7af515c6931d60e7537f13c0795f1ceed70d0e0e55584"
+    },
+    {
+      "scenario": "S12",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "db4407dee8a39749d0b63c2816d888f9ae8d7a15094412124166b8338d2d7a20"
+    },
+    {
+      "scenario": "S12",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "db4407dee8a39749d0b63c2816d888f9ae8d7a15094412124166b8338d2d7a20"
+    },
+    {
+      "scenario": "S12",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "db4407dee8a39749d0b63c2816d888f9ae8d7a15094412124166b8338d2d7a20"
+    },
+    {
+      "scenario": "S12",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "769d886dba60521bd257919b4b34f170f93fe91b5007891f9e2ce7f00036467b"
+    },
+    {
+      "scenario": "S12",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "769d886dba60521bd257919b4b34f170f93fe91b5007891f9e2ce7f00036467b"
+    },
+    {
+      "scenario": "S12",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "769d886dba60521bd257919b4b34f170f93fe91b5007891f9e2ce7f00036467b"
+    },
+    {
+      "scenario": "S12",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "962e6e2c304771230613ee4219f46b02ea0762979eed17dc000e927fffda8bf6"
+    },
+    {
+      "scenario": "S12",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "962e6e2c304771230613ee4219f46b02ea0762979eed17dc000e927fffda8bf6"
+    },
+    {
+      "scenario": "S12",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "962e6e2c304771230613ee4219f46b02ea0762979eed17dc000e927fffda8bf6"
+    },
+    {
+      "scenario": "S12",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "compare_knights",
+        "analogy_rook",
+        "tactic_mate"
+      ],
+      "prompt_hash": "0fae054c6a64349167901643c35d7ca7198cc9d7ce4bc2e5264c1550d26f217f"
+    },
+    {
+      "scenario": "S12",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "compare_knights",
+        "analogy_rook",
+        "tactic_mate"
+      ],
+      "prompt_hash": "0fae054c6a64349167901643c35d7ca7198cc9d7ce4bc2e5264c1550d26f217f"
+    },
+    {
+      "scenario": "S12",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "compare_knights",
+        "analogy_rook",
+        "tactic_mate"
+      ],
+      "prompt_hash": "0fae054c6a64349167901643c35d7ca7198cc9d7ce4bc2e5264c1550d26f217f"
+    },
+    {
+      "scenario": "S12",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "db4407dee8a39749d0b63c2816d888f9ae8d7a15094412124166b8338d2d7a20"
+    },
+    {
+      "scenario": "S12",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "db4407dee8a39749d0b63c2816d888f9ae8d7a15094412124166b8338d2d7a20"
+    },
+    {
+      "scenario": "S12",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "db4407dee8a39749d0b63c2816d888f9ae8d7a15094412124166b8338d2d7a20"
+    },
+    {
+      "scenario": "S12",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "769d886dba60521bd257919b4b34f170f93fe91b5007891f9e2ce7f00036467b"
+    },
+    {
+      "scenario": "S12",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "769d886dba60521bd257919b4b34f170f93fe91b5007891f9e2ce7f00036467b"
+    },
+    {
+      "scenario": "S12",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "769d886dba60521bd257919b4b34f170f93fe91b5007891f9e2ce7f00036467b"
+    },
+    {
+      "scenario": "S12",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "962e6e2c304771230613ee4219f46b02ea0762979eed17dc000e927fffda8bf6"
+    },
+    {
+      "scenario": "S12",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "962e6e2c304771230613ee4219f46b02ea0762979eed17dc000e927fffda8bf6"
+    },
+    {
+      "scenario": "S12",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "962e6e2c304771230613ee4219f46b02ea0762979eed17dc000e927fffda8bf6"
+    },
+    {
+      "scenario": "S12",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "compare_knights",
+        "analogy_rook",
+        "tactic_mate"
+      ],
+      "prompt_hash": "0fae054c6a64349167901643c35d7ca7198cc9d7ce4bc2e5264c1550d26f217f"
+    },
+    {
+      "scenario": "S12",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "compare_knights",
+        "analogy_rook",
+        "tactic_mate"
+      ],
+      "prompt_hash": "0fae054c6a64349167901643c35d7ca7198cc9d7ce4bc2e5264c1550d26f217f"
+    },
+    {
+      "scenario": "S12",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "compare_knights",
+        "analogy_rook",
+        "tactic_mate"
+      ],
+      "prompt_hash": "0fae054c6a64349167901643c35d7ca7198cc9d7ce4bc2e5264c1550d26f217f"
+    },
+    {
+      "scenario": "S13",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "8d82b0bdaf6f842bee200b961d5e88373d92619d5d7ec16fb113c39b88deb723"
+    },
+    {
+      "scenario": "S13",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "8d82b0bdaf6f842bee200b961d5e88373d92619d5d7ec16fb113c39b88deb723"
+    },
+    {
+      "scenario": "S13",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "8d82b0bdaf6f842bee200b961d5e88373d92619d5d7ec16fb113c39b88deb723"
+    },
+    {
+      "scenario": "S13",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "e1f247cf102ae321f4ff5b0b573b367701ac8c860ff9183a6b224c8a016e410b"
+    },
+    {
+      "scenario": "S13",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "e1f247cf102ae321f4ff5b0b573b367701ac8c860ff9183a6b224c8a016e410b"
+    },
+    {
+      "scenario": "S13",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "e1f247cf102ae321f4ff5b0b573b367701ac8c860ff9183a6b224c8a016e410b"
+    },
+    {
+      "scenario": "S13",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "4169602fa49db33abcd3a774ab48783af42d1689827d93586d5b759ea7b62cc7"
+    },
+    {
+      "scenario": "S13",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "4169602fa49db33abcd3a774ab48783af42d1689827d93586d5b759ea7b62cc7"
+    },
+    {
+      "scenario": "S13",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "4169602fa49db33abcd3a774ab48783af42d1689827d93586d5b759ea7b62cc7"
+    },
+    {
+      "scenario": "S13",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "compare_knights",
+        "move_e4",
+        "strategy_piece"
+      ],
+      "prompt_hash": "9934db26f9ad7b5e38fb89e9054f7ab08172cdfc82949987fa4877e51ff19527"
+    },
+    {
+      "scenario": "S13",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "compare_knights",
+        "move_e4",
+        "strategy_piece"
+      ],
+      "prompt_hash": "9934db26f9ad7b5e38fb89e9054f7ab08172cdfc82949987fa4877e51ff19527"
+    },
+    {
+      "scenario": "S13",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "compare_knights",
+        "move_e4",
+        "strategy_piece"
+      ],
+      "prompt_hash": "9934db26f9ad7b5e38fb89e9054f7ab08172cdfc82949987fa4877e51ff19527"
+    },
+    {
+      "scenario": "S13",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "8d82b0bdaf6f842bee200b961d5e88373d92619d5d7ec16fb113c39b88deb723"
+    },
+    {
+      "scenario": "S13",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "8d82b0bdaf6f842bee200b961d5e88373d92619d5d7ec16fb113c39b88deb723"
+    },
+    {
+      "scenario": "S13",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "8d82b0bdaf6f842bee200b961d5e88373d92619d5d7ec16fb113c39b88deb723"
+    },
+    {
+      "scenario": "S13",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "e1f247cf102ae321f4ff5b0b573b367701ac8c860ff9183a6b224c8a016e410b"
+    },
+    {
+      "scenario": "S13",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "e1f247cf102ae321f4ff5b0b573b367701ac8c860ff9183a6b224c8a016e410b"
+    },
+    {
+      "scenario": "S13",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "e1f247cf102ae321f4ff5b0b573b367701ac8c860ff9183a6b224c8a016e410b"
+    },
+    {
+      "scenario": "S13",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "4169602fa49db33abcd3a774ab48783af42d1689827d93586d5b759ea7b62cc7"
+    },
+    {
+      "scenario": "S13",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "4169602fa49db33abcd3a774ab48783af42d1689827d93586d5b759ea7b62cc7"
+    },
+    {
+      "scenario": "S13",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "4169602fa49db33abcd3a774ab48783af42d1689827d93586d5b759ea7b62cc7"
+    },
+    {
+      "scenario": "S13",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "compare_knights",
+        "move_e4",
+        "strategy_piece"
+      ],
+      "prompt_hash": "9934db26f9ad7b5e38fb89e9054f7ab08172cdfc82949987fa4877e51ff19527"
+    },
+    {
+      "scenario": "S13",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "compare_knights",
+        "move_e4",
+        "strategy_piece"
+      ],
+      "prompt_hash": "9934db26f9ad7b5e38fb89e9054f7ab08172cdfc82949987fa4877e51ff19527"
+    },
+    {
+      "scenario": "S13",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "compare_knights",
+        "move_e4",
+        "strategy_piece"
+      ],
+      "prompt_hash": "9934db26f9ad7b5e38fb89e9054f7ab08172cdfc82949987fa4877e51ff19527"
+    },
+    {
+      "scenario": "S14",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "b3fff8d586ce4cd3329435b8ce33734dcc8317e61ed473771d1fbc401cb5f9b8"
+    },
+    {
+      "scenario": "S14",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "b3fff8d586ce4cd3329435b8ce33734dcc8317e61ed473771d1fbc401cb5f9b8"
+    },
+    {
+      "scenario": "S14",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "b3fff8d586ce4cd3329435b8ce33734dcc8317e61ed473771d1fbc401cb5f9b8"
+    },
+    {
+      "scenario": "S14",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "51d541a7e8d9f4ba056a578e48ac898727e36cc033c6fe5ff7bea5e002199861"
+    },
+    {
+      "scenario": "S14",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "51d541a7e8d9f4ba056a578e48ac898727e36cc033c6fe5ff7bea5e002199861"
+    },
+    {
+      "scenario": "S14",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "51d541a7e8d9f4ba056a578e48ac898727e36cc033c6fe5ff7bea5e002199861"
+    },
+    {
+      "scenario": "S14",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "6a3d9e1dee42f58fa82abbe26b622fa21d8ffb27236d75d56ba71864be6b38e0"
+    },
+    {
+      "scenario": "S14",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "6a3d9e1dee42f58fa82abbe26b622fa21d8ffb27236d75d56ba71864be6b38e0"
+    },
+    {
+      "scenario": "S14",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "6a3d9e1dee42f58fa82abbe26b622fa21d8ffb27236d75d56ba71864be6b38e0"
+    },
+    {
+      "scenario": "S14",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "compare_knights",
+        "strategy_piece",
+        "objection_file"
+      ],
+      "prompt_hash": "a6411d17e0374a54bb76aac0ffb0f172309afa9077056a055b33c12132ae7712"
+    },
+    {
+      "scenario": "S14",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "compare_knights",
+        "strategy_piece",
+        "objection_file"
+      ],
+      "prompt_hash": "a6411d17e0374a54bb76aac0ffb0f172309afa9077056a055b33c12132ae7712"
+    },
+    {
+      "scenario": "S14",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "compare_knights",
+        "strategy_piece",
+        "objection_file"
+      ],
+      "prompt_hash": "a6411d17e0374a54bb76aac0ffb0f172309afa9077056a055b33c12132ae7712"
+    },
+    {
+      "scenario": "S14",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "b3fff8d586ce4cd3329435b8ce33734dcc8317e61ed473771d1fbc401cb5f9b8"
+    },
+    {
+      "scenario": "S14",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "b3fff8d586ce4cd3329435b8ce33734dcc8317e61ed473771d1fbc401cb5f9b8"
+    },
+    {
+      "scenario": "S14",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "b3fff8d586ce4cd3329435b8ce33734dcc8317e61ed473771d1fbc401cb5f9b8"
+    },
+    {
+      "scenario": "S14",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "51d541a7e8d9f4ba056a578e48ac898727e36cc033c6fe5ff7bea5e002199861"
+    },
+    {
+      "scenario": "S14",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "51d541a7e8d9f4ba056a578e48ac898727e36cc033c6fe5ff7bea5e002199861"
+    },
+    {
+      "scenario": "S14",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "51d541a7e8d9f4ba056a578e48ac898727e36cc033c6fe5ff7bea5e002199861"
+    },
+    {
+      "scenario": "S14",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "6a3d9e1dee42f58fa82abbe26b622fa21d8ffb27236d75d56ba71864be6b38e0"
+    },
+    {
+      "scenario": "S14",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "6a3d9e1dee42f58fa82abbe26b622fa21d8ffb27236d75d56ba71864be6b38e0"
+    },
+    {
+      "scenario": "S14",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "6a3d9e1dee42f58fa82abbe26b622fa21d8ffb27236d75d56ba71864be6b38e0"
+    },
+    {
+      "scenario": "S14",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "compare_knights",
+        "strategy_piece",
+        "objection_file"
+      ],
+      "prompt_hash": "a6411d17e0374a54bb76aac0ffb0f172309afa9077056a055b33c12132ae7712"
+    },
+    {
+      "scenario": "S14",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "compare_knights",
+        "strategy_piece",
+        "objection_file"
+      ],
+      "prompt_hash": "a6411d17e0374a54bb76aac0ffb0f172309afa9077056a055b33c12132ae7712"
+    },
+    {
+      "scenario": "S14",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "compare_knights",
+        "strategy_piece",
+        "objection_file"
+      ],
+      "prompt_hash": "a6411d17e0374a54bb76aac0ffb0f172309afa9077056a055b33c12132ae7712"
+    },
+    {
+      "scenario": "S15",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "7dcd79d7696c19f7723069e305e63649069daa31975c5b9cbed5e7f099564bff"
+    },
+    {
+      "scenario": "S15",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "7dcd79d7696c19f7723069e305e63649069daa31975c5b9cbed5e7f099564bff"
+    },
+    {
+      "scenario": "S15",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "7dcd79d7696c19f7723069e305e63649069daa31975c5b9cbed5e7f099564bff"
+    },
+    {
+      "scenario": "S15",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "b6fcfe1304a427eb533e914dbf1be0c84e0b75473cc66ad0c1306bbd14875a11"
+    },
+    {
+      "scenario": "S15",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "b6fcfe1304a427eb533e914dbf1be0c84e0b75473cc66ad0c1306bbd14875a11"
+    },
+    {
+      "scenario": "S15",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "b6fcfe1304a427eb533e914dbf1be0c84e0b75473cc66ad0c1306bbd14875a11"
+    },
+    {
+      "scenario": "S15",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "ed7c70aa5f97d588fe17758a8a86c6d4427e1e10dccd026b07e535123b60c40d"
+    },
+    {
+      "scenario": "S15",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "ed7c70aa5f97d588fe17758a8a86c6d4427e1e10dccd026b07e535123b60c40d"
+    },
+    {
+      "scenario": "S15",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "ed7c70aa5f97d588fe17758a8a86c6d4427e1e10dccd026b07e535123b60c40d"
+    },
+    {
+      "scenario": "S15",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "objection_file",
+        "analogy_rook",
+        "objection_attack"
+      ],
+      "prompt_hash": "6910d18cdf5661f49989748e0074f6125a28023a21afe57f68cef3e8c652aea1"
+    },
+    {
+      "scenario": "S15",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "objection_file",
+        "analogy_rook",
+        "objection_attack"
+      ],
+      "prompt_hash": "6910d18cdf5661f49989748e0074f6125a28023a21afe57f68cef3e8c652aea1"
+    },
+    {
+      "scenario": "S15",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "objection_file",
+        "analogy_rook",
+        "objection_attack"
+      ],
+      "prompt_hash": "6910d18cdf5661f49989748e0074f6125a28023a21afe57f68cef3e8c652aea1"
+    },
+    {
+      "scenario": "S15",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "7dcd79d7696c19f7723069e305e63649069daa31975c5b9cbed5e7f099564bff"
+    },
+    {
+      "scenario": "S15",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "7dcd79d7696c19f7723069e305e63649069daa31975c5b9cbed5e7f099564bff"
+    },
+    {
+      "scenario": "S15",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "7dcd79d7696c19f7723069e305e63649069daa31975c5b9cbed5e7f099564bff"
+    },
+    {
+      "scenario": "S15",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "b6fcfe1304a427eb533e914dbf1be0c84e0b75473cc66ad0c1306bbd14875a11"
+    },
+    {
+      "scenario": "S15",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "b6fcfe1304a427eb533e914dbf1be0c84e0b75473cc66ad0c1306bbd14875a11"
+    },
+    {
+      "scenario": "S15",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "b6fcfe1304a427eb533e914dbf1be0c84e0b75473cc66ad0c1306bbd14875a11"
+    },
+    {
+      "scenario": "S15",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "ed7c70aa5f97d588fe17758a8a86c6d4427e1e10dccd026b07e535123b60c40d"
+    },
+    {
+      "scenario": "S15",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "ed7c70aa5f97d588fe17758a8a86c6d4427e1e10dccd026b07e535123b60c40d"
+    },
+    {
+      "scenario": "S15",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "ed7c70aa5f97d588fe17758a8a86c6d4427e1e10dccd026b07e535123b60c40d"
+    },
+    {
+      "scenario": "S15",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "objection_file",
+        "analogy_rook",
+        "objection_attack"
+      ],
+      "prompt_hash": "6910d18cdf5661f49989748e0074f6125a28023a21afe57f68cef3e8c652aea1"
+    },
+    {
+      "scenario": "S15",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "objection_file",
+        "analogy_rook",
+        "objection_attack"
+      ],
+      "prompt_hash": "6910d18cdf5661f49989748e0074f6125a28023a21afe57f68cef3e8c652aea1"
+    },
+    {
+      "scenario": "S15",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "objection_file",
+        "analogy_rook",
+        "objection_attack"
+      ],
+      "prompt_hash": "6910d18cdf5661f49989748e0074f6125a28023a21afe57f68cef3e8c652aea1"
+    },
+    {
+      "scenario": "S16",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "33e1c1e95a090178751423c26e0c01d07d388900b9def6046864b86b04b54f97"
+    },
+    {
+      "scenario": "S16",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "33e1c1e95a090178751423c26e0c01d07d388900b9def6046864b86b04b54f97"
+    },
+    {
+      "scenario": "S16",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "33e1c1e95a090178751423c26e0c01d07d388900b9def6046864b86b04b54f97"
+    },
+    {
+      "scenario": "S16",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "ec07479458ee082ecf50533e33142d96b5ce8fbaaecb2241afad0dc73d934153"
+    },
+    {
+      "scenario": "S16",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "ec07479458ee082ecf50533e33142d96b5ce8fbaaecb2241afad0dc73d934153"
+    },
+    {
+      "scenario": "S16",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "ec07479458ee082ecf50533e33142d96b5ce8fbaaecb2241afad0dc73d934153"
+    },
+    {
+      "scenario": "S16",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "19eaf5e43b0cbd8bfd23d429564311392fcd4694383b6e6f95e78d8c72f821d8"
+    },
+    {
+      "scenario": "S16",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "19eaf5e43b0cbd8bfd23d429564311392fcd4694383b6e6f95e78d8c72f821d8"
+    },
+    {
+      "scenario": "S16",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "19eaf5e43b0cbd8bfd23d429564311392fcd4694383b6e6f95e78d8c72f821d8"
+    },
+    {
+      "scenario": "S16",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "objection_attack",
+        "socratic_scan",
+        "tactic_mate"
+      ],
+      "prompt_hash": "c22b43155a18f53c1c4f27540f467d3b945cedc2e6f9a5451cb36f0b0d749ec9"
+    },
+    {
+      "scenario": "S16",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "objection_attack",
+        "socratic_scan",
+        "tactic_mate"
+      ],
+      "prompt_hash": "c22b43155a18f53c1c4f27540f467d3b945cedc2e6f9a5451cb36f0b0d749ec9"
+    },
+    {
+      "scenario": "S16",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "objection_attack",
+        "socratic_scan",
+        "tactic_mate"
+      ],
+      "prompt_hash": "c22b43155a18f53c1c4f27540f467d3b945cedc2e6f9a5451cb36f0b0d749ec9"
+    },
+    {
+      "scenario": "S16",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "33e1c1e95a090178751423c26e0c01d07d388900b9def6046864b86b04b54f97"
+    },
+    {
+      "scenario": "S16",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "33e1c1e95a090178751423c26e0c01d07d388900b9def6046864b86b04b54f97"
+    },
+    {
+      "scenario": "S16",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "33e1c1e95a090178751423c26e0c01d07d388900b9def6046864b86b04b54f97"
+    },
+    {
+      "scenario": "S16",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "ec07479458ee082ecf50533e33142d96b5ce8fbaaecb2241afad0dc73d934153"
+    },
+    {
+      "scenario": "S16",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "ec07479458ee082ecf50533e33142d96b5ce8fbaaecb2241afad0dc73d934153"
+    },
+    {
+      "scenario": "S16",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "ec07479458ee082ecf50533e33142d96b5ce8fbaaecb2241afad0dc73d934153"
+    },
+    {
+      "scenario": "S16",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "19eaf5e43b0cbd8bfd23d429564311392fcd4694383b6e6f95e78d8c72f821d8"
+    },
+    {
+      "scenario": "S16",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "19eaf5e43b0cbd8bfd23d429564311392fcd4694383b6e6f95e78d8c72f821d8"
+    },
+    {
+      "scenario": "S16",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "19eaf5e43b0cbd8bfd23d429564311392fcd4694383b6e6f95e78d8c72f821d8"
+    },
+    {
+      "scenario": "S16",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "objection_attack",
+        "socratic_scan",
+        "tactic_mate"
+      ],
+      "prompt_hash": "c22b43155a18f53c1c4f27540f467d3b945cedc2e6f9a5451cb36f0b0d749ec9"
+    },
+    {
+      "scenario": "S16",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "objection_attack",
+        "socratic_scan",
+        "tactic_mate"
+      ],
+      "prompt_hash": "c22b43155a18f53c1c4f27540f467d3b945cedc2e6f9a5451cb36f0b0d749ec9"
+    },
+    {
+      "scenario": "S16",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "objection_attack",
+        "socratic_scan",
+        "tactic_mate"
+      ],
+      "prompt_hash": "c22b43155a18f53c1c4f27540f467d3b945cedc2e6f9a5451cb36f0b0d749ec9"
+    },
+    {
+      "scenario": "S17",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "93f108b21f67e0ada468bc80ac115ff341b88f6726e401e697d4731b1c6503a5"
+    },
+    {
+      "scenario": "S17",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "93f108b21f67e0ada468bc80ac115ff341b88f6726e401e697d4731b1c6503a5"
+    },
+    {
+      "scenario": "S17",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "93f108b21f67e0ada468bc80ac115ff341b88f6726e401e697d4731b1c6503a5"
+    },
+    {
+      "scenario": "S17",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "a965043b456bbd5abd3dec22b344ef90782a47d142f6581a87183283d4329b47"
+    },
+    {
+      "scenario": "S17",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "a965043b456bbd5abd3dec22b344ef90782a47d142f6581a87183283d4329b47"
+    },
+    {
+      "scenario": "S17",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "a965043b456bbd5abd3dec22b344ef90782a47d142f6581a87183283d4329b47"
+    },
+    {
+      "scenario": "S17",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "4d5c640f33a88cd99caf4a4724409bcdb9ea6a4446391a8b548fd0eca176207c"
+    },
+    {
+      "scenario": "S17",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "4d5c640f33a88cd99caf4a4724409bcdb9ea6a4446391a8b548fd0eca176207c"
+    },
+    {
+      "scenario": "S17",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "4d5c640f33a88cd99caf4a4724409bcdb9ea6a4446391a8b548fd0eca176207c"
+    },
+    {
+      "scenario": "S17",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "objection_file",
+        "analogy_rook",
+        "strategy_piece"
+      ],
+      "prompt_hash": "50e418ffafb878035ed191405b5e64fac56c8360c8befc18542b32d96d1868c7"
+    },
+    {
+      "scenario": "S17",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "objection_file",
+        "analogy_rook",
+        "strategy_piece"
+      ],
+      "prompt_hash": "50e418ffafb878035ed191405b5e64fac56c8360c8befc18542b32d96d1868c7"
+    },
+    {
+      "scenario": "S17",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "objection_file",
+        "analogy_rook",
+        "strategy_piece"
+      ],
+      "prompt_hash": "50e418ffafb878035ed191405b5e64fac56c8360c8befc18542b32d96d1868c7"
+    },
+    {
+      "scenario": "S17",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "93f108b21f67e0ada468bc80ac115ff341b88f6726e401e697d4731b1c6503a5"
+    },
+    {
+      "scenario": "S17",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "93f108b21f67e0ada468bc80ac115ff341b88f6726e401e697d4731b1c6503a5"
+    },
+    {
+      "scenario": "S17",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "93f108b21f67e0ada468bc80ac115ff341b88f6726e401e697d4731b1c6503a5"
+    },
+    {
+      "scenario": "S17",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "a965043b456bbd5abd3dec22b344ef90782a47d142f6581a87183283d4329b47"
+    },
+    {
+      "scenario": "S17",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "a965043b456bbd5abd3dec22b344ef90782a47d142f6581a87183283d4329b47"
+    },
+    {
+      "scenario": "S17",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "a965043b456bbd5abd3dec22b344ef90782a47d142f6581a87183283d4329b47"
+    },
+    {
+      "scenario": "S17",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "4d5c640f33a88cd99caf4a4724409bcdb9ea6a4446391a8b548fd0eca176207c"
+    },
+    {
+      "scenario": "S17",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "4d5c640f33a88cd99caf4a4724409bcdb9ea6a4446391a8b548fd0eca176207c"
+    },
+    {
+      "scenario": "S17",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "4d5c640f33a88cd99caf4a4724409bcdb9ea6a4446391a8b548fd0eca176207c"
+    },
+    {
+      "scenario": "S17",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "objection_file",
+        "analogy_rook",
+        "strategy_piece"
+      ],
+      "prompt_hash": "50e418ffafb878035ed191405b5e64fac56c8360c8befc18542b32d96d1868c7"
+    },
+    {
+      "scenario": "S17",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "objection_file",
+        "analogy_rook",
+        "strategy_piece"
+      ],
+      "prompt_hash": "50e418ffafb878035ed191405b5e64fac56c8360c8befc18542b32d96d1868c7"
+    },
+    {
+      "scenario": "S17",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "objection_file",
+        "analogy_rook",
+        "strategy_piece"
+      ],
+      "prompt_hash": "50e418ffafb878035ed191405b5e64fac56c8360c8befc18542b32d96d1868c7"
+    },
+    {
+      "scenario": "S18",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "76e6c11d2acb5943d83066f8a5c6a51fbd7cc45a6f636259d16f1bdc22890a4a"
+    },
+    {
+      "scenario": "S18",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "76e6c11d2acb5943d83066f8a5c6a51fbd7cc45a6f636259d16f1bdc22890a4a"
+    },
+    {
+      "scenario": "S18",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "76e6c11d2acb5943d83066f8a5c6a51fbd7cc45a6f636259d16f1bdc22890a4a"
+    },
+    {
+      "scenario": "S18",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "801fdd48d7eb93cbbb6260274852247c8032fa174279cf7fb62c4256ae46640b"
+    },
+    {
+      "scenario": "S18",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "801fdd48d7eb93cbbb6260274852247c8032fa174279cf7fb62c4256ae46640b"
+    },
+    {
+      "scenario": "S18",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "801fdd48d7eb93cbbb6260274852247c8032fa174279cf7fb62c4256ae46640b"
+    },
+    {
+      "scenario": "S18",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "b372c36caa660b60ae7af54f135ab2da9cdeea8fd930ce6cef6a2773438da8ee"
+    },
+    {
+      "scenario": "S18",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "b372c36caa660b60ae7af54f135ab2da9cdeea8fd930ce6cef6a2773438da8ee"
+    },
+    {
+      "scenario": "S18",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "b372c36caa660b60ae7af54f135ab2da9cdeea8fd930ce6cef6a2773438da8ee"
+    },
+    {
+      "scenario": "S18",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "followup_simple",
+        "compare_knights",
+        "move_e4"
+      ],
+      "prompt_hash": "b3f0a2fe4a67e69ef957e215950e1e6c5e822fad3ab917f3bbe2c4efca68caff"
+    },
+    {
+      "scenario": "S18",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "followup_simple",
+        "compare_knights",
+        "move_e4"
+      ],
+      "prompt_hash": "b3f0a2fe4a67e69ef957e215950e1e6c5e822fad3ab917f3bbe2c4efca68caff"
+    },
+    {
+      "scenario": "S18",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "followup_simple",
+        "compare_knights",
+        "move_e4"
+      ],
+      "prompt_hash": "b3f0a2fe4a67e69ef957e215950e1e6c5e822fad3ab917f3bbe2c4efca68caff"
+    },
+    {
+      "scenario": "S18",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "76e6c11d2acb5943d83066f8a5c6a51fbd7cc45a6f636259d16f1bdc22890a4a"
+    },
+    {
+      "scenario": "S18",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "76e6c11d2acb5943d83066f8a5c6a51fbd7cc45a6f636259d16f1bdc22890a4a"
+    },
+    {
+      "scenario": "S18",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "76e6c11d2acb5943d83066f8a5c6a51fbd7cc45a6f636259d16f1bdc22890a4a"
+    },
+    {
+      "scenario": "S18",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "801fdd48d7eb93cbbb6260274852247c8032fa174279cf7fb62c4256ae46640b"
+    },
+    {
+      "scenario": "S18",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "801fdd48d7eb93cbbb6260274852247c8032fa174279cf7fb62c4256ae46640b"
+    },
+    {
+      "scenario": "S18",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "801fdd48d7eb93cbbb6260274852247c8032fa174279cf7fb62c4256ae46640b"
+    },
+    {
+      "scenario": "S18",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "b372c36caa660b60ae7af54f135ab2da9cdeea8fd930ce6cef6a2773438da8ee"
+    },
+    {
+      "scenario": "S18",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "b372c36caa660b60ae7af54f135ab2da9cdeea8fd930ce6cef6a2773438da8ee"
+    },
+    {
+      "scenario": "S18",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "b372c36caa660b60ae7af54f135ab2da9cdeea8fd930ce6cef6a2773438da8ee"
+    },
+    {
+      "scenario": "S18",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "followup_simple",
+        "compare_knights",
+        "move_e4"
+      ],
+      "prompt_hash": "b3f0a2fe4a67e69ef957e215950e1e6c5e822fad3ab917f3bbe2c4efca68caff"
+    },
+    {
+      "scenario": "S18",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "followup_simple",
+        "compare_knights",
+        "move_e4"
+      ],
+      "prompt_hash": "b3f0a2fe4a67e69ef957e215950e1e6c5e822fad3ab917f3bbe2c4efca68caff"
+    },
+    {
+      "scenario": "S18",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "followup_simple",
+        "compare_knights",
+        "move_e4"
+      ],
+      "prompt_hash": "b3f0a2fe4a67e69ef957e215950e1e6c5e822fad3ab917f3bbe2c4efca68caff"
+    },
+    {
+      "scenario": "S19",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "42b867b0fb73c197d351e9784c37d9bbe41ec758db652fc9443aa0b7da0b37cf"
+    },
+    {
+      "scenario": "S19",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "42b867b0fb73c197d351e9784c37d9bbe41ec758db652fc9443aa0b7da0b37cf"
+    },
+    {
+      "scenario": "S19",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "42b867b0fb73c197d351e9784c37d9bbe41ec758db652fc9443aa0b7da0b37cf"
+    },
+    {
+      "scenario": "S19",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "6e82026fc948cc3b5da54958dd5df57640cfa850cca19a63b7f1b5e43f6e2566"
+    },
+    {
+      "scenario": "S19",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "6e82026fc948cc3b5da54958dd5df57640cfa850cca19a63b7f1b5e43f6e2566"
+    },
+    {
+      "scenario": "S19",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "6e82026fc948cc3b5da54958dd5df57640cfa850cca19a63b7f1b5e43f6e2566"
+    },
+    {
+      "scenario": "S19",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "6485bd37dc5a3a830a5dbd7ba00ab9c053fd4a7519fb16039a1884645368af4c"
+    },
+    {
+      "scenario": "S19",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "6485bd37dc5a3a830a5dbd7ba00ab9c053fd4a7519fb16039a1884645368af4c"
+    },
+    {
+      "scenario": "S19",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "6485bd37dc5a3a830a5dbd7ba00ab9c053fd4a7519fb16039a1884645368af4c"
+    },
+    {
+      "scenario": "S19",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "concept_pin",
+        "followup_simple"
+      ],
+      "prompt_hash": "2d3b03e63c1ffd3ea8242b7431f2f6a2c8c63a61015aacbdc6f4a34677e81d85"
+    },
+    {
+      "scenario": "S19",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "concept_pin",
+        "followup_simple"
+      ],
+      "prompt_hash": "2d3b03e63c1ffd3ea8242b7431f2f6a2c8c63a61015aacbdc6f4a34677e81d85"
+    },
+    {
+      "scenario": "S19",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "concept_pin",
+        "followup_simple"
+      ],
+      "prompt_hash": "2d3b03e63c1ffd3ea8242b7431f2f6a2c8c63a61015aacbdc6f4a34677e81d85"
+    },
+    {
+      "scenario": "S19",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "42b867b0fb73c197d351e9784c37d9bbe41ec758db652fc9443aa0b7da0b37cf"
+    },
+    {
+      "scenario": "S19",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "42b867b0fb73c197d351e9784c37d9bbe41ec758db652fc9443aa0b7da0b37cf"
+    },
+    {
+      "scenario": "S19",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "42b867b0fb73c197d351e9784c37d9bbe41ec758db652fc9443aa0b7da0b37cf"
+    },
+    {
+      "scenario": "S19",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "6e82026fc948cc3b5da54958dd5df57640cfa850cca19a63b7f1b5e43f6e2566"
+    },
+    {
+      "scenario": "S19",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "6e82026fc948cc3b5da54958dd5df57640cfa850cca19a63b7f1b5e43f6e2566"
+    },
+    {
+      "scenario": "S19",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "6e82026fc948cc3b5da54958dd5df57640cfa850cca19a63b7f1b5e43f6e2566"
+    },
+    {
+      "scenario": "S19",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "6485bd37dc5a3a830a5dbd7ba00ab9c053fd4a7519fb16039a1884645368af4c"
+    },
+    {
+      "scenario": "S19",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "6485bd37dc5a3a830a5dbd7ba00ab9c053fd4a7519fb16039a1884645368af4c"
+    },
+    {
+      "scenario": "S19",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "6485bd37dc5a3a830a5dbd7ba00ab9c053fd4a7519fb16039a1884645368af4c"
+    },
+    {
+      "scenario": "S19",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "concept_pin",
+        "followup_simple"
+      ],
+      "prompt_hash": "2d3b03e63c1ffd3ea8242b7431f2f6a2c8c63a61015aacbdc6f4a34677e81d85"
+    },
+    {
+      "scenario": "S19",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "concept_pin",
+        "followup_simple"
+      ],
+      "prompt_hash": "2d3b03e63c1ffd3ea8242b7431f2f6a2c8c63a61015aacbdc6f4a34677e81d85"
+    },
+    {
+      "scenario": "S19",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "concept_pin",
+        "followup_simple"
+      ],
+      "prompt_hash": "2d3b03e63c1ffd3ea8242b7431f2f6a2c8c63a61015aacbdc6f4a34677e81d85"
+    },
+    {
+      "scenario": "S20",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "54eea8a17e8dad573284d4c74204eba5ec62ff693ae0559d3a0621ff207eb24b"
+    },
+    {
+      "scenario": "S20",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "54eea8a17e8dad573284d4c74204eba5ec62ff693ae0559d3a0621ff207eb24b"
+    },
+    {
+      "scenario": "S20",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "54eea8a17e8dad573284d4c74204eba5ec62ff693ae0559d3a0621ff207eb24b"
+    },
+    {
+      "scenario": "S20",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "3c172ca0c84cb72c82956926aa1d1f48854684753f65d46886b10f8d551558cb"
+    },
+    {
+      "scenario": "S20",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "3c172ca0c84cb72c82956926aa1d1f48854684753f65d46886b10f8d551558cb"
+    },
+    {
+      "scenario": "S20",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "3c172ca0c84cb72c82956926aa1d1f48854684753f65d46886b10f8d551558cb"
+    },
+    {
+      "scenario": "S20",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "aef0baa78907cf0376419184cb3c0b97a506cb3dc8911e4a51c73b197ce0ff4d"
+    },
+    {
+      "scenario": "S20",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "aef0baa78907cf0376419184cb3c0b97a506cb3dc8911e4a51c73b197ce0ff4d"
+    },
+    {
+      "scenario": "S20",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "aef0baa78907cf0376419184cb3c0b97a506cb3dc8911e4a51c73b197ce0ff4d"
+    },
+    {
+      "scenario": "S20",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "socratic_scan",
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "db13edecd6b4ac159f81737510e566459e1b373f39c371325c3e266ac2612257"
+    },
+    {
+      "scenario": "S20",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "socratic_scan",
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "db13edecd6b4ac159f81737510e566459e1b373f39c371325c3e266ac2612257"
+    },
+    {
+      "scenario": "S20",
+      "provider": "ollama",
+      "model": "qwen3:0.6b",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "socratic_scan",
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "db13edecd6b4ac159f81737510e566459e1b373f39c371325c3e266ac2612257"
+    },
+    {
+      "scenario": "S20",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "54eea8a17e8dad573284d4c74204eba5ec62ff693ae0559d3a0621ff207eb24b"
+    },
+    {
+      "scenario": "S20",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "54eea8a17e8dad573284d4c74204eba5ec62ff693ae0559d3a0621ff207eb24b"
+    },
+    {
+      "scenario": "S20",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "A",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "54eea8a17e8dad573284d4c74204eba5ec62ff693ae0559d3a0621ff207eb24b"
+    },
+    {
+      "scenario": "S20",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 1,
+      "examples": [],
+      "prompt_hash": "3c172ca0c84cb72c82956926aa1d1f48854684753f65d46886b10f8d551558cb"
+    },
+    {
+      "scenario": "S20",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 2,
+      "examples": [],
+      "prompt_hash": "3c172ca0c84cb72c82956926aa1d1f48854684753f65d46886b10f8d551558cb"
+    },
+    {
+      "scenario": "S20",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "B",
+      "repetition": 3,
+      "examples": [],
+      "prompt_hash": "3c172ca0c84cb72c82956926aa1d1f48854684753f65d46886b10f8d551558cb"
+    },
+    {
+      "scenario": "S20",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 1,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "aef0baa78907cf0376419184cb3c0b97a506cb3dc8911e4a51c73b197ce0ff4d"
+    },
+    {
+      "scenario": "S20",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 2,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "aef0baa78907cf0376419184cb3c0b97a506cb3dc8911e4a51c73b197ce0ff4d"
+    },
+    {
+      "scenario": "S20",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "C",
+      "repetition": 3,
+      "examples": [
+        "move_nf3",
+        "objection_file",
+        "socratic_scan"
+      ],
+      "prompt_hash": "aef0baa78907cf0376419184cb3c0b97a506cb3dc8911e4a51c73b197ce0ff4d"
+    },
+    {
+      "scenario": "S20",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 1,
+      "examples": [
+        "socratic_scan",
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "db13edecd6b4ac159f81737510e566459e1b373f39c371325c3e266ac2612257"
+    },
+    {
+      "scenario": "S20",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 2,
+      "examples": [
+        "socratic_scan",
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "db13edecd6b4ac159f81737510e566459e1b373f39c371325c3e266ac2612257"
+    },
+    {
+      "scenario": "S20",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "configuration": "D",
+      "repetition": 3,
+      "examples": [
+        "socratic_scan",
+        "tactic_mate",
+        "objection_attack"
+      ],
+      "prompt_hash": "db13edecd6b4ac159f81737510e566459e1b373f39c371325c3e266ac2612257"
+    }
+  ],
+  "real_calls_made": 0,
+  "cost_confirmation_required": true
+}

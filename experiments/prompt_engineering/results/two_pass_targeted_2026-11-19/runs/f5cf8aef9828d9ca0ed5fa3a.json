@@ -1,0 +1,225 @@
+{
+  "scenario": "S12",
+  "configuration": "E",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "ea983140d1d8a18158b95ba10498636e23ba629072c4660d2a3d3acc0fa95c64",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "f5cf8aef9828d9ca0ed5fa3a",
+  "started_utc": "2026-11-19T19:29:15.483402+00:00",
+  "category": "comparison",
+  "examples": [
+    "compare_knights",
+    "analogy_rook",
+    "tactic_mate"
+  ],
+  "context_hash": "23c3295446575b367d4bbef40cb03b04533329304c29c67289afa6f2e519c74b",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": null,
+  "raw_answer": null,
+  "usage": {
+    "prompt_tokens": 7558,
+    "completion_tokens": 821,
+    "total_tokens": 8379,
+    "cost": 0
+  },
+  "status": "validation_error",
+  "error": "first_pass_invalid",
+  "automatic_flags": [],
+  "passes": [
+    {
+      "stage": "facts",
+      "prompt_hash": "ea983140d1d8a18158b95ba10498636e23ba629072c4660d2a3d3acc0fa95c64",
+      "usage": {
+        "prompt_tokens": 3661,
+        "completion_tokens": 481,
+        "total_tokens": 4142,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 3287,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "{\n  \"question_understood\": \"L'utilisateur demande pourquoi le coup h3 est moins intéressant que Cf5 (probablement Nf5) dans la position donnée, au niveau débutant, en mode direct.\",\n  \"fact_ids\": [\n    \"board\",\n    \"candidate:h3\",\n    \"candidate:Nf5\",\n    \"engine:e1\",\n    \"engine:e2\",\n    \"engine:e3\"\n  ],\n  \"general_points\": [],\n  \"interpretations\": [\n    \"Nf5 attaque immédiatement le fou en e7 et le pion en g7, créant des menaces immédiates sur l'aile royale.\",\n    \"h3 ne développe aucune pièce et ne menace rien ; c'est un coup de préparation passif.\",\n    \"L'évaluation de Stockfish montre que Nf5 (-0,84) est nettement plus avantageux que h3 (-2,90) pour les Blancs.\",\n    \"Après h3, le pion contrôle g4, ce qui peut être exploité par l'adversaire, mais sans menace immédiate.\",\n    \"Nf5 s'inscrit dans une logique d'attaque et de gain de matériel, tandis que h3 est souvent joué pour des raisons de prophylaxis ou de sécurité du roi, ce qui n'est pas le cas ici.\"\n  ],\n  \"uncertainties\": [\n    \"Le terme 'Cf5' dans la question de l'utilisateur est interprété comme une probable erreur de frappe pour Nf5, mais cela reste une interprétation.\",\n    \"Le niveau 'beginner' pourrait suggérer de se concentrer sur les motifs tactiques simples, mais l'analyse engine montre des évaluations profondes.\"\n  ],\n  \"teaching_ideas\": [\n    \"Expliquer la différence entre un coup actif (attaque/menace) et un coup passif (préparation/sécurité).\",\n    \"Montrer comment Nf5 crée des menaces immédiates sur les cases faibles (e7, g7).\",\n    \"Démontrer que h3 contrôle g4 mais n'attaque rien, ce qui peut être un temps perdu si l'adversaire ne joue pas g4.\",\n    \"Utiliser les lignes d'engine pour illustrer concrètement l'impact des coups sur l'évaluation.\"\n  ]\n}",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 3299,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "content_plan": {
+        "question_understood": "L'utilisateur demande pourquoi le coup h3 est moins intéressant que Cf5 (probablement Nf5) dans la position donnée, au niveau débutant, en mode direct.",
+        "fact_ids": [
+          "board",
+          "candidate:h3",
+          "candidate:Nf5",
+          "engine:e1",
+          "engine:e2",
+          "engine:e3"
+        ],
+        "general_points": [],
+        "interpretations": [
+          "Nf5 attaque immédiatement le fou en e7 et le pion en g7, créant des menaces immédiates sur l'aile royale.",
+          "h3 ne développe aucune pièce et ne menace rien ; c'est un coup de préparation passif.",
+          "L'évaluation de Stockfish montre que Nf5 (-0,84) est nettement plus avantageux que h3 (-2,90) pour les Blancs.",
+          "Après h3, le pion contrôle g4, ce qui peut être exploité par l'adversaire, mais sans menace immédiate.",
+          "Nf5 s'inscrit dans une logique d'attaque et de gain de matériel, tandis que h3 est souvent joué pour des raisons de prophylaxis ou de sécurité du roi, ce qui n'est pas le cas ici."
+        ],
+        "uncertainties": [
+          "Le terme 'Cf5' dans la question de l'utilisateur est interprété comme une probable erreur de frappe pour Nf5, mais cela reste une interprétation.",
+          "Le niveau 'beginner' pourrait suggérer de se concentrer sur les motifs tactiques simples, mais l'analyse engine montre des évaluations profondes."
+        ],
+        "teaching_ideas": [
+          "Expliquer la différence entre un coup actif (attaque/menace) et un coup passif (préparation/sécurité).",
+          "Montrer comment Nf5 crée des menaces immédiates sur les cases faibles (e7, g7).",
+          "Démontrer que h3 contrôle g4 mais n'attaque rien, ce qui peut être un temps perdu si l'adversaire ne joue pas g4.",
+          "Utiliser les lignes d'engine pour illustrer concrètement l'impact des coups sur l'évaluation."
+        ]
+      },
+      "verification_errors": [
+        {
+          "rule": "move_attack_mismatch",
+          "fragment": "Nf5 s'inscrit dans une logique d'attaque et de gain de materiel, tandis que h3 est souvent joue pour des raisons de prophylaxis ou de securite du roi, ce qui n'est pas le cas ici",
+          "detail": {
+            "target": "h3"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "facts",
+      "prompt_hash": "22dc13b566bebbc0a77012ac373171a54ecc1c7e8fefdab979e8781998ab9109",
+      "usage": {
+        "prompt_tokens": 3897,
+        "completion_tokens": 340,
+        "total_tokens": 4237,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 2112,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 2329,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "{\n  \"question_understood\": \"L'utilisateur demande pourquoi le coup h3 serait moins intéressant que Cf5 (probablement Nf5) dans la position donnée, en se concentrant sur la comparaison stratégique entre ces deux coups pour un joueur débutant.\",\n  \"fact_ids\": [\n    \"board\",\n    \"candidate:h3\",\n    \"candidate:Nf5\",\n    \"engine:e2\",\n    \"engine:e3\"\n  ],\n  \"general_points\": [],\n  \"interpretations\": [\n    \"Nf5 attaque activement le roi noir, gagne un pion et mène à un avantage matériel.\",\n    \"h3 est un coup de prophylaxis ou de sécurité du roi, qui contrôle g4 mais n'attaque pas immédiatement de pièce adverse ni ne gagne de matériel dans cette position.\"\n  ],\n  \"uncertainties\": [\n    \"Le niveau 'beginner' de l'utilisateur peut ne pas saisir immédiatement les concepts de prophylaxis par rapport à l'attaque directe.\",\n    \"La notation 'Cf5' est ambiguë ; elle a été interprétée comme Nf5 (cavalier de f4 vers f5), mais pourrait signifier autre chose.\"\n  ],\n  \"teaching_ideas\": [\n    \"Comparer l'effet immédiat de Nf5 (attaque, gain de matériel) avec l'effet de h3 (contrôle d'une case, préparation au roque ou sécurité du roi).\",\n    \"Utiliser les lignes d'engines pour montrer que Nf5 mène à un meilleur score (-0,84) que h3 (-2,90) pour les Blancs dans cette position spécifique.\"\n  ]\n}",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 2340,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "content_plan": {
+        "question_understood": "L'utilisateur demande pourquoi le coup h3 serait moins intéressant que Cf5 (probablement Nf5) dans la position donnée, en se concentrant sur la comparaison stratégique entre ces deux coups pour un joueur débutant.",
+        "fact_ids": [
+          "board",
+          "candidate:h3",
+          "candidate:Nf5",
+          "engine:e2",
+          "engine:e3"
+        ],
+        "general_points": [],
+        "interpretations": [
+          "Nf5 attaque activement le roi noir, gagne un pion et mène à un avantage matériel.",
+          "h3 est un coup de prophylaxis ou de sécurité du roi, qui contrôle g4 mais n'attaque pas immédiatement de pièce adverse ni ne gagne de matériel dans cette position."
+        ],
+        "uncertainties": [
+          "Le niveau 'beginner' de l'utilisateur peut ne pas saisir immédiatement les concepts de prophylaxis par rapport à l'attaque directe.",
+          "La notation 'Cf5' est ambiguë ; elle a été interprétée comme Nf5 (cavalier de f4 vers f5), mais pourrait signifier autre chose."
+        ],
+        "teaching_ideas": [
+          "Comparer l'effet immédiat de Nf5 (attaque, gain de matériel) avec l'effet de h3 (contrôle d'une case, préparation au roque ou sécurité du roi).",
+          "Utiliser les lignes d'engines pour montrer que Nf5 mène à un meilleur score (-0,84) que h3 (-2,90) pour les Blancs dans cette position spécifique."
+        ]
+      },
+      "verification_errors": [
+        {
+          "rule": "position_forced_result_unverified",
+          "fragment": "Nf5 attaque activement le roi noir, gagne un pion et mène à un avantage matériel"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "stage": "facts",
+      "reasons": [
+        {
+          "rule": "move_attack_mismatch",
+          "fragment": "Nf5 s'inscrit dans une logique d'attaque et de gain de materiel, tandis que h3 est souvent joue pour des raisons de prophylaxis ou de securite du roi, ce qui n'est pas le cas ici",
+          "detail": {
+            "target": "h3"
+          }
+        }
+      ]
+    }
+  ],
+  "detected_errors": [
+    {
+      "rule": "move_attack_mismatch",
+      "fragment": "Nf5 s'inscrit dans une logique d'attaque et de gain de materiel, tandis que h3 est souvent joue pour des raisons de prophylaxis ou de securite du roi, ce qui n'est pas le cas ici",
+      "detail": {
+        "target": "h3"
+      }
+    },
+    {
+      "rule": "position_forced_result_unverified",
+      "fragment": "Nf5 attaque activement le roi noir, gagne un pion et mène à un avantage matériel"
+    }
+  ],
+  "fact_plan": null,
+  "final_verification": null,
+  "two_pass_version": 2,
+  "external_calls": 2,
+  "models_per_pass": [
+    "nvidia/nemotron-3.5-lightning:free",
+    "nvidia/nemotron-3.5-lightning:free"
+  ],
+  "provider_called": "openrouter",
+  "latency_ms": 5662
+}

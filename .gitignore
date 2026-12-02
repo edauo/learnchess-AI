@@ -1,0 +1,16 @@
+.env
+.venv/
+.tmp/
+.deps/
+__pycache__/
+/data/performances.sqlite3*
+/data/games.sqlite3*
+
+# Local environments, runtime data, and downloaded engine assets
+**/.env
+**/.venv/
+**/.tmp/
+**/__pycache__/
+**/.pytest_cache/
+/benchmark_engines/engines/
+/benchmark_engines/downloads/

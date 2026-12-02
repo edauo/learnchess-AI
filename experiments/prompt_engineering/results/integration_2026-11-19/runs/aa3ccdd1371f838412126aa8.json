@@ -1,0 +1,65 @@
+{
+  "scenario": "S02",
+  "configuration": "D",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "cb12bf530f27efbe1480bf97b5beb5472aa3421d9960873a54869e7dbd036fe2",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "aa3ccdd1371f838412126aa8",
+  "started_utc": "2026-11-19T18:59:53.257165+00:00",
+  "category": "move",
+  "examples": [
+    "move_nf3",
+    "move_e4",
+    "compare_knights"
+  ],
+  "context_hash": "4eda9e410286607c257ff8c6da94b525f77ba5d7f15083b03508b3faf161e92d",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": "C'est une excellente question, surtout au début d'une partie. Après 1. e4 e5, jouer **2. Nf3** ne sert pas seulement à \"sortir le cavalier\". Voici ce qui se cache derrière ce coup, expliqué de manière à ce que vous puissiez le réutiliser :\n\n### 1. Une mission immédiate : attaquer le pion e5\nC'est l'aspect le plus visible. Le cavalier sur f3 pointe directement vers le pion e5 noir. Cela force le Noir à réagir : il doit soit déplacer son pion e5, soit protéger son cavalier sur c6. C'est ce qu'on appelle **\"gagner un tempo\"** : vous occupez le Noir pendant qu'il réfléchit à votre attaque, alors que vous sortez une nouvelle pièce.\n\n### 2. Développer une pièce \"parce qu'elle a du mal\"\nAu début de la partie, les cavaliers sont un peu \"coincés\" sur leur case de départ (g1/f1). Les déplacer vers f3 ou c3 les sort de leur isolement. Le coup Nf3 est le plus courant car il prépare aussi le roque court (le roi passe par g1 vers f1, et le tour par f1 vers g1).\n\n### 3. Contrôler le centre sans avancer un pion\nContrairement à 3. d4 (qui avance un pion et l'expose), Nf3 contrôle les cases clés **d5, e4 et g5** sans risquer de pion. C'est un moyen sûr d'occuper l'espace central tout en gardant la flexibilité.\n\n### 4. L'intention réutilisable (votre \"leçon\" personnelle)\nSi vous retenez une chose de ce coup, c'est celle-ci :\n> **\"Un coup de développement ne doit pas seulement bouger une pièce, il doit avoir une fonction : attaquer, défendre, contrôler une case clé, ou préparer le roque.\"**\n\nDans la position actuelle, Nf3 remplit les deux premières fonctions : il attaque le pion e5 *et* il contrôle le centre. Si vous jouez Nf3 dans une autre partie, demandez-vous : *\"Est-ce que ce cavalier attaque quelque chose ? Contrôle-t-il le centre ? Prépare-t-il mon roque ?\"*\n\n**En résumé :** 2. Nf3 sort le cavalier de son coin, attaque le pion adverse et contrôle le centre, le tout en se prêtant parfaitement au roque court. C'est un coup \"tout-en-un\" très efficace au début d'une partie.",
+  "raw_answer": "C'est une excellente question, surtout au début d'une partie. Après 1. e4 e5, jouer **2. Nf3** ne sert pas seulement à \"sortir le cavalier\". Voici ce qui se cache derrière ce coup, expliqué de manière à ce que vous puissiez le réutiliser :\n\n### 1. Une mission immédiate : attaquer le pion e5\nC'est l'aspect le plus visible. Le cavalier sur f3 pointe directement vers le pion e5 noir. Cela force le Noir à réagir : il doit soit déplacer son pion e5, soit protéger son cavalier sur c6. C'est ce qu'on appelle **\"gagner un tempo\"** : vous occupez le Noir pendant qu'il réfléchit à votre attaque, alors que vous sortez une nouvelle pièce.\n\n### 2. Développer une pièce \"parce qu'elle a du mal\"\nAu début de la partie, les cavaliers sont un peu \"coincés\" sur leur case de départ (g1/f1). Les déplacer vers f3 ou c3 les sort de leur isolement. Le coup Nf3 est le plus courant car il prépare aussi le roque court (le roi passe par g1 vers f1, et le tour par f1 vers g1).\n\n### 3. Contrôler le centre sans avancer un pion\nContrairement à 3. d4 (qui avance un pion et l'expose), Nf3 contrôle les cases clés **d5, e4 et g5** sans risquer de pion. C'est un moyen sûr d'occuper l'espace central tout en gardant la flexibilité.\n\n### 4. L'intention réutilisable (votre \"leçon\" personnelle)\nSi vous retenez une chose de ce coup, c'est celle-ci :\n> **\"Un coup de développement ne doit pas seulement bouger une pièce, il doit avoir une fonction : attaquer, défendre, contrôler une case clé, ou préparer le roque.\"**\n\nDans la position actuelle, Nf3 remplit les deux premières fonctions : il attaque le pion e5 *et* il contrôle le centre. Si vous jouez Nf3 dans une autre partie, demandez-vous : *\"Est-ce que ce cavalier attaque quelque chose ? Contrôle-t-il le centre ? Prépare-t-il mon roque ?\"*\n\n**En résumé :** 2. Nf3 sort le cavalier de son coin, attaque le pion adverse et contrôle le centre, le tout en se prêtant parfaitement au roque court. C'est un coup \"tout-en-un\" très efficace au début d'une partie.",
+  "usage": {
+    "prompt_tokens": 2232,
+    "completion_tokens": 551,
+    "total_tokens": 2783,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "status": "generated",
+  "error": null,
+  "automatic_flags": [
+    {
+      "rule": "position_move_or_line_unverified",
+      "source": "production_validator",
+      "confirmed_by_human": false
+    }
+  ],
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reported_model": "nvidia/nemotron-3.5-lightning:free",
+  "provider_called": "openrouter",
+  "latency_ms": 13373
+}

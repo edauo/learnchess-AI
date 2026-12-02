@@ -1,0 +1,55 @@
+{
+  "scenario": "S18",
+  "configuration": "E",
+  "provider": "ollama",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "e528cfc42920f1b7d55c199259badfca7e3e1afebc0d9a9bb9c8d0478241c65c",
+  "requested_model": "qwen3:0.6b",
+  "id": "8e562c161e4e6ec11f5e0107",
+  "started_utc": "2026-11-19T19:23:56.255316+00:00",
+  "category": "followup",
+  "examples": [
+    "followup_simple",
+    "compare_knights",
+    "move_e4"
+  ],
+  "context_hash": "92b02c91d15d11bec17e49ea4238ca67e6c69823c213aef312f8db45f67b8a5a",
+  "parameters": {},
+  "model": null,
+  "answer": null,
+  "raw_answer": null,
+  "usage": null,
+  "status": "api_error",
+  "error": "ConnectError",
+  "automatic_flags": [],
+  "passes": [
+    {
+      "stage": "facts",
+      "prompt_hash": "e528cfc42920f1b7d55c199259badfca7e3e1afebc0d9a9bb9c8d0478241c65c",
+      "usage": null,
+      "parameters": {
+        "options": {
+          "temperature": 0.3,
+          "num_predict": 2048,
+          "num_ctx": 8192
+        },
+        "think": false
+      },
+      "error": "ConnectError",
+      "latency_ms": 2050,
+      "model": null
+    }
+  ],
+  "corrections": [],
+  "detected_errors": [],
+  "fact_plan": null,
+  "final_verification": null,
+  "two_pass_version": 1,
+  "external_calls": 1,
+  "models_per_pass": [
+    null
+  ],
+  "provider_called": "ollama",
+  "latency_ms": 2054
+}

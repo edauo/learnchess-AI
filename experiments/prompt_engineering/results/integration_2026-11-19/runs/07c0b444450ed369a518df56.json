@@ -1,0 +1,55 @@
+{
+  "scenario": "S18",
+  "configuration": "B",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "801fdd48d7eb93cbbb6260274852247c8032fa174279cf7fb62c4256ae46640b",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "07c0b444450ed369a518df56",
+  "started_utc": "2026-11-19T19:00:10.064379+00:00",
+  "category": "followup",
+  "examples": [],
+  "context_hash": "92b02c91d15d11bec17e49ea4238ca67e6c69823c213aef312f8db45f67b8a5a",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": "Imagine que le centre, c'est le cœur de l'échiquier. Si tu le contrôles, c'est comme si tu avais la clé de la ville.\n\n**Pourquoi c'est utile ?**\n1.  **C'est le raccourci :** Les pièces (cavaliers, fous) se déplacent plus vite au centre. C'est comme être au centre d'un village plutôt qu'au bout d'une rue sans issue : tu peux aller partout plus rapidement.\n2.  **C'est la sécurité :** Si tu tiens le centre, tu empêches l'adversaire d'y installer ses pièces en sécurité. C'est comme bloquer l'entrée d'un parking : personne ne peut se garer tranquillement.\n\n**En résumé :**\nContrôler le centre, c'est avoir la mainmise sur le jeu. Ça donne à tes pièces plus d'options et complique la vie de ton adversaire. C'est la base pour lancer une attaque ou simplement avoir un bon positionnement.",
+  "raw_answer": "Imagine que le centre, c'est le cœur de l'échiquier. Si tu le contrôles, c'est comme si tu avais la clé de la ville.\n\n**Pourquoi c'est utile ?**\n1.  **C'est le raccourci :** Les pièces (cavaliers, fous) se déplacent plus vite au centre. C'est comme être au centre d'un village plutôt qu'au bout d'une rue sans issue : tu peux aller partout plus rapidement.\n2.  **C'est la sécurité :** Si tu tiens le centre, tu empêches l'adversaire d'y installer ses pièces en sécurité. C'est comme bloquer l'entrée d'un parking : personne ne peut se garer tranquillement.\n\n**En résumé :**\nContrôler le centre, c'est avoir la mainmise sur le jeu. Ça donne à tes pièces plus d'options et complique la vie de ton adversaire. C'est la base pour lancer une attaque ou simplement avoir un bon positionnement.",
+  "usage": {
+    "prompt_tokens": 411,
+    "completion_tokens": 204,
+    "total_tokens": 615,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "status": "generated",
+  "error": null,
+  "automatic_flags": [],
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reported_model": "nvidia/nemotron-3.5-lightning:free",
+  "provider_called": "openrouter",
+  "latency_ms": 1766
+}

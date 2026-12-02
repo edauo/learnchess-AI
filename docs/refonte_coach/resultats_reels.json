@@ -1,0 +1,206 @@
+{
+  "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+  "tests": [
+    {
+      "pipeline": "reference_locale",
+      "provider": "local",
+      "question": "Pourquoi h3 est-il intéressant dans cette position ?",
+      "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+      "result": {
+        "text": "Stockfish place Nf5 en tête à cette profondeur.\n\nÀ examiner · 5. h3.\n\nEn imposant h3 · 5. h3 5… d5.\n\nÉcart calculé pour les Blancs · 1,54 pion(s) en faveur de la continuation de référence.\n\nLa réponse calculée illustre une conséquence possible du coup.\n\nh3 avance le pion de h2 à h3. Depuis h3, ce pion contrôle g4.\n\nFaits vérifiés\n• Après d5, la pièce déplacée attaque pion en e4.\n• d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+        "source": "local"
+      }
+    },
+    {
+      "pipeline": "conversation",
+      "provider": "ollama",
+      "question": "Comment fonctionne la défense sicilienne ?",
+      "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+      "result": {
+        "provider_requested": "ollama",
+        "provider_called": "ollama",
+        "provider_used": null,
+        "model": null,
+        "status": "provider_error",
+        "source": "erreur fournisseur",
+        "error_code": "ConnectError",
+        "text": "Impossible de joindre Ollama. Démarrez son serveur et vérifiez OLLAMA_URL."
+      },
+      "events": [
+        {
+          "event": "coach.agent_capability",
+          "request_id": null,
+          "provider": "ollama",
+          "native": false
+        },
+        {
+          "event": "llm.attempt",
+          "request_id": null,
+          "provider_called": "ollama",
+          "timeout_seconds": 25.0,
+          "task": "agent",
+          "output_format": "text"
+        },
+        {
+          "event": "llm.call",
+          "request_id": null,
+          "provider_called": "ollama",
+          "outcome": "failed",
+          "reason": "ConnectError",
+          "error_type": "ConnectError",
+          "http_status": null,
+          "response_received": false,
+          "model_content_received": false,
+          "finish_reason": null,
+          "duration_ms": 2062,
+          "generation_ms": null
+        },
+        {
+          "event": "coach.agent_loop",
+          "request_id": null,
+          "duration_ms": 3591,
+          "tools": 0,
+          "searches": 0
+        }
+      ]
+    },
+    {
+      "pipeline": "conversation",
+      "provider": "openrouter",
+      "question": "Comment fonctionne la défense sicilienne ?",
+      "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+      "result": {
+        "source": "openrouter",
+        "text": "La défense sicilienne (1. e4 c5) vise à contrôler le centre d’un coup de pion et à laisser les Noirs développer leurs pièces de manière dynamique plutôt que de former une structure de pions fermée comme dans le jeu 1. e4 e5. Après les coups que tu montres (1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 …), la partie se dirige vers des structures classiques de la Sicilienne, souvent avec un cavalier noir sur f6 et un pion d4 blanc.\n\nLes idées principales pour les Noirs sont :\n- **Contester le centre** avec …d5 ou …e5 à la clé, en utilisant le coup de pion c5 comme levier.\n- **Développer les pièces** (cavalier sur f6, fou sur g7, roi roqué) tout en gardant la possibilité d’un contre‑attaque sur l’aile royale.\n- **Éviter les pièges tactiques** typiques (comme l’attaque du fou sur b4 ou les attaques précoces contre le roi roqué).\n\nPour les Blancs, les plans typiques consistent à soutenir le centre par e5, à développer les cavaliers vers f3 et c3, puis à choisir entre une attaque sur l’aile reine (f4, Qf3) ou un jeu plus positionnel avec O-O et Rd1.\n\nSi tu as une position précise en tête ou une question sur un coup particulier, dis‑le‑moi et on pourra l’analyser ensemble.",
+        "validation": {
+          "status": "checked",
+          "scope": "recognized_deterministic_claims",
+          "complete": false
+        },
+        "provider_requested": "openrouter",
+        "provider_called": "openrouter",
+        "provider_used": "openrouter",
+        "model": "nvidia/nemotron-3.5-lightning:free",
+        "status": "ok"
+      },
+      "events": [
+        {
+          "event": "coach.agent_capability",
+          "request_id": null,
+          "provider": "openrouter",
+          "native": true
+        },
+        {
+          "event": "llm.attempt",
+          "request_id": null,
+          "provider_called": "openrouter",
+          "timeout_seconds": 25.0,
+          "task": "agent",
+          "output_format": "native_tools"
+        },
+        {
+          "event": "llm.call",
+          "request_id": null,
+          "provider_called": "openrouter",
+          "outcome": "success",
+          "http_status": 200,
+          "response_received": true,
+          "model_content_received": true,
+          "finish_reason": "stop",
+          "duration_ms": 3659,
+          "generation_ms": null
+        },
+        {
+          "event": "coach.agent_validation",
+          "request_id": null,
+          "accepted": true,
+          "protocol": "native"
+        },
+        {
+          "event": "coach.agent_loop",
+          "request_id": null,
+          "duration_ms": 3877,
+          "tools": 0,
+          "searches": 0
+        }
+      ]
+    },
+    {
+      "pipeline": "conversation",
+      "provider": "openrouter",
+      "question": "Pourquoi h3 est-il intéressant dans cette position ?",
+      "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+      "result": {
+        "provider_requested": "openrouter",
+        "provider_called": "openrouter",
+        "provider_used": null,
+        "model": null,
+        "status": "provider_error",
+        "source": "erreur fournisseur",
+        "error_code": "position_move_or_line_unverified",
+        "text": "NVIDIA via OpenRouter · La génération a échoué ou la réponse n’a pas passé la validation du coach."
+      },
+      "events": [
+        {
+          "event": "llm.attempt",
+          "request_id": null,
+          "provider_called": "openrouter",
+          "timeout_seconds": 25.0,
+          "task": "agent",
+          "output_format": "native_tools"
+        },
+        {
+          "event": "llm.call",
+          "request_id": null,
+          "provider_called": "openrouter",
+          "outcome": "success",
+          "http_status": 200,
+          "response_received": true,
+          "model_content_received": true,
+          "finish_reason": "stop",
+          "duration_ms": 6188,
+          "generation_ms": null
+        },
+        {
+          "event": "coach.agent_validation",
+          "request_id": null,
+          "accepted": false,
+          "reason": "position_move_or_line_unverified"
+        },
+        {
+          "event": "llm.attempt",
+          "request_id": null,
+          "provider_called": "openrouter",
+          "timeout_seconds": 25.0,
+          "task": "agent",
+          "output_format": "native_tools"
+        },
+        {
+          "event": "llm.call",
+          "request_id": null,
+          "provider_called": "openrouter",
+          "outcome": "success",
+          "http_status": 200,
+          "response_received": true,
+          "model_content_received": true,
+          "finish_reason": "stop",
+          "duration_ms": 4236,
+          "generation_ms": null
+        },
+        {
+          "event": "coach.agent_validation",
+          "request_id": null,
+          "accepted": false,
+          "reason": "position_move_or_line_unverified"
+        },
+        {
+          "event": "coach.agent_loop",
+          "request_id": null,
+          "duration_ms": 10437,
+          "tools": 0,
+          "searches": 0
+        }
+      ]
+    }
+  ]
+}

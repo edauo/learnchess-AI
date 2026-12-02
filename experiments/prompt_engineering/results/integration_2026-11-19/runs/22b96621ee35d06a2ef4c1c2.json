@@ -1,0 +1,59 @@
+{
+  "scenario": "S18",
+  "configuration": "D",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "b3f0a2fe4a67e69ef957e215950e1e6c5e822fad3ab917f3bbe2c4efca68caff",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "22b96621ee35d06a2ef4c1c2",
+  "started_utc": "2026-11-19T19:00:08.706112+00:00",
+  "category": "followup",
+  "examples": [
+    "followup_simple",
+    "compare_knights",
+    "move_e4"
+  ],
+  "context_hash": "92b02c91d15d11bec17e49ea4238ca67e6c69823c213aef312f8db45f67b8a5a",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": "Imagine que le centre, c'est le cœur de l'échiquier. Si tu le contrôles, c'est comme si tu avais la clé du royaume : tes pièces peuvent aller où elles veulent plus vite, et l'adversaire butte sur des cases difficiles à prendre. Prendre l'espace au centre, c'est un peu comme réserver les places les plus centrales dans une salle : ça t'avantage, ça gêne l'adversaire, et ça ouvre des lignes pour tes fous et ta reine. C'est la base pour que tout le reste fonctionne plus facilement.",
+  "raw_answer": "Imagine que le centre, c'est le cœur de l'échiquier. Si tu le contrôles, c'est comme si tu avais la clé du royaume : tes pièces peuvent aller où elles veulent plus vite, et l'adversaire butte sur des cases difficiles à prendre. Prendre l'espace au centre, c'est un peu comme réserver les places les plus centrales dans une salle : ça t'avantage, ça gêne l'adversaire, et ça ouvre des lignes pour tes fous et ta reine. C'est la base pour que tout le reste fonctionne plus facilement.",
+  "usage": {
+    "prompt_tokens": 874,
+    "completion_tokens": 119,
+    "total_tokens": 993,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "status": "generated",
+  "error": null,
+  "automatic_flags": [],
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reported_model": "nvidia/nemotron-3.5-lightning:free",
+  "provider_called": "openrouter",
+  "latency_ms": 1352
+}

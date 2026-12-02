@@ -1,0 +1,35 @@
+{
+  "scenario": "S02",
+  "configuration": "D",
+  "provider": "ollama",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "cb12bf530f27efbe1480bf97b5beb5472aa3421d9960873a54869e7dbd036fe2",
+  "requested_model": "qwen3:0.6b",
+  "id": "bb0428ec492b8758fa5f0d15",
+  "started_utc": "2026-11-19T19:23:44.236605+00:00",
+  "category": "move",
+  "examples": [
+    "move_nf3",
+    "move_e4",
+    "compare_knights"
+  ],
+  "context_hash": "4eda9e410286607c257ff8c6da94b525f77ba5d7f15083b03508b3faf161e92d",
+  "parameters": {
+    "options": {
+      "temperature": 0.3,
+      "num_predict": 2048,
+      "num_ctx": 8192
+    },
+    "think": false
+  },
+  "model": null,
+  "answer": null,
+  "raw_answer": null,
+  "usage": null,
+  "status": "api_error",
+  "error": "ConnectError",
+  "automatic_flags": [],
+  "provider_called": "ollama",
+  "latency_ms": 2064
+}

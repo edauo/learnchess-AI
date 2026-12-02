@@ -1,0 +1,86 @@
+{
+  "scenario": "S02",
+  "configuration": "D",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "cb12bf530f27efbe1480bf97b5beb5472aa3421d9960873a54869e7dbd036fe2",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "aa3ccdd1371f838412126aa8",
+  "started_utc": "2026-11-19T19:23:34.080996+00:00",
+  "category": "move",
+  "examples": [
+    "move_nf3",
+    "move_e4",
+    "compare_knights"
+  ],
+  "context_hash": "4eda9e410286607c257ff8c6da94b525f77ba5d7f15083b03508b3faf161e92d",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": "C'est une excellente question, surtout au début d'une partie. Après 1. e4 e5, jouer **2. Nf3** n'est pas juste un déplacement de pièce ; c'est un choix stratégique qui pose les bases du développement.\n\nVoici pourquoi ce coup est si courant et utile, en lien avec le contexte de votre position :\n\n### 1. Le principe du \"tempo\" et du développement\nL'objectif premier des Blancs est de sortir ses pièces (cavaliers, fous) de leur case de départ pour qu'elles participent au jeu. Le cavalier en g1 est un peu \"en dormance\". En jouant **Nf3**, vous le sortez de son \"garage\" et vous lui donnez une mission immédiate.\n\n### 2. L'attaque du pion e5\nC'est l'effet le plus direct dans votre position. Le cavalier en f3 **attaque le pion e5 des Noirs**.\n*   Les Noirs doivent y répondre. Soit ils le défendent, soit ils le déplacent.\n*   Même s'ils ne font rien tout de suite, ce pion est \"menacé\", ce qui freine un peu le développement noir et oblige à réfléchir à la défense.\n\n### 3. Le contrôle du centre\nBien que le cavalier ne contrôle pas la case centrale d4 ou e5 de manière aussi directe qu'un pion, sa position en f3 lui permet de regarder ces cases. Dans la variante que vous avez vue dans les preuves (la ligne principale), après 3. d4, le pion e4 devient solide, et le cavalier en f3 soutient cette structure en regardant la case e5.\n\n### 4. La préparation du roque\nC'est un point souvent négligé par les débutants. Pour pouvoir roquer à l'avenir (roque court, O-O), le roi doit être en sécurité et la tour sur la case f1 doit être connectée. En développant le cavalier en f3, vous libérez souvent la case g1 pour le roi, et vous préparez l'échiquier pour que le roque soit possible et efficace.\n\n### En résumé\nDire que \"le cavalier va de g1 à f3\" est un fait, mais c'est incomplet. C'est comme dire \"j'allume la lumière\". La question \"pourquoi\" est bien plus intéressante : vous développez une pièce, vous pressez le pion adverse, et vous préparez vos roques.\n\n**Pour un joueur débutant**, l'intention principale à retenir est simple : **\"Je sors mon cavalier pour qu'il aide à contrôler le centre et qu'il soit prêt pour la suite de la partie.\"**",
+  "raw_answer": "C'est une excellente question, surtout au début d'une partie. Après 1. e4 e5, jouer **2. Nf3** n'est pas juste un déplacement de pièce ; c'est un choix stratégique qui pose les bases du développement.\n\nVoici pourquoi ce coup est si courant et utile, en lien avec le contexte de votre position :\n\n### 1. Le principe du \"tempo\" et du développement\nL'objectif premier des Blancs est de sortir ses pièces (cavaliers, fous) de leur case de départ pour qu'elles participent au jeu. Le cavalier en g1 est un peu \"en dormance\". En jouant **Nf3**, vous le sortez de son \"garage\" et vous lui donnez une mission immédiate.\n\n### 2. L'attaque du pion e5\nC'est l'effet le plus direct dans votre position. Le cavalier en f3 **attaque le pion e5 des Noirs**.\n*   Les Noirs doivent y répondre. Soit ils le défendent, soit ils le déplacent.\n*   Même s'ils ne font rien tout de suite, ce pion est \"menacé\", ce qui freine un peu le développement noir et oblige à réfléchir à la défense.\n\n### 3. Le contrôle du centre\nBien que le cavalier ne contrôle pas la case centrale d4 ou e5 de manière aussi directe qu'un pion, sa position en f3 lui permet de regarder ces cases. Dans la variante que vous avez vue dans les preuves (la ligne principale), après 3. d4, le pion e4 devient solide, et le cavalier en f3 soutient cette structure en regardant la case e5.\n\n### 4. La préparation du roque\nC'est un point souvent négligé par les débutants. Pour pouvoir roquer à l'avenir (roque court, O-O), le roi doit être en sécurité et la tour sur la case f1 doit être connectée. En développant le cavalier en f3, vous libérez souvent la case g1 pour le roi, et vous préparez l'échiquier pour que le roque soit possible et efficace.\n\n### En résumé\nDire que \"le cavalier va de g1 à f3\" est un fait, mais c'est incomplet. C'est comme dire \"j'allume la lumière\". La question \"pourquoi\" est bien plus intéressante : vous développez une pièce, vous pressez le pion adverse, et vous préparez vos roques.\n\n**Pour un joueur débutant**, l'intention principale à retenir est simple : **\"Je sors mon cavalier pour qu'il aide à contrôler le centre et qu'il soit prêt pour la suite de la partie.\"**",
+  "usage": {
+    "prompt_tokens": 2232,
+    "completion_tokens": 560,
+    "total_tokens": 2792,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "status": "generated",
+  "error": null,
+  "automatic_flags": [
+    {
+      "rule": "position_move_or_line_unverified",
+      "source": "production_validator",
+      "confirmed_by_human": false
+    }
+  ],
+  "request_ms": 5337,
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reported_model": "nvidia/nemotron-3.5-lightning:free",
+  "final_verification": {
+    "errors": [
+      {
+        "rule": "position_move_or_line_unverified",
+        "fragment": "Pour pouvoir roquer à l'avenir (roque court, O-O), le roi doit être en sécurité et la tour sur la case f1 doit être connectée"
+      }
+    ],
+    "warnings": [
+      {
+        "rule": "strategic_interpretations_require_review"
+      }
+    ],
+    "claims_checked": 8,
+    "scope": "recognized_deterministic_claims_only",
+    "writing": {
+      "exact_repetitions": 0,
+      "formulaic_praise": 1
+    },
+    "passed_detected_checks": false
+  },
+  "provider_called": "openrouter",
+  "latency_ms": 5392
+}

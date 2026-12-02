@@ -1,0 +1,211 @@
+{
+  "scenario": "S02",
+  "configuration": "E",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "7e1598a36eca3602255816e7652a506a4c4ffa7ce9f595253a044097e2e3ee34",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "8de2bb7230ea2d4fc23d8ee5",
+  "started_utc": "2026-11-19T19:23:58.325439+00:00",
+  "category": "move",
+  "examples": [
+    "move_nf3",
+    "compare_knights",
+    "followup_simple"
+  ],
+  "context_hash": "4eda9e410286607c257ff8c6da94b525f77ba5d7f15083b03508b3faf161e92d",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": null,
+  "raw_answer": null,
+  "usage": {
+    "prompt_tokens": 4775,
+    "completion_tokens": 744,
+    "total_tokens": 5519,
+    "cost": 0
+  },
+  "status": "validation_error",
+  "error": "first_pass_invalid",
+  "automatic_flags": [],
+  "passes": [
+    {
+      "stage": "facts",
+      "prompt_hash": "7e1598a36eca3602255816e7652a506a4c4ffa7ce9f595253a044097e2e3ee34",
+      "usage": {
+        "prompt_tokens": 2378,
+        "completion_tokens": 411,
+        "total_tokens": 2789,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 3492,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "{\n  \"question_understood\": \"Le joueur demande pourquoi on développe le cavalier en f3 après les coups initiaux 1. e4 e5. Il cherche la justification stratégique de ce coup classique.\",\n  \"fact_ids\": [\n    \"center_control\"\n  ],\n  \"general_points\": [\n    \"Le coup Nf3 contrôle la case e5, clé du centre après 1. e4 e5.\",\n    \"Il prépare le roque court et l'activité du fou sur c1.\",\n    \"Il menace immédiatement d4, forçant Noire à réagir et définissant la structure du centre.\",\n    \"C'est le développement le plus courant et le plus solide pour les débutants.\"\n  ],\n  \"interpretations\": [\n    \"Développer le cavalier en f3 est le moyen le plus direct de contester le centre noir immédiatement après 1. e4 e5.\",\n    \"Si Noire joue 1... e5, les Blancs cherchent souvent à reprendre le centre par d4, et Nf3 est le premier pas pour y tendre sans perdre de temps.\",\n    \"Nf3 prépare aussi les combinaisons typiques comme le jeu du cavalier vers d5 ou f5 selon la suite.\"\n  ],\n  \"uncertainties\": [\n    \"Le choix entre Nf3 et d'autres développements (comme Bc4 ou Nc6) dépend de la réponse de Noire et du système spécifique visé.\",\n    \"L'efficacité de Nf3 peut varier selon que Noire joue 1... e5, 1... c5 (Sicilien) ou d'autres réponses.\"\n  ],\n  \"teaching_ideas\": [\n    \"Montrez comment Nf3 contrôle e5 et prépare d4.\",\n    \"Expliquez que ce coup ne perd pas de temps et prépare le roque.\",\n    \"Utilisez la position donnée pour illustrer l'attaque immédiate sur le pion e5.\"\n  ]\n}",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 3502,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "content_plan": {
+        "question_understood": "Le joueur demande pourquoi on développe le cavalier en f3 après les coups initiaux 1. e4 e5. Il cherche la justification stratégique de ce coup classique.",
+        "fact_ids": [
+          "center_control"
+        ],
+        "general_points": [
+          "Le coup Nf3 contrôle la case e5, clé du centre après 1. e4 e5.",
+          "Il prépare le roque court et l'activité du fou sur c1.",
+          "Il menace immédiatement d4, forçant Noire à réagir et définissant la structure du centre.",
+          "C'est le développement le plus courant et le plus solide pour les débutants."
+        ],
+        "interpretations": [
+          "Développer le cavalier en f3 est le moyen le plus direct de contester le centre noir immédiatement après 1. e4 e5.",
+          "Si Noire joue 1... e5, les Blancs cherchent souvent à reprendre le centre par d4, et Nf3 est le premier pas pour y tendre sans perdre de temps.",
+          "Nf3 prépare aussi les combinaisons typiques comme le jeu du cavalier vers d5 ou f5 selon la suite."
+        ],
+        "uncertainties": [
+          "Le choix entre Nf3 et d'autres développements (comme Bc4 ou Nc6) dépend de la réponse de Noire et du système spécifique visé.",
+          "L'efficacité de Nf3 peut varier selon que Noire joue 1... e5, 1... c5 (Sicilien) ou d'autres réponses."
+        ],
+        "teaching_ideas": [
+          "Montrez comment Nf3 contrôle e5 et prépare d4.",
+          "Expliquez que ce coup ne perd pas de temps et prépare le roque.",
+          "Utilisez la position donnée pour illustrer l'attaque immédiate sur le pion e5."
+        ]
+      },
+      "verification_errors": [
+        {
+          "rule": "unknown_or_duplicate_fact_id"
+        }
+      ]
+    },
+    {
+      "stage": "facts",
+      "prompt_hash": "84d30bf1051602afa6e4ef7f624e9228c4dcdeabb1d8633b37de392cdfc7eb1e",
+      "usage": {
+        "prompt_tokens": 2397,
+        "completion_tokens": 333,
+        "total_tokens": 2730,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 2112,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 2874,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "{\n  \"question_understood\": \"Le joueur débutant demande pourquoi on développe le cavalier en f3 après les coups initiaux e4 e5.\",\n  \"fact_ids\": [\n    \"center_control\"\n  ],\n  \"general_points\": [\n    \"Le coup Nf3 contrôle la case e5 et prépare le roque court.\",\n    \"Il prépare l'avance de pion en e4 ou d4, renforçant le centre.\",\n    \"Le cavalier en f3 est actif et menace d'attaquer le pion en e5.\",\n    \"C'est le développement standard dans l'ouverture classique.\"\n  ],\n  \"interpretations\": [\n    \"Développer le cavalier en f3 est la première étape du développement harmonieux des pièces.\",\n    \"Cela prépare les coups suivants comme d4 ou e5 selon la réponse noire.\",\n    \"Le cavalier en f3 soutient le contrôle du centre sans bloquer les autres pièces.\"\n  ],\n  \"uncertainties\": [\n    \"L'efficacité exacte dépend de la réponse de Noire (par exemple ... Nc6 ou ... e5).\",\n    \"Si Noire joue ... e5 immédiatement, le cavalier en f3 peut être légèrement moins optimal que d'autres développements.\"\n  ],\n  \"teaching_ideas\": [\n    \"Montrez comment Nf3 contrôle e5 et prépare le centre.\",\n    \"Expliquez que c'est le coup standard pour commencer le développement des pièces mineures.\",\n    \"Soulignez que le cavalier en f3 est prêt à soutenir d4 ou à échanger si nécessaire.\"\n  ]\n}",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 2886,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "content_plan": {
+        "question_understood": "Le joueur débutant demande pourquoi on développe le cavalier en f3 après les coups initiaux e4 e5.",
+        "fact_ids": [
+          "center_control"
+        ],
+        "general_points": [
+          "Le coup Nf3 contrôle la case e5 et prépare le roque court.",
+          "Il prépare l'avance de pion en e4 ou d4, renforçant le centre.",
+          "Le cavalier en f3 est actif et menace d'attaquer le pion en e5.",
+          "C'est le développement standard dans l'ouverture classique."
+        ],
+        "interpretations": [
+          "Développer le cavalier en f3 est la première étape du développement harmonieux des pièces.",
+          "Cela prépare les coups suivants comme d4 ou e5 selon la réponse noire.",
+          "Le cavalier en f3 soutient le contrôle du centre sans bloquer les autres pièces."
+        ],
+        "uncertainties": [
+          "L'efficacité exacte dépend de la réponse de Noire (par exemple ... Nc6 ou ... e5).",
+          "Si Noire joue ... e5 immédiatement, le cavalier en f3 peut être légèrement moins optimal que d'autres développements."
+        ],
+        "teaching_ideas": [
+          "Montrez comment Nf3 contrôle e5 et prépare le centre.",
+          "Expliquez que c'est le coup standard pour commencer le développement des pièces mineures.",
+          "Soulignez que le cavalier en f3 est prêt à soutenir d4 ou à échanger si nécessaire."
+        ]
+      },
+      "verification_errors": [
+        {
+          "rule": "unknown_or_duplicate_fact_id"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "stage": "facts",
+      "reasons": [
+        {
+          "rule": "unknown_or_duplicate_fact_id"
+        }
+      ]
+    }
+  ],
+  "detected_errors": [
+    {
+      "rule": "unknown_or_duplicate_fact_id"
+    },
+    {
+      "rule": "unknown_or_duplicate_fact_id"
+    }
+  ],
+  "fact_plan": null,
+  "final_verification": null,
+  "two_pass_version": 1,
+  "external_calls": 2,
+  "models_per_pass": [
+    "nvidia/nemotron-3.5-lightning:free",
+    "nvidia/nemotron-3.5-lightning:free"
+  ],
+  "provider_called": "openrouter",
+  "latency_ms": 6399
+}

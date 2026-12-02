@@ -1,0 +1,214 @@
+{
+  "scenario": "S15",
+  "configuration": "E",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "e2194bf2456807ab40a4a28f2ffa4a9f01942055d7e2374371005a2caa10a52d",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "d516d3b7a42a2d715d94e7d0",
+  "started_utc": "2026-11-19T19:28:57.647670+00:00",
+  "category": "objection",
+  "examples": [
+    "objection_file",
+    "analogy_rook",
+    "tactic_mate"
+  ],
+  "context_hash": "ee0be02f5de890dcefd5950d8ac68ebb5094a0db9836f95f72bcb60a5bf6d81b",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": null,
+  "raw_answer": null,
+  "usage": {
+    "prompt_tokens": 6096,
+    "completion_tokens": 880,
+    "total_tokens": 6976,
+    "cost": 0
+  },
+  "status": "validation_error",
+  "error": "first_pass_invalid",
+  "automatic_flags": [],
+  "passes": [
+    {
+      "stage": "facts",
+      "prompt_hash": "e2194bf2456807ab40a4a28f2ffa4a9f01942055d7e2374371005a2caa10a52d",
+      "usage": {
+        "prompt_tokens": 2952,
+        "completion_tokens": 516,
+        "total_tokens": 3468,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 3576,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "{\n  \"question_understood\": \"Le joueur remet en cause le coup h3, souhaitant avoir joué h3 pour empêcher Ng4, et demande une comparaison ou une validation de cette idée.\",\n  \"fact_ids\": [\n    \"board\",\n    \"candidate:h3\",\n    \"engine:e1\",\n    \"engine:e2\"\n  ],\n  \"general_points\": [],\n  \"interpretations\": [\n    \"Le coup h3 contrôle la case g4, freinant un cavalier ennemi sur g4, mais il ne l'empêche pas totalement si le cavalier vient d'autres cases.\",\n    \"L'idée de 'prophylaxie' (prévention) est pertinente : h3 est un coup de blocage qui limite les options adverses avant qu'ils ne soient joués.\",\n    \"Les analyses d'engines montrent que h3 modifie la structure des pions et l'accès aux cases, mais n'empêche pas nécessairement tous les plans adverses.\",\n    \"Le joueur semble vouloir anticiper le Ng4, et h3 est effectivement le coup standard pour contrôler g4, bien que les moteurs évaluent la position différemment selon la suite.\"\n  ],\n  \"uncertainties\": [\n    \"Il n'est pas certain que h3 empêche totalement Ng4 selon la configuration du reste de la position.\",\n    \"L'efficacité de h3 dépend de ce que les Noirs comptent faire après ; les moteurs montrent des lignes où le cavalier trouve malgré tout des cases actives.\",\n    \"L'interprétation de la prophylaxie doit être nuancée : un coup de pion coûte un tempo et ne doit être joué que si la menace est réelle.\"\n  ],\n  \"teaching_ideas\": [\n    \"Expliquer la notion de prophylaxis : h3 contrôle g4, limitant le cavalier adverse, mais il faut vérifier si cette case est réellement visée par l'adversaire.\",\n    \"Montrer que h3 modifie l'accès aux cases (g4 devient contrôlé par les pions blancs) et peut influencer le développement des pièces.\",\n    \"Utiliser l'exemple du catalogue : après h3, le pion contrôle g4, ce qui peut dissuader ou compliquer Ng4, mais ne l'interdit pas mécaniquement.\",\n    \"Conseiller au joueur de toujours vérifier quelles pièces adverses pourraient utiliser g4 après h3, et quel serait l'impact si elles y allaient.\"\n  ]\n}",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 3584,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "content_plan": {
+        "question_understood": "Le joueur remet en cause le coup h3, souhaitant avoir joué h3 pour empêcher Ng4, et demande une comparaison ou une validation de cette idée.",
+        "fact_ids": [
+          "board",
+          "candidate:h3",
+          "engine:e1",
+          "engine:e2"
+        ],
+        "general_points": [],
+        "interpretations": [
+          "Le coup h3 contrôle la case g4, freinant un cavalier ennemi sur g4, mais il ne l'empêche pas totalement si le cavalier vient d'autres cases.",
+          "L'idée de 'prophylaxie' (prévention) est pertinente : h3 est un coup de blocage qui limite les options adverses avant qu'ils ne soient joués.",
+          "Les analyses d'engines montrent que h3 modifie la structure des pions et l'accès aux cases, mais n'empêche pas nécessairement tous les plans adverses.",
+          "Le joueur semble vouloir anticiper le Ng4, et h3 est effectivement le coup standard pour contrôler g4, bien que les moteurs évaluent la position différemment selon la suite."
+        ],
+        "uncertainties": [
+          "Il n'est pas certain que h3 empêche totalement Ng4 selon la configuration du reste de la position.",
+          "L'efficacité de h3 dépend de ce que les Noirs comptent faire après ; les moteurs montrent des lignes où le cavalier trouve malgré tout des cases actives.",
+          "L'interprétation de la prophylaxie doit être nuancée : un coup de pion coûte un tempo et ne doit être joué que si la menace est réelle."
+        ],
+        "teaching_ideas": [
+          "Expliquer la notion de prophylaxis : h3 contrôle g4, limitant le cavalier adverse, mais il faut vérifier si cette case est réellement visée par l'adversaire.",
+          "Montrer que h3 modifie l'accès aux cases (g4 devient contrôlé par les pions blancs) et peut influencer le développement des pièces.",
+          "Utiliser l'exemple du catalogue : après h3, le pion contrôle g4, ce qui peut dissuader ou compliquer Ng4, mais ne l'interdit pas mécaniquement.",
+          "Conseiller au joueur de toujours vérifier quelles pièces adverses pourraient utiliser g4 après h3, et quel serait l'impact si elles y allaient."
+        ]
+      },
+      "verification_errors": [
+        {
+          "rule": "position_move_or_line_unverified",
+          "fragment": "Le joueur semble vouloir anticiper le Ng4, et h3 est effectivement le coup standard pour contrôler g4, bien que les moteurs évaluent la position différemment selon la suite"
+        }
+      ]
+    },
+    {
+      "stage": "facts",
+      "prompt_hash": "e63c0a83b02bb64bfd66f4a3afef2e9a46ff76f7d1b6315ab04e2c067e4c3636",
+      "usage": {
+        "prompt_tokens": 3144,
+        "completion_tokens": 364,
+        "total_tokens": 3508,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 2112,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 2573,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "{\n  \"question_understood\": \"Le joueur ne veut pas jouer h3 pour empêcher Ng4, mais demande une validation de cette idée.\",\n  \"fact_ids\": [\n    \"board\",\n    \"candidate:h3\",\n    \"engine:e1\",\n    \"engine:e2\"\n  ],\n  \"general_points\": [],\n  \"interpretations\": [\n    \"h3 contrôle la case g4, freinant un éventuel saut du cavalier adverse.\",\n    \"Le moteur e1 montre que h3 mène à une évaluation de -2,57 après 7...Nf5, indiquant un désavantage matériel pour les Blancs dans cette variante.\",\n    \"Le moteur e2 montre une ligne plus agressive 5.Nf5 d5 6.Nxg7+ Kf8 7.Nh5 Bg4 avec une évaluation de -0,84, où les Blancs gagnent un pion mais s'exposent à des contre-jeux.\"\n  ],\n  \"uncertainties\": [\n    \"L'efficacité de h3 dépend de la réponse noire ; si Ng4 n'est pas joué, h3 peut être considéré comme un coup de temps perdu.\",\n    \"L'évaluation des moteurs varie considérablement selon les suites, ce qui rend difficile un jugement unique sur la 'justesse' de h3.\"\n  ],\n  \"teaching_ideas\": [\n    \"Utiliser le concept de prophylaxis : h3 prévient Ng4, mais il faut vérifier si le pion h3 ouvre des cases faibles ou aide l'adversaire.\",\n    \"Comparer l'impact de h3 sur la sécurité du roi (roi blanc sur e1) avec les lignes d'attaque potentielles ouvertes par ce coup de pion.\"\n  ]\n}",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 2585,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "content_plan": {
+        "question_understood": "Le joueur ne veut pas jouer h3 pour empêcher Ng4, mais demande une validation de cette idée.",
+        "fact_ids": [
+          "board",
+          "candidate:h3",
+          "engine:e1",
+          "engine:e2"
+        ],
+        "general_points": [],
+        "interpretations": [
+          "h3 contrôle la case g4, freinant un éventuel saut du cavalier adverse.",
+          "Le moteur e1 montre que h3 mène à une évaluation de -2,57 après 7...Nf5, indiquant un désavantage matériel pour les Blancs dans cette variante.",
+          "Le moteur e2 montre une ligne plus agressive 5.Nf5 d5 6.Nxg7+ Kf8 7.Nh5 Bg4 avec une évaluation de -0,84, où les Blancs gagnent un pion mais s'exposent à des contre-jeux."
+        ],
+        "uncertainties": [
+          "L'efficacité de h3 dépend de la réponse noire ; si Ng4 n'est pas joué, h3 peut être considéré comme un coup de temps perdu.",
+          "L'évaluation des moteurs varie considérablement selon les suites, ce qui rend difficile un jugement unique sur la 'justesse' de h3."
+        ],
+        "teaching_ideas": [
+          "Utiliser le concept de prophylaxis : h3 prévient Ng4, mais il faut vérifier si le pion h3 ouvre des cases faibles ou aide l'adversaire.",
+          "Comparer l'impact de h3 sur la sécurité du roi (roi blanc sur e1) avec les lignes d'attaque potentielles ouvertes par ce coup de pion."
+        ]
+      },
+      "verification_errors": [
+        {
+          "rule": "position_forced_result_unverified",
+          "fragment": "Le moteur e2 montre une ligne plus agressive 5.Nf5 d5 6.Nxg7+ Kf8 7.Nh5 Bg4 avec une évaluation de -0,84, où les Blancs gagnent un pion mais s'exposent à des contre-jeux"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "stage": "facts",
+      "reasons": [
+        {
+          "rule": "position_move_or_line_unverified",
+          "fragment": "Le joueur semble vouloir anticiper le Ng4, et h3 est effectivement le coup standard pour contrôler g4, bien que les moteurs évaluent la position différemment selon la suite"
+        }
+      ]
+    }
+  ],
+  "detected_errors": [
+    {
+      "rule": "position_move_or_line_unverified",
+      "fragment": "Le joueur semble vouloir anticiper le Ng4, et h3 est effectivement le coup standard pour contrôler g4, bien que les moteurs évaluent la position différemment selon la suite"
+    },
+    {
+      "rule": "position_forced_result_unverified",
+      "fragment": "Le moteur e2 montre une ligne plus agressive 5.Nf5 d5 6.Nxg7+ Kf8 7.Nh5 Bg4 avec une évaluation de -0,84, où les Blancs gagnent un pion mais s'exposent à des contre-jeux"
+    }
+  ],
+  "fact_plan": null,
+  "final_verification": null,
+  "two_pass_version": 2,
+  "external_calls": 2,
+  "models_per_pass": [
+    "nvidia/nemotron-3.5-lightning:free",
+    "nvidia/nemotron-3.5-lightning:free"
+  ],
+  "provider_called": "openrouter",
+  "latency_ms": 6181
+}

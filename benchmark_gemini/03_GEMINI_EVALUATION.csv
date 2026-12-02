@@ -1,0 +1,16 @@
+﻿format_id,repetition,execution_status,piece_identification,move_identification,controlled_squares,square_occupancy,no_invented_pieces_or_threats,development_understood,castling_preparation_understood,relevance,pedagogical_quality_1_to_5,conversational_naturalness_1_to_5,omissions,incorrect_assertions
+A,1,completed,correct,correct,correct,omitted,correct,correct,correct,correct,4,4,Does not explicitly say d4/e5 are empty.,Castling is described generally; moving the knight from g1 helps but the bishop on f1 must also move.
+A,2,completed,correct,correct,correct,omitted,correct,correct,correct,correct,4,4,Does not explicitly say d4/e5 are empty.,Castling explanation is broad; moving the knight from g1 helps but the bishop on f1 must also move.
+A,3,completed,correct,correct,correct,correct,correct,correct,correct,correct,4,4,,The knight's move from g1 helps clear the kingside route; the bishop on f1 must also move.
+B,1,completed,correct,correct,correct,correct,correct,correct,incorrect,correct,4,4,,Claims that moving to f3 frees f3 for castling; f3 is not between the king and rook.
+B,2,completed,correct,correct,correct,omitted,correct,correct,correct,correct,4,4,Does not explicitly confirm d4/e5 are empty.,The castling route also requires moving the bishop from f1.
+B,3,completed,correct,correct,correct,omitted,correct,correct,correct,correct,4,4,Does not explicitly confirm d4/e5 are empty.,The castling route also requires moving the bishop from f1.
+C,1,completed,correct,correct,correct,correct,correct,correct,incorrect,correct,4,4,,Calls the castling route a diagonal; the king moves horizontally from e1 to g1.
+C,2,completed,correct,correct,correct,correct,correct,correct,incorrect,correct,4,4,,Claims that moving to f3 frees f3 for castling; f3 is not between the king and rook.
+C,3,completed,correct,correct,correct,correct,correct,correct,correct,correct,4,4,,The knight clears g1; the bishop on f1 must also move before castling.
+D,1,completed,correct,correct,correct,omitted,correct,correct,incorrect,correct,4,4,Does not explicitly say d4/e5 are empty.,Claims that moving to f3 frees f3 for castling; f3 is not between the king and rook.
+D,2,completed,correct,correct,correct,correct,correct,correct,incorrect,correct,4,4,,Claims that moving to f3 frees f3 for castling; f3 is not between the king and rook.
+D,3,completed,correct,correct,correct,omitted,correct,correct,correct,correct,4,4,Does not explicitly say d4/e5 are empty.,The bishop on f1 must also move before castling.
+E,1,completed,correct,correct,correct,correct,correct,correct,correct,correct,4,4,,"The answer says the knight clears the space between king and rook; it clears g1, but the bishop on f1 must also move before castling."
+E,2,completed,correct,correct,correct,correct,correct,correct,omitted,correct,4,4,Does not explain specifically that the knight's departure from g1 clears one castling square.,
+E,3,completed,correct,correct,correct,correct,correct,correct,correct,correct,4,4,,The bishop on f1 must also move before castling.

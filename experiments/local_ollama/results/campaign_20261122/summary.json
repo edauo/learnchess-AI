@@ -1,0 +1,55 @@
+{
+  "A": {
+    "statuses": {
+      "local_completed": 36
+    },
+    "duration_median_ms": 252.791,
+    "min_ms": 0.477,
+    "max_ms": 763.48,
+    "attempts": 0,
+    "rejected_generations": 0,
+    "reasons": {},
+    "length_finishes": 0
+  },
+  "B": {
+    "statuses": {
+      "rejected": 5,
+      "unsupported": 27,
+      "accepted": 4
+    },
+    "duration_median_ms": 6916.473,
+    "min_ms": 4960.115,
+    "max_ms": 14881.953,
+    "attempts": 15,
+    "rejected_generations": 11,
+    "reasons": {
+      "position_tactical_claim_unverified": 2,
+      "conversation_piece_position_contradicted": 1,
+      "existing_direct_route_not_eligible": 27,
+      "position_score_unverified": 2
+    },
+    "length_finishes": 0
+  },
+  "C": {
+    "statuses": {
+      "accepted": 17,
+      "rejected": 19
+    },
+    "duration_median_ms": 10248.617,
+    "min_ms": 1450.316,
+    "max_ms": 40534.275,
+    "attempts": 57,
+    "rejected_generations": 40,
+    "reasons": {
+      "position_tactical_claim_unverified": 2,
+      "position_score_unverified": 2,
+      "conversation_false_illegality": 1,
+      "fact_stale_fen": 1,
+      "position_move_or_line_unverified": 5,
+      "position_best_move_unverified": 6,
+      "fact_material_change": 1,
+      "fact_score_perspective": 1
+    },
+    "length_finishes": 2
+  }
+}

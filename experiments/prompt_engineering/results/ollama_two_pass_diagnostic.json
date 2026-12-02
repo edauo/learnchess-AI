@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {
+      "endpoint": "http://127.0.0.1:11435",
+      "configured": true,
+      "model_requested": "qwen3:0.6b",
+      "error": "ConnectTimeout"
+    },
+    {
+      "endpoint": "http://127.0.0.1:11434",
+      "configured": false,
+      "model_requested": "qwen3:0.6b",
+      "error": "ConnectTimeout"
+    }
+  ],
+  "binary_in_usual_locations": false,
+  "proxy_environment_used": false,
+  "configured_timeout_seconds": "25",
+  "production_configuration_changed": false,
+  "listening_ports_detected": [],
+  "command_found_on_path": false,
+  "process_inspection": "Get-NetTCPConnection et Get-Command exécutés sans erreur, aucun résultat correspondant.",
+  "correction_needed": "Installer ou démarrer Ollama. Le changement de port seul ne restaure aucun service observé."
+}

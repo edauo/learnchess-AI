@@ -1,0 +1,71 @@
+{
+  "scenario": "S18",
+  "configuration": "A",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "76e6c11d2acb5943d83066f8a5c6a51fbd7cc45a6f636259d16f1bdc22890a4a",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "b036101bb5be0042e2935ff9",
+  "started_utc": "2026-11-19T19:25:56.286720+00:00",
+  "category": "followup",
+  "examples": [],
+  "context_hash": "92b02c91d15d11bec17e49ea4238ca67e6c69823c213aef312f8db45f67b8a5a",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": "Imagine que le centre est la place du village au milieu du plateau.\n\nContrôler ce centre, c'est comme avoir le contrôle de la place du village. Si tu tiens la place, tes soldats (tes pièces) peuvent aller n'importe où dans le village rapidement. Si l'adversaire la contrôle, c'est lui qui peut déplacer ses pièces partout, et toi tu te retrouves coincé aux bords.\n\nEn résumé : **Contrôler le centre, c'est avoir les meilleures routes pour déplacer ses pièces.**",
+  "raw_answer": "Imagine que le centre est la place du village au milieu du plateau.\n\nContrôler ce centre, c'est comme avoir le contrôle de la place du village. Si tu tiens la place, tes soldats (tes pièces) peuvent aller n'importe où dans le village rapidement. Si l'adversaire la contrôle, c'est lui qui peut déplacer ses pièces partout, et toi tu te retrouves coincé aux bords.\n\nEn résumé : **Contrôler le centre, c'est avoir les meilleures routes pour déplacer ses pièces.**",
+  "usage": {
+    "prompt_tokens": 308,
+    "completion_tokens": 110,
+    "total_tokens": 418,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "status": "generated",
+  "error": null,
+  "automatic_flags": [],
+  "request_ms": 2010,
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reported_model": "nvidia/nemotron-3.5-lightning:free",
+  "final_verification": {
+    "errors": [],
+    "warnings": [
+      {
+        "rule": "strategic_interpretations_require_review"
+      }
+    ],
+    "claims_checked": 0,
+    "scope": "recognized_deterministic_claims_only",
+    "writing": {
+      "exact_repetitions": 0,
+      "formulaic_praise": 0
+    },
+    "passed_detected_checks": true
+  },
+  "provider_called": "openrouter",
+  "latency_ms": 2027
+}

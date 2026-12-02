@@ -1,0 +1,240 @@
+{
+  "scenario": "S19",
+  "configuration": "E",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "1d09418d8d95cd9380ac3d44aef4db002427caddbf6ea373928979e4d877b29e",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "034a8656cfa7bcfc643e8c63",
+  "started_utc": "2026-11-19T19:28:39.879357+00:00",
+  "category": "followup",
+  "examples": [
+    "concept_pin",
+    "followup_simple"
+  ],
+  "context_hash": "e8fbbf0c99cd2e7a379ac2aeda86814494f742e9a92a3bc6af90e32e7dd67f33",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": "Une pièce clouée n'est pas forcément immobile. Elle conserve la capacité de se déplacer vers n'importe quelle case qui n'exposerait pas son propre roi à l'échec. Si la cible derrière est une dame, la pièce peut légalement partir, car le déplacement ne crée pas d'échec sur le roi adverse. Elle peut aussi capturer l'attaquant qui la cloue, ce qui est souvent la meilleure réponse tactique. Parfois, elle peut même glisser le long de la ligne d'attaque pour atteindre une case sûre, à condition que ce déplacement ne mette pas son propre roi en danger. Un écran qui protège son propre roi peut parfois avancer sur la ligne si la cible derrière n'est pas critique pour la sécurité du roi adverse. La notion de clouage partiel existe aussi : la pièce peut contrôler certaines cases sans être totalement figée.",
+  "raw_answer": "Une pièce clouée n'est pas forcément immobile. Elle conserve la capacité de se déplacer vers n'importe quelle case qui n'exposerait pas son propre roi à l'échec. Si la cible derrière est une dame, la pièce peut légalement partir, car le déplacement ne crée pas d'échec sur le roi adverse. Elle peut aussi capturer l'attaquant qui la cloue, ce qui est souvent la meilleure réponse tactique. Parfois, elle peut même glisser le long de la ligne d'attaque pour atteindre une case sûre, à condition que ce déplacement ne mette pas son propre roi en danger. Un écran qui protège son propre roi peut parfois avancer sur la ligne si la cible derrière n'est pas critique pour la sécurité du roi adverse. La notion de clouage partiel existe aussi : la pièce peut contrôler certaines cases sans être totalement figée.",
+  "usage": {
+    "prompt_tokens": 2446,
+    "completion_tokens": 975,
+    "total_tokens": 3421,
+    "cost": 0
+  },
+  "status": "generated",
+  "error": null,
+  "automatic_flags": [],
+  "passes": [
+    {
+      "stage": "facts",
+      "prompt_hash": "1d09418d8d95cd9380ac3d44aef4db002427caddbf6ea373928979e4d877b29e",
+      "usage": {
+        "prompt_tokens": 900,
+        "completion_tokens": 797,
+        "total_tokens": 1697,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 16088,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "{\n  \"question_understood\": \"Et pourquoi une pièce clouée peut parfois encore bouger ?\",\n  \"fact_ids\": [],\n  \"general_points\": [\n    \"Le clouage ne supprime pas tous les mouvements légaux d'une pièce : elle conserve la capacité de se déplacer vers une case qui n'expose pas son roi à l'échec.\",\n    \"Si la cible derrière l'écran est une dame, la pièce clouée peut légalement se déplacer, car le déplacement ne crée pas d'échec sur le roi adverse.\",\n    \"Une pièce clouée peut capturer l'attaquant qui la cloue, ce qui est un mouvement légal et souvent la meilleure réponse tactique.\",\n    \"La pièce clouée peut parfois glisser le long de la ligne d'attaque pour atteindre une case sûre, à condition que le déplacement ne mette pas son propre roi en échec.\",\n    \"Un écran qui protège son propre roi peut parfois se déplacer sur la ligne si la cible derrière n'est pas une case critique pour la sécurité du roi adverse.\",\n    \"La notion de clouage partiel : la pièce peut contrôler certaines cases sans pour autant être totalement immobiles.\"\n  ],\n  \"interpretations\": [\n    \"Le joueur peut penser que la pièce est 'figée' ; il faut lui rappeler qu'elle conserve ses déplacements vers des cases sûres.\",\n    \"Confondre clouage absolu (roi en échec si la pièce bouge) et clouage relatif (roi en échec seulement si la pièce bouge vers certaines cases).\",\n    \"L'idée que la pièce clouée ne peut pas capturer ; en réalité, capturer l'attaquant est souvent la solution immédiate.\",\n    \"Supposer que le clouage empêche tout contrôle de cases ; la pièce conserve parfois une influence sur certaines cases.\"\n  ],\n  \"uncertainties\": [\n    \"Dans quelle mesure le clouage influence-t-il la stratégie globale de la partie au-delà du coup immédiat ?\",\n    \"Si la pièce clouée a plusieurs options de déplacement, comment choisir la plus pertinente tactiquement ?\",\n    \"L'impact du clouage sur la sécurité du roi lorsqu'il y a plusieurs lignes d'attaque simultanées.\",\n    \"Comment enseigner la distinction entre clouage absolu et relatif sans submermer le débutant.\",\n    \"Si la pièce clouée peut bouger, cela change-t-il l'évaluation matérielle de la position ?\",\n    \"Le rôle du clouage dans les parties en fin de partie où chaque case compte.\",\n    \"Comment réagir quand le clouage est utilisé comme diversion tactique par l'adversaire.\",\n    \"L'incertitude sur le moment exact où un clouage devient un atout plutôt qu'un fardeau.\"\n  ],\n  \"teaching_ideas\": [\n    \"Utiliser des parties célèbres où le clouage a été contourné pour illustrer la notion.\",\n    \"Proposer des exercices identifiant l'attaquant, l'écran et la cible dans des positions variées.\",\n    \"Montrer des exemples où la pièce clouée capture l'attaquant ou glisse vers une case sûre.\",\n    \"Expliquer la différence entre clouage absolu (roi en échec) et relatif (roi en sécurité mais pas en échec immédiat).\",\n    \"Utiliser des échiquiers physiques pour démontrer les déplacements légaux d'une pièce clouée.\",\n    \"Créer des scénarios où le joueur doit décider si la pièce clouée doit bouger, capturer ou rester en place.\",\n    \"Rappeler la règle du roi : aucun déplacement ne doit mettre son propre roi en échec.\",\n    \"Intégrer le clouage dans des puzzles tactiques plus larges pour en montrer la polyvalence.\"\n  ]\n}",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 16129,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "content_plan": {
+        "question_understood": "Et pourquoi une pièce clouée peut parfois encore bouger ?",
+        "fact_ids": [],
+        "general_points": [
+          "Le clouage ne supprime pas tous les mouvements légaux d'une pièce : elle conserve la capacité de se déplacer vers une case qui n'expose pas son roi à l'échec.",
+          "Si la cible derrière l'écran est une dame, la pièce clouée peut légalement se déplacer, car le déplacement ne crée pas d'échec sur le roi adverse.",
+          "Une pièce clouée peut capturer l'attaquant qui la cloue, ce qui est un mouvement légal et souvent la meilleure réponse tactique.",
+          "La pièce clouée peut parfois glisser le long de la ligne d'attaque pour atteindre une case sûre, à condition que le déplacement ne mette pas son propre roi en échec.",
+          "Un écran qui protège son propre roi peut parfois se déplacer sur la ligne si la cible derrière n'est pas une case critique pour la sécurité du roi adverse.",
+          "La notion de clouage partiel : la pièce peut contrôler certaines cases sans pour autant être totalement immobiles."
+        ],
+        "interpretations": [
+          "Le joueur peut penser que la pièce est 'figée' ; il faut lui rappeler qu'elle conserve ses déplacements vers des cases sûres.",
+          "Confondre clouage absolu (roi en échec si la pièce bouge) et clouage relatif (roi en échec seulement si la pièce bouge vers certaines cases).",
+          "L'idée que la pièce clouée ne peut pas capturer ; en réalité, capturer l'attaquant est souvent la solution immédiate.",
+          "Supposer que le clouage empêche tout contrôle de cases ; la pièce conserve parfois une influence sur certaines cases."
+        ],
+        "uncertainties": [
+          "Dans quelle mesure le clouage influence-t-il la stratégie globale de la partie au-delà du coup immédiat ?",
+          "Si la pièce clouée a plusieurs options de déplacement, comment choisir la plus pertinente tactiquement ?",
+          "L'impact du clouage sur la sécurité du roi lorsqu'il y a plusieurs lignes d'attaque simultanées.",
+          "Comment enseigner la distinction entre clouage absolu et relatif sans submermer le débutant.",
+          "Si la pièce clouée peut bouger, cela change-t-il l'évaluation matérielle de la position ?",
+          "Le rôle du clouage dans les parties en fin de partie où chaque case compte.",
+          "Comment réagir quand le clouage est utilisé comme diversion tactique par l'adversaire.",
+          "L'incertitude sur le moment exact où un clouage devient un atout plutôt qu'un fardeau."
+        ],
+        "teaching_ideas": [
+          "Utiliser des parties célèbres où le clouage a été contourné pour illustrer la notion.",
+          "Proposer des exercices identifiant l'attaquant, l'écran et la cible dans des positions variées.",
+          "Montrer des exemples où la pièce clouée capture l'attaquant ou glisse vers une case sûre.",
+          "Expliquer la différence entre clouage absolu (roi en échec) et relatif (roi en sécurité mais pas en échec immédiat).",
+          "Utiliser des échiquiers physiques pour démontrer les déplacements légaux d'une pièce clouée.",
+          "Créer des scénarios où le joueur doit décider si la pièce clouée doit bouger, capturer ou rester en place.",
+          "Rappeler la règle du roi : aucun déplacement ne doit mettre son propre roi en échec.",
+          "Intégrer le clouage dans des puzzles tactiques plus larges pour en montrer la polyvalence."
+        ]
+      },
+      "verification_errors": []
+    },
+    {
+      "stage": "editor",
+      "prompt_hash": "7175eaa2ccd46ea71940c8bfa38e16b8f2ec239df87ea8c188bc498e66377d78",
+      "usage": {
+        "prompt_tokens": 1546,
+        "completion_tokens": 178,
+        "total_tokens": 1724,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 1600,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "Une pièce clouée n'est pas forcément immobile. Elle conserve la capacité de se déplacer vers n'importe quelle case qui n'exposerait pas son propre roi à l'échec. Si la cible derrière est une dame, la pièce peut légalement partir, car le déplacement ne crée pas d'échec sur le roi adverse. Elle peut aussi capturer l'attaquant qui la cloue, ce qui est souvent la meilleure réponse tactique. Parfois, elle peut même glisser le long de la ligne d'attaque pour atteindre une case sûre, à condition que ce déplacement ne mette pas son propre roi en danger. Un écran qui protège son propre roi peut parfois avancer sur la ligne si la cible derrière n'est pas critique pour la sécurité du roi adverse. La notion de clouage partiel existe aussi : la pièce peut contrôler certaines cases sans être totalement figée.",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 1611,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "verification": {
+        "errors": [],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 0,
+        "verifier_version": 2,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": true
+      }
+    }
+  ],
+  "corrections": [],
+  "detected_errors": [],
+  "fact_plan": {
+    "question_understood": "Et pourquoi une pièce clouée peut parfois encore bouger ?",
+    "fact_ids": [],
+    "general_points": [
+      "Le clouage ne supprime pas tous les mouvements légaux d'une pièce : elle conserve la capacité de se déplacer vers une case qui n'expose pas son roi à l'échec.",
+      "Si la cible derrière l'écran est une dame, la pièce clouée peut légalement se déplacer, car le déplacement ne crée pas d'échec sur le roi adverse.",
+      "Une pièce clouée peut capturer l'attaquant qui la cloue, ce qui est un mouvement légal et souvent la meilleure réponse tactique.",
+      "La pièce clouée peut parfois glisser le long de la ligne d'attaque pour atteindre une case sûre, à condition que le déplacement ne mette pas son propre roi en échec.",
+      "Un écran qui protège son propre roi peut parfois se déplacer sur la ligne si la cible derrière n'est pas une case critique pour la sécurité du roi adverse.",
+      "La notion de clouage partiel : la pièce peut contrôler certaines cases sans pour autant être totalement immobiles."
+    ],
+    "interpretations": [
+      "Le joueur peut penser que la pièce est 'figée' ; il faut lui rappeler qu'elle conserve ses déplacements vers des cases sûres.",
+      "Confondre clouage absolu (roi en échec si la pièce bouge) et clouage relatif (roi en échec seulement si la pièce bouge vers certaines cases).",
+      "L'idée que la pièce clouée ne peut pas capturer ; en réalité, capturer l'attaquant est souvent la solution immédiate.",
+      "Supposer que le clouage empêche tout contrôle de cases ; la pièce conserve parfois une influence sur certaines cases."
+    ],
+    "uncertainties": [
+      "Dans quelle mesure le clouage influence-t-il la stratégie globale de la partie au-delà du coup immédiat ?",
+      "Si la pièce clouée a plusieurs options de déplacement, comment choisir la plus pertinente tactiquement ?",
+      "L'impact du clouage sur la sécurité du roi lorsqu'il y a plusieurs lignes d'attaque simultanées.",
+      "Comment enseigner la distinction entre clouage absolu et relatif sans submermer le débutant.",
+      "Si la pièce clouée peut bouger, cela change-t-il l'évaluation matérielle de la position ?",
+      "Le rôle du clouage dans les parties en fin de partie où chaque case compte.",
+      "Comment réagir quand le clouage est utilisé comme diversion tactique par l'adversaire.",
+      "L'incertitude sur le moment exact où un clouage devient un atout plutôt qu'un fardeau."
+    ],
+    "teaching_ideas": [
+      "Utiliser des parties célèbres où le clouage a été contourné pour illustrer la notion.",
+      "Proposer des exercices identifiant l'attaquant, l'écran et la cible dans des positions variées.",
+      "Montrer des exemples où la pièce clouée capture l'attaquant ou glisse vers une case sûre.",
+      "Expliquer la différence entre clouage absolu (roi en échec) et relatif (roi en sécurité mais pas en échec immédiat).",
+      "Utiliser des échiquiers physiques pour démontrer les déplacements légaux d'une pièce clouée.",
+      "Créer des scénarios où le joueur doit décider si la pièce clouée doit bouger, capturer ou rester en place.",
+      "Rappeler la règle du roi : aucun déplacement ne doit mettre son propre roi en échec.",
+      "Intégrer le clouage dans des puzzles tactiques plus larges pour en montrer la polyvalence."
+    ],
+    "verified_facts": {}
+  },
+  "final_verification": {
+    "errors": [],
+    "warnings": [
+      {
+        "rule": "strategic_interpretations_require_review"
+      }
+    ],
+    "claims_checked": 0,
+    "verifier_version": 2,
+    "scope": "recognized_deterministic_claims_only",
+    "writing": {
+      "exact_repetitions": 0,
+      "formulaic_praise": 0
+    },
+    "passed_detected_checks": true
+  },
+  "two_pass_version": 2,
+  "external_calls": 2,
+  "models_per_pass": [
+    "nvidia/nemotron-3.5-lightning:free",
+    "nvidia/nemotron-3.5-lightning:free"
+  ],
+  "provider_called": "openrouter",
+  "latency_ms": 17748
+}

@@ -1,0 +1,35 @@
+{
+  "scenario": "S18",
+  "configuration": "D",
+  "provider": "ollama",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "b3f0a2fe4a67e69ef957e215950e1e6c5e822fad3ab917f3bbe2c4efca68caff",
+  "requested_model": "qwen3:0.6b",
+  "id": "51ef4f1ef1b414c9abeced58",
+  "started_utc": "2026-11-19T19:25:54.212499+00:00",
+  "category": "followup",
+  "examples": [
+    "followup_simple",
+    "compare_knights",
+    "move_e4"
+  ],
+  "context_hash": "92b02c91d15d11bec17e49ea4238ca67e6c69823c213aef312f8db45f67b8a5a",
+  "parameters": {
+    "options": {
+      "temperature": 0.3,
+      "num_predict": 2048,
+      "num_ctx": 8192
+    },
+    "think": false
+  },
+  "model": null,
+  "answer": null,
+  "raw_answer": null,
+  "usage": null,
+  "status": "api_error",
+  "error": "ConnectError",
+  "automatic_flags": [],
+  "provider_called": "ollama",
+  "latency_ms": 2063
+}

@@ -1,0 +1,40 @@
+{
+  "position_ids": [
+    "P03_PIN",
+    "P05_DEFENSE",
+    "P10_CANDIDATE_COMPARISON"
+  ],
+  "conditions": [
+    "stockfish",
+    "lc0",
+    "maia"
+  ],
+  "repetitions": 3,
+  "llm": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:3b",
+    "timeout_seconds": 600,
+    "temperature": 0.2,
+    "seed": 1729
+  },
+  "engine": {
+    "depth": 14,
+    "threads": 1,
+    "hash_mb": 32,
+    "stockfish_path": "../../LearnChessAI/engines/stockfish.exe",
+    "lc0_path": "engines/lc0/lc0.exe",
+    "lc0_network_path": "engines/lc0/network.pb.gz",
+    "maia_path": ".venv/Scripts/maia3-uci.exe",
+    "maia_network_path": "",
+    "maia_args": [
+      "--model",
+      "maia3-5m",
+      "--device",
+      "cpu",
+      "--no-use-amp"
+    ],
+    "movetime_ms": 2000
+  },
+  "timestamp_utc": "2026-11-27T23:32:36Z"
+}

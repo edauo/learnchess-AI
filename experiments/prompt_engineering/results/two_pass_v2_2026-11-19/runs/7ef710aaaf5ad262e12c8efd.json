@@ -1,0 +1,179 @@
+{
+  "scenario": "S18",
+  "configuration": "E",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "bf4c0cc94b1f363308015080d9357b4050652cbbb7c1505179e08199721b7619",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "7ef710aaaf5ad262e12c8efd",
+  "started_utc": "2026-11-19T19:26:15.608720+00:00",
+  "category": "followup",
+  "examples": [
+    "followup_simple",
+    "compare_knights",
+    "move_e4"
+  ],
+  "context_hash": "92b02c91d15d11bec17e49ea4238ca67e6c69823c213aef312f8db45f67b8a5a",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": "Imagine le centre comme le cœur de l’échiquier. Si tu places tes pièces là, elles peuvent aller vite d’un côté à l’autre, comme des voitures sur une autoroute. Si tu laisses le centre vide, l’adversaire y installera ses pièces tranquillement, comme s’il avait une route toute faite. En contrôlant ces cases clés, tu forces l’adversaire à faire des détours, ce qui te donne l’avantage du temps et de l’espace.",
+  "raw_answer": "Imagine le centre comme le cœur de l’échiquier. Si tu places tes pièces là, elles peuvent aller vite d’un côté à l’autre, comme des voitures sur une autoroute. Si tu laisses le centre vide, l’adversaire y installera ses pièces tranquillement, comme s’il avait une route toute faite. En contrôlant ces cases clés, tu forces l’adversaire à faire des détours, ce qui te donne l’avantage du temps et de l’espace.",
+  "usage": {
+    "prompt_tokens": 1697,
+    "completion_tokens": 151,
+    "total_tokens": 1848,
+    "cost": 0
+  },
+  "status": "generated",
+  "error": null,
+  "automatic_flags": [],
+  "passes": [
+    {
+      "stage": "facts",
+      "prompt_hash": "bf4c0cc94b1f363308015080d9357b4050652cbbb7c1505179e08199721b7619",
+      "usage": {
+        "prompt_tokens": 636,
+        "completion_tokens": 50,
+        "total_tokens": 686,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 919,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "{\n  \"question_understood\": \"Explique plus simplement.\",\n  \"fact_ids\": [],\n  \"general_points\": [],\n  \"interpretations\": [],\n  \"uncertainties\": [],\n  \"teaching_ideas\": []\n}",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 928,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "content_plan": {
+        "question_understood": "Explique plus simplement.",
+        "fact_ids": [],
+        "general_points": [],
+        "interpretations": [],
+        "uncertainties": [],
+        "teaching_ideas": []
+      },
+      "verification_errors": []
+    },
+    {
+      "stage": "editor",
+      "prompt_hash": "849ee27b7565ed19d6d68ff7690f29f86fd326b912ae90604386bea7467f2820",
+      "usage": {
+        "prompt_tokens": 1061,
+        "completion_tokens": 101,
+        "total_tokens": 1162,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 1075,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "Imagine le centre comme le cœur de l’échiquier. Si tu places tes pièces là, elles peuvent aller vite d’un côté à l’autre, comme des voitures sur une autoroute. Si tu laisses le centre vide, l’adversaire y installera ses pièces tranquillement, comme s’il avait une route toute faite. En contrôlant ces cases clés, tu forces l’adversaire à faire des détours, ce qui te donne l’avantage du temps et de l’espace.",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 1087,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "verification": {
+        "errors": [],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 0,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": true
+      }
+    }
+  ],
+  "corrections": [],
+  "detected_errors": [],
+  "fact_plan": {
+    "question_understood": "Explique plus simplement.",
+    "fact_ids": [],
+    "general_points": [],
+    "interpretations": [],
+    "uncertainties": [],
+    "teaching_ideas": [],
+    "verified_facts": {}
+  },
+  "final_verification": {
+    "errors": [],
+    "warnings": [
+      {
+        "rule": "strategic_interpretations_require_review"
+      }
+    ],
+    "claims_checked": 0,
+    "scope": "recognized_deterministic_claims_only",
+    "writing": {
+      "exact_repetitions": 0,
+      "formulaic_praise": 0
+    },
+    "passed_detected_checks": true
+  },
+  "two_pass_version": 2,
+  "external_calls": 2,
+  "models_per_pass": [
+    "nvidia/nemotron-3.5-lightning:free",
+    "nvidia/nemotron-3.5-lightning:free"
+  ],
+  "provider_called": "openrouter",
+  "latency_ms": 2019
+}

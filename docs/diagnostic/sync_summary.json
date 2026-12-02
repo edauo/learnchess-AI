@@ -1,0 +1,211 @@
+{
+  "engine": "Stockfish direct UCI",
+  "depth": 8,
+  "scenarios": [
+    {
+      "id": "S01",
+      "scope": "position",
+      "intent": "best",
+      "analysis_intent": "best",
+      "guided": false,
+      "best_move": "Be2",
+      "score_white": {
+        "cp": 31,
+        "mate": null,
+        "winner": null
+      },
+      "depth": 8,
+      "reference_move": null,
+      "rag_ids": [
+        "position_evaluation"
+      ],
+      "legal_pv": true
+    },
+    {
+      "id": "S02",
+      "scope": "engine",
+      "intent": "move",
+      "analysis_intent": "move",
+      "guided": false,
+      "best_move": "Qg7#",
+      "score_white": {
+        "cp": null,
+        "mate": 1,
+        "winner": "Blancs"
+      },
+      "depth": 8,
+      "reference_move": {
+        "san": "Qg7#",
+        "uci": "g6g7",
+        "legal": true,
+        "is_checkmate": true,
+        "is_check": true
+      },
+      "rag_ids": [
+        "time_postgame"
+      ],
+      "legal_pv": true
+    },
+    {
+      "id": "S03",
+      "scope": "engine",
+      "intent": "move",
+      "analysis_intent": "move",
+      "guided": false,
+      "best_move": "Qg7#",
+      "score_white": {
+        "cp": null,
+        "mate": 1,
+        "winner": "Blancs"
+      },
+      "depth": 8,
+      "reference_move": {
+        "san": "Qf7",
+        "uci": "g6f7",
+        "legal": true,
+        "is_checkmate": false,
+        "is_check": false
+      },
+      "rag_ids": [],
+      "legal_pv": true
+    },
+    {
+      "id": "S04",
+      "scope": "engine",
+      "intent": "threat",
+      "analysis_intent": "threat",
+      "guided": false,
+      "best_move": "Re1",
+      "score_white": {
+        "cp": 31,
+        "mate": null,
+        "winner": null
+      },
+      "depth": 8,
+      "reference_move": null,
+      "rag_ids": [
+        "prophylaxis",
+        "double_attacks"
+      ],
+      "legal_pv": true
+    },
+    {
+      "id": "S05",
+      "scope": "general",
+      "intent": "best",
+      "analysis_intent": "best",
+      "guided": false,
+      "best_move": "Re1",
+      "score_white": {
+        "cp": 31,
+        "mate": null,
+        "winner": null
+      },
+      "depth": 8,
+      "reference_move": null,
+      "rag_ids": [
+        "strategic_planning"
+      ],
+      "legal_pv": true
+    },
+    {
+      "id": "S06",
+      "scope": "general",
+      "intent": "best",
+      "analysis_intent": "best",
+      "guided": false,
+      "best_move": "Be2",
+      "score_white": {
+        "cp": 31,
+        "mate": null,
+        "winner": null
+      },
+      "depth": 8,
+      "reference_move": null,
+      "rag_ids": [],
+      "legal_pv": true
+    },
+    {
+      "id": "S07",
+      "scope": "general",
+      "intent": "best",
+      "analysis_intent": "best",
+      "guided": false,
+      "best_move": "Qg7#",
+      "score_white": {
+        "cp": null,
+        "mate": 1,
+        "winner": "Blancs"
+      },
+      "depth": 8,
+      "reference_move": null,
+      "rag_ids": [],
+      "legal_pv": true
+    },
+    {
+      "id": "S08",
+      "scope": "general",
+      "intent": "best",
+      "analysis_intent": "best",
+      "guided": true,
+      "best_move": "Qg7#",
+      "score_white": {
+        "cp": null,
+        "mate": 1,
+        "winner": "Blancs"
+      },
+      "depth": 8,
+      "reference_move": null,
+      "rag_ids": [],
+      "legal_pv": true
+    },
+    {
+      "id": "S09",
+      "scope": "general",
+      "intent": "best",
+      "analysis_intent": "best",
+      "guided": false,
+      "best_move": "e4",
+      "score_white": {
+        "cp": 25,
+        "mate": null,
+        "winner": null
+      },
+      "depth": 8,
+      "reference_move": null,
+      "rag_ids": [
+        "sicilian_defense"
+      ],
+      "legal_pv": true
+    },
+    {
+      "id": "S10",
+      "scope": "engine",
+      "intent": "move",
+      "analysis_intent": "consequence",
+      "guided": false,
+      "best_move": "Qg7#",
+      "score_white": {
+        "cp": null,
+        "mate": 1,
+        "winner": "Blancs"
+      },
+      "depth": 8,
+      "reference_move": {
+        "san": "Qf7",
+        "uci": "g6f7",
+        "legal": true,
+        "is_checkmate": false,
+        "is_check": false
+      },
+      "rag_ids": [],
+      "legal_pv": true
+    }
+  ],
+  "provider_status": {
+    "ollama": "unavailable: 127.0.0.1:11434 not listening",
+    "openrouter": "endpoint unreachable from this runtime; no generations attempted"
+  },
+  "integration_status": "blocked before coach code by Python 3.14 Windows asyncio self-pipe initialization",
+  "trace_file": "C:\\Users\\mouad\\Documents\\ChatGPT\\Chess pfa\\test\\docs\\diagnostic\\sync_traces.jsonl"
+}

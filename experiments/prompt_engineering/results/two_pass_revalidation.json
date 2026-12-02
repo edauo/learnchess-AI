@@ -1,0 +1,424 @@
+{
+  "verifier_sha256": "2b5363732ecda465d73a2a953024d45aa83a894e9c43069b0bb23c881ca52ba4",
+  "source_records_changed": false,
+  "records": [
+    {
+      "source": "two_pass_2026-11-19",
+      "run_id": "22b96621ee35d06a2ef4c1c2",
+      "scenario": "S18",
+      "configuration": "D",
+      "original_status": "generated",
+      "stage": "final",
+      "recheck": {
+        "errors": [],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 0,
+        "verifier_version": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": true
+      }
+    },
+    {
+      "source": "two_pass_2026-11-19",
+      "run_id": "852028698b93ad4f74882bba",
+      "scenario": "S02",
+      "configuration": "A",
+      "original_status": "generated",
+      "stage": "final",
+      "recheck": {
+        "errors": [
+          {
+            "rule": "position_move_or_line_unverified",
+            "fragment": "En jouant Nf3, vous préparez le roque sur le côté roi (0-0), ce qui est vital pour la sécurité"
+          },
+          {
+            "rule": "attacked_square_mismatch",
+            "fragment": "cavalier en f3 controle immediatement des cases cruciales du centre : e5, d4, g4 et h5",
+            "detail": {
+              "origin": "f3",
+              "target": "g4"
+            }
+          },
+          {
+            "rule": "attacked_square_mismatch",
+            "fragment": "cavalier en f3 controle immediatement des cases cruciales du centre : e5, d4, g4 et h5",
+            "detail": {
+              "origin": "f3",
+              "target": "h5"
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 9,
+        "verifier_version": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 1
+        },
+        "passed_detected_checks": false
+      }
+    },
+    {
+      "source": "two_pass_2026-11-19",
+      "run_id": "aa3ccdd1371f838412126aa8",
+      "scenario": "S02",
+      "configuration": "D",
+      "original_status": "generated",
+      "stage": "final",
+      "recheck": {
+        "errors": [
+          {
+            "rule": "position_move_or_line_unverified",
+            "fragment": "Pour pouvoir roquer à l'avenir (roque court, O-O), le roi doit être en sécurité et la tour sur la case f1 doit être connectée"
+          }
+        ],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 8,
+        "verifier_version": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 1
+        },
+        "passed_detected_checks": false
+      }
+    },
+    {
+      "source": "two_pass_2026-11-19",
+      "run_id": "b036101bb5be0042e2935ff9",
+      "scenario": "S18",
+      "configuration": "A",
+      "original_status": "generated",
+      "stage": "final",
+      "recheck": {
+        "errors": [],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 0,
+        "verifier_version": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": true
+      }
+    },
+    {
+      "source": "two_pass_v2_2026-11-19",
+      "run_id": "22b96621ee35d06a2ef4c1c2",
+      "scenario": "S18",
+      "configuration": "D",
+      "original_status": "generated",
+      "stage": "final",
+      "recheck": {
+        "errors": [],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 0,
+        "verifier_version": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": true
+      }
+    },
+    {
+      "source": "two_pass_v2_2026-11-19",
+      "run_id": "7ef710aaaf5ad262e12c8efd",
+      "scenario": "S18",
+      "configuration": "E",
+      "original_status": "generated",
+      "stage": "final",
+      "recheck": {
+        "errors": [],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 0,
+        "verifier_version": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": true
+      }
+    },
+    {
+      "source": "two_pass_v2_2026-11-19",
+      "run_id": "852028698b93ad4f74882bba",
+      "scenario": "S02",
+      "configuration": "A",
+      "original_status": "generated",
+      "stage": "final",
+      "recheck": {
+        "errors": [
+          {
+            "rule": "position_move_or_line_unverified",
+            "fragment": "Il se place sur une case qui ne gêne pas le Roi pour roquer à l'ail (0-0)"
+          }
+        ],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 6,
+        "verifier_version": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 1
+        },
+        "passed_detected_checks": false
+      }
+    },
+    {
+      "source": "two_pass_v2_2026-11-19",
+      "run_id": "aa3ccdd1371f838412126aa8",
+      "scenario": "S02",
+      "configuration": "D",
+      "original_status": "generated",
+      "stage": "final",
+      "recheck": {
+        "errors": [
+          {
+            "rule": "position_move_or_line_unverified",
+            "fragment": "*   **Se préparer à roquer** (le roque court, O-O, amène souvent le cavalier sur f3)"
+          },
+          {
+            "rule": "attacked_square_mismatch",
+            "fragment": "cavalier sur f3 controle les cases e5 (deja occupee par votre pion, mais c'est la case cle), d4 et g4",
+            "detail": {
+              "origin": "f3",
+              "target": "g4"
+            }
+          },
+          {
+            "rule": "piece_square_mismatch",
+            "fragment": "cavalier en c6",
+            "detail": "Pièce absente des positions courante ou candidate."
+          }
+        ],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 10,
+        "verifier_version": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 1
+        },
+        "passed_detected_checks": false
+      }
+    },
+    {
+      "source": "two_pass_v2_2026-11-19",
+      "run_id": "b036101bb5be0042e2935ff9",
+      "scenario": "S18",
+      "configuration": "A",
+      "original_status": "generated",
+      "stage": "final",
+      "recheck": {
+        "errors": [],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 0,
+        "verifier_version": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": true
+      }
+    },
+    {
+      "source": "two_pass_v2_2026-11-19",
+      "run_id": "d11a3e3e54b5b4902f7c67c8",
+      "scenario": "S02",
+      "configuration": "E",
+      "original_status": "validation_error",
+      "stage": "editor",
+      "recheck": {
+        "errors": [],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 3,
+        "verifier_version": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": true
+      }
+    },
+    {
+      "source": "two_pass_v2_2026-11-19",
+      "run_id": "d11a3e3e54b5b4902f7c67c8",
+      "scenario": "S02",
+      "configuration": "E",
+      "original_status": "validation_error",
+      "stage": "editor_repair",
+      "recheck": {
+        "errors": [],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 3,
+        "verifier_version": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": true
+      }
+    },
+    {
+      "source": "two_pass_targeted_2026-11-19",
+      "run_id": "034a8656cfa7bcfc643e8c63",
+      "scenario": "S19",
+      "configuration": "E",
+      "original_status": "generated",
+      "stage": "final",
+      "recheck": {
+        "errors": [],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 0,
+        "verifier_version": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": true
+      }
+    },
+    {
+      "source": "two_pass_targeted_2026-11-19",
+      "run_id": "9993b13af4fde563f30d2c68",
+      "scenario": "S06",
+      "configuration": "E",
+      "original_status": "generated",
+      "stage": "final",
+      "recheck": {
+        "errors": [
+          {
+            "rule": "opening_label_mismatch",
+            "fragment": "Le développement caractéristique du fou en c4 n’apparaît pas dans la partie."
+          }
+        ],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 1,
+        "verifier_version": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": false
+      }
+    },
+    {
+      "source": "two_pass_targeted_2026-11-19",
+      "run_id": "bd24512f81cd5fc512ca49f7",
+      "scenario": "S20",
+      "configuration": "E",
+      "original_status": "generated",
+      "stage": "final",
+      "recheck": {
+        "errors": [],
+        "warnings": [],
+        "claims_checked": 1,
+        "verifier_version": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": true
+      }
+    },
+    {
+      "source": "two_pass_targeted_2026-11-19",
+      "run_id": "d11a3e3e54b5b4902f7c67c8",
+      "scenario": "S02",
+      "configuration": "E",
+      "original_status": "generated",
+      "stage": "final",
+      "recheck": {
+        "errors": [
+          {
+            "rule": "piece_not_freed_by_move",
+            "fragment": "libere le fou de f1",
+            "detail": {
+              "candidate": "Nf3"
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 3,
+        "verifier_version": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LearnChess AI Mini</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js?v=hybrid-chat-2"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <span class="mark" aria-hidden="true">♞</span>
+      <h1>LearnChess <span>AI Mini</span></h1>
+    </header>
+    <nav class="game-nav" aria-label="Navigation">
+      <button id="play-tab" type="button" aria-current="page">Jouer</button>
+      <button id="games-tab" type="button">Historique</button>
+      <button id="review-tab" type="button" disabled>Revoir</button>
+    </nav>
+    <section id="games-panel" class="card saved-games" hidden aria-labelledby="games-title">
+      <h2 id="games-title">Parties sauvegardées</h2>
+      <form id="import-form">
+        <label for="pgn">Importer un PGN</label>
+        <div class="field-row">
+          <textarea id="pgn" rows="2" maxlength="100000" placeholder="1. e4 e5"></textarea>
+          <button id="import-game" type="submit">Importer</button>
+        </div>
+      </form>
+      <p id="games-status" role="status" class="muted"></p>
+      <ul id="games-list"></ul>
+      <div class="nav"><button id="games-previous" type="button">Précédent</button><button id="games-next" type="button">Suivant</button></div>
+    </section>
+    <form id="game-settings" class="card game-settings">
+      <label>Adversaire
+        <select id="game-mode">
+          <option value="local">Deux joueurs locaux</option>
+          <option value="engine">Stockfish</option>
+        </select>
+      </label>
+      <label id="player-setting" hidden>Votre camp
+        <select id="player-color"><option value="white">Blancs</option><option value="black">Noirs</option></select>
+      </label>
+      <label id="level-setting" hidden>Niveau Stockfish
+        <input id="engine-level" type="number" min="0" max="20" step="1" value="10" required>
+      </label>
+      <button id="reset" type="submit">Nouvelle partie</button>
+    </form>
+    <div class="layout" id="game-layout">
+      <section aria-label="Échiquier et analyse Stockfish">
+        <div class="position-header">
+          <strong id="turn" aria-live="polite">Chargement de l’échiquier…</strong>
+          <button id="resign" type="button" hidden>Abandonner</button>
+          <button id="claim-draw" type="button" hidden>Réclamer la nulle</button>
+          <button id="retry-engine" type="button" hidden>Relancer Stockfish</button>
+        </div>
+        <p id="game-label" class="muted" role="status"></p>
+        <div class="move-notice-slot">
+          <div id="move-notice" class="move-notice" role="status" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path id="move-notice-icon" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <span id="move-notice-text"></span>
+          </div>
+        </div>
+        <div id="board" class="board" aria-label="Échiquier"></div>
+        <div class="analysis">
+          <div class="evaluation">
+            <h2>Stockfish</h2>
+            <span id="evaluation">—</span>
+          </div>
+          <div id="meter" class="meter" role="img" aria-label="Évaluation en attente">
+            <div id="white-bar"></div>
+          </div>
+          <p id="analysis-status" class="muted" role="status"></p>
+          <p id="pv" class="pv"></p>
+        </div>
+        <section id="performance" class="analysis" hidden aria-labelledby="performance-title">
+          <h2 id="performance-title">Performance estimée de la partie</h2>
+          <p id="performance-status" class="muted" role="status"></p>
+          <progress id="performance-progress" aria-label="Progression du bilan Stockfish"></progress>
+          <button id="performance-retry" type="button" hidden>Réessayer</button>
+          <table id="performance-table" hidden>
+            <thead><tr><th scope="col">Mesure</th><th scope="col">Blancs</th><th scope="col">Noirs</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Elo estimé</th><td data-side="white" data-metric="elo"></td><td data-side="black" data-metric="elo"></td></tr>
+              <tr><th scope="row">Accuracy</th><td data-side="white" data-metric="accuracy"></td><td data-side="black" data-metric="accuracy"></td></tr>
+              <tr><th scope="row">ACPL</th><td data-side="white" data-metric="acpl"></td><td data-side="black" data-metric="acpl"></td></tr>
+              <tr><th scope="row">Imprécisions</th><td data-side="white" data-metric="inaccuracies"></td><td data-side="black" data-metric="inaccuracies"></td></tr>
+              <tr><th scope="row">Erreurs</th><td data-side="white" data-metric="errors"></td><td data-side="black" data-metric="errors"></td></tr>
+              <tr><th scope="row">Gaffes</th><td data-side="white" data-metric="blunders"></td><td data-side="black" data-metric="blunders"></td></tr>
+              <tr><th scope="row">Coups avec CPL</th><td data-side="white" data-metric="analyzed"></td><td data-side="black" data-metric="analyzed"></td></tr>
+              <tr><th scope="row">Cas de mat</th><td data-side="white" data-metric="mate_cases"></td><td data-side="black" data-metric="mate_cases"></td></tr>
+            </tbody>
+          </table>
+          <p class="muted">Estimation expérimentale basée sur la qualité des coups, et non sur un classement Elo officiel.</p>
+        </section>
+      </section>
+      <aside>
+        <section class="card history">
+          <div class="section-head">
+            <h2>Historique</h2>
+            <div class="nav">
+              <button id="first" type="button" aria-label="Position initiale" title="Position initiale">⇤</button>
+              <button id="previous" type="button" aria-label="Coup précédent" title="Coup précédent">←</button>
+              <button id="next" type="button" aria-label="Coup suivant" title="Coup suivant">→</button>
+              <button id="last" type="button" aria-label="Dernier coup" title="Dernier coup">⇥</button>
+            </div>
+          </div>
+          <div id="history" class="moves"></div>
+          <p id="move-details" class="muted" hidden></p>
+          <form id="fen-form">
+            <label for="fen">Position FEN</label>
+            <div class="field-row">
+              <input id="fen" spellcheck="false" autocomplete="off" maxlength="160">
+              <button type="submit">Charger</button>
+            </div>
+          </form>
+          <a id="export-game" hidden download="learnchess.pgn">Exporter le PGN</a>
+          <p id="board-error" class="error" role="alert"></p>
+        </section>
+        <section class="card coach">
+          <h2>Coach</h2>
+          <div class="options">
+            <label>Mode
+              <select id="mode">
+                <option value="auto">Automatique</option>
+                <option value="guided">Guidé</option>
+                <option value="direct">Direct</option>
+              </select>
+            </label>
+            <label>Coaching
+              <select id="coach-mode">
+                <option value="baseline">Classique</option>
+                <option value="hybrid">Spécialisé (expérimental)</option>
+              </select>
+            </label>
+            <label>Fournisseur
+              <select id="provider">
+                <option value="local">Analyse locale</option>
+                <option value="ollama">Ollama</option>
+                <option value="openrouter">NVIDIA · OpenRouter</option>
+              </select>
+            </label>
+          </div>
+          <div id="chat" class="messages" role="log" aria-label="Conversation">
+            <p class="muted">Posez une question sur la position affichée ou indiquez un coup à examiner.</p>
+          </div>
+          <form id="chat-form">
+            <label for="question" class="visually-hidden">Votre question</label>
+            <textarea id="question" rows="2" maxlength="1000" required placeholder="Pourquoi h3 ?"></textarea>
+            <button id="send" class="primary" type="submit">Envoyer</button>
+          </form>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <dialog id="promotion">
+    <form method="dialog">
+      <h2>Choisir une promotion</h2>
+      <div class="field-row">
+        <button value="q">Dame</button><button value="r">Tour</button>
+        <button value="b">Fou</button><button value="n">Cavalier</button>
+        <button value="">Annuler</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,185 @@
+{
+  "scenario": "S20",
+  "configuration": "E",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "036d1411675853aa5fe2686fb1b9c75952f8af550f558c539320878366ee8a90",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "bd24512f81cd5fc512ca49f7",
+  "started_utc": "2026-11-19T19:29:21.158572+00:00",
+  "category": "followup",
+  "examples": [
+    "socratic_scan",
+    "tactic_mate",
+    "objection_attack"
+  ],
+  "context_hash": "252abf4c9edb628c23e662d148a9ba889baad66e905d091b46d470983d91c62c",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": "Imagine que tu es un détective qui examine une scène de crime. Tu as repéré une empreinte digitale suspecte (un échec ou une prise potentielle), mais tu ne peux pas encore crier « Coup de maître ! » avant d’avoir vérifié s’il y a des témoins (les réponses adverses).\n\nAvant de te lancer, pose-toi cette question : **Quelles sont les réponses légales de l’adversaire qui t’obligeraient à reconsidérer ton plan ?** Commence par regarder les échecs, les captures et les menaces immédiates. C’est en explorant ces avenues que tu découvriras si ton idée tient la route ou si elle s’effondre face à une défense inattendue.",
+  "raw_answer": "Imagine que tu es un détective qui examine une scène de crime. Tu as repéré une empreinte digitale suspecte (un échec ou une prise potentielle), mais tu ne peux pas encore crier « Coup de maître ! » avant d’avoir vérifié s’il y a des témoins (les réponses adverses).\n\nAvant de te lancer, pose-toi cette question : **Quelles sont les réponses légales de l’adversaire qui t’obligeraient à reconsidérer ton plan ?** Commence par regarder les échecs, les captures et les menaces immédiates. C’est en explorant ces avenues que tu découvriras si ton idée tient la route ou si elle s’effondre face à une défense inattendue.",
+  "usage": {
+    "prompt_tokens": 1700,
+    "completion_tokens": 274,
+    "total_tokens": 1974,
+    "cost": 0
+  },
+  "status": "generated",
+  "error": null,
+  "automatic_flags": [],
+  "passes": [
+    {
+      "stage": "facts",
+      "prompt_hash": "036d1411675853aa5fe2686fb1b9c75952f8af550f558c539320878366ee8a90",
+      "usage": {
+        "prompt_tokens": 707,
+        "completion_tokens": 123,
+        "total_tokens": 830,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 1366,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "{\n  \"question_understood\": \"Le joueur demande un autre indice sans recevoir la solution.\",\n  \"fact_ids\": [],\n  \"general_points\": [],\n  \"interpretations\": [\n    \"L'indice doit guider sans révéler, en encourageant le joueur à explorer activement.\"\n  ],\n  \"uncertainties\": [\n    \"L'abstraction de l'indice peut manquer de précision selon la position.\"\n  ],\n  \"teaching_ideas\": [\n    \"Suggérer de vérifier les cases clés ou les menaces potentielles sans donner le coup.\"\n  ]\n}",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 1375,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "content_plan": {
+        "question_understood": "Le joueur demande un autre indice sans recevoir la solution.",
+        "fact_ids": [],
+        "general_points": [],
+        "interpretations": [
+          "L'indice doit guider sans révéler, en encourageant le joueur à explorer activement."
+        ],
+        "uncertainties": [
+          "L'abstraction de l'indice peut manquer de précision selon la position."
+        ],
+        "teaching_ideas": [
+          "Suggérer de vérifier les cases clés ou les menaces potentielles sans donner le coup."
+        ]
+      },
+      "verification_errors": []
+    },
+    {
+      "stage": "editor",
+      "prompt_hash": "800d53910106b3844e437780ff8d7389ded50957e116c49e82d4e2196b96dbab",
+      "usage": {
+        "prompt_tokens": 993,
+        "completion_tokens": 151,
+        "total_tokens": 1144,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 1279,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "Imagine que tu es un détective qui examine une scène de crime. Tu as repéré une empreinte digitale suspecte (un échec ou une prise potentielle), mais tu ne peux pas encore crier « Coup de maître ! » avant d’avoir vérifié s’il y a des témoins (les réponses adverses).\n\nAvant de te lancer, pose-toi cette question : **Quelles sont les réponses légales de l’adversaire qui t’obligeraient à reconsidérer ton plan ?** Commence par regarder les échecs, les captures et les menaces immédiates. C’est en explorant ces avenues que tu découvriras si ton idée tient la route ou si elle s’effondre face à une défense inattendue.",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 1296,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "verification": {
+        "errors": [],
+        "warnings": [],
+        "claims_checked": 1,
+        "verifier_version": 2,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": true
+      }
+    }
+  ],
+  "corrections": [],
+  "detected_errors": [],
+  "fact_plan": {
+    "question_understood": "Le joueur demande un autre indice sans recevoir la solution.",
+    "fact_ids": [],
+    "general_points": [],
+    "interpretations": [
+      "L'indice doit guider sans révéler, en encourageant le joueur à explorer activement."
+    ],
+    "uncertainties": [
+      "L'abstraction de l'indice peut manquer de précision selon la position."
+    ],
+    "teaching_ideas": [
+      "Suggérer de vérifier les cases clés ou les menaces potentielles sans donner le coup."
+    ],
+    "verified_facts": {}
+  },
+  "final_verification": {
+    "errors": [],
+    "warnings": [],
+    "claims_checked": 1,
+    "verifier_version": 2,
+    "scope": "recognized_deterministic_claims_only",
+    "writing": {
+      "exact_repetitions": 0,
+      "formulaic_praise": 0
+    },
+    "passed_detected_checks": true
+  },
+  "two_pass_version": 2,
+  "external_calls": 2,
+  "models_per_pass": [
+    "nvidia/nemotron-3.5-lightning:free",
+    "nvidia/nemotron-3.5-lightning:free"
+  ],
+  "provider_called": "openrouter",
+  "latency_ms": 2682
+}

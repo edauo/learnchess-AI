@@ -1,0 +1,61 @@
+{
+  "scenario": "S02",
+  "configuration": "B",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "981045a815008079d524e9b7b71fad80d22b065cf4740e7dc3ff0384bf473696",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "e331946137736337bf4a1d09",
+  "started_utc": "2026-11-19T19:00:32.545011+00:00",
+  "category": "move",
+  "examples": [],
+  "context_hash": "4eda9e410286607c257ff8c6da94b525f77ba5d7f15083b03508b3faf161e92d",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": "C'est une excellente question, surtout au début de la partie. Sur l'échiquier initial après **1. e4 e5**, jouer **2. Nf3** (développer le cavalier en f3) est l'un des coups les plus fondamentaux et les plus joués. Voici les raisons principales, expliquées simplement :\n\n### 1. Le développement des pièces\nL'objectif premier au début d'une partie est de sortir ses pièces (cavaliers, fous) de leur case de départ pour qu'elles soient actives. Le cavalier en g1 est un peu \"enfermé\". En jouant **Nf3**, vous le mettez en jeu, prêt à contrôler le centre et à participer à l'attaque.\n\n### 2. Le contrôle du centre\nLe cavalier en f3 contrôle immédiatement les cases cruciales **e5** et **d4**.\n*   **Case e5 :** C'est la case que votre adversaire vient tout juste d'occuper avec son pion. Avoir un cavalier qui la contrôle signifie que votre adversaire ne pourra pas y pousser son pion plus tard sans risque, ou qu'il devra le défendre.\n*   **Case d4 :** C'est la case centrale clé. Contrôler d4 empêche l'adversaire de y placer son propre cavalier ou fou plus tard, limitant ainsi ses options de développement.\n\n### 3. La sécurité du Roi (Rochade)\nLe cavalier en f3 joue un rôle indirect mais important dans la sécurité du roi. En développant le cavalier, vous ouvrez souvent la voie pour la tour (via la case f1) et, surtout, cela prépare la **rochade**. La rochade est le meilleur moyen de mettre votre roi à l'abri derrière des pions et de connecter vos tours. Sans avoir développé le cavalier en f3, il est difficile de roquer proprement.\n\n### 4. La préparation des pions\nSouvent, après **Nf3**, le joueur va jouer **d4** (poussée du pion central). Le cavalier en f3 protège ce coup de pion. Si l'adversaire capture le pion en d4, le cavalier peut le reprendre (Nxd4), conservant ainsi l'avantage du centre.\n\n### En résumé\nJouer **Nf3** après **e4 e5**, c'est dire : *\"Je sors mon cavalier, je contrôle les cases centrales clés (e5 et d4), et je prépare ma rochade pour protéger mon roi.\"*\n\nC'est le coup standard par excellence dans l'Ouverture royale (ou ouverture ouverte), car il remplit tous les critères du \"bon développement\" sans affaiblir la position.",
+  "raw_answer": "C'est une excellente question, surtout au début de la partie. Sur l'échiquier initial après **1. e4 e5**, jouer **2. Nf3** (développer le cavalier en f3) est l'un des coups les plus fondamentaux et les plus joués. Voici les raisons principales, expliquées simplement :\n\n### 1. Le développement des pièces\nL'objectif premier au début d'une partie est de sortir ses pièces (cavaliers, fous) de leur case de départ pour qu'elles soient actives. Le cavalier en g1 est un peu \"enfermé\". En jouant **Nf3**, vous le mettez en jeu, prêt à contrôler le centre et à participer à l'attaque.\n\n### 2. Le contrôle du centre\nLe cavalier en f3 contrôle immédiatement les cases cruciales **e5** et **d4**.\n*   **Case e5 :** C'est la case que votre adversaire vient tout juste d'occuper avec son pion. Avoir un cavalier qui la contrôle signifie que votre adversaire ne pourra pas y pousser son pion plus tard sans risque, ou qu'il devra le défendre.\n*   **Case d4 :** C'est la case centrale clé. Contrôler d4 empêche l'adversaire de y placer son propre cavalier ou fou plus tard, limitant ainsi ses options de développement.\n\n### 3. La sécurité du Roi (Rochade)\nLe cavalier en f3 joue un rôle indirect mais important dans la sécurité du roi. En développant le cavalier, vous ouvrez souvent la voie pour la tour (via la case f1) et, surtout, cela prépare la **rochade**. La rochade est le meilleur moyen de mettre votre roi à l'abri derrière des pions et de connecter vos tours. Sans avoir développé le cavalier en f3, il est difficile de roquer proprement.\n\n### 4. La préparation des pions\nSouvent, après **Nf3**, le joueur va jouer **d4** (poussée du pion central). Le cavalier en f3 protège ce coup de pion. Si l'adversaire capture le pion en d4, le cavalier peut le reprendre (Nxd4), conservant ainsi l'avantage du centre.\n\n### En résumé\nJouer **Nf3** après **e4 e5**, c'est dire : *\"Je sors mon cavalier, je contrôle les cases centrales clés (e5 et d4), et je prépare ma rochade pour protéger mon roi.\"*\n\nC'est le coup standard par excellence dans l'Ouverture royale (ou ouverture ouverte), car il remplit tous les critères du \"bon développement\" sans affaiblir la position.",
+  "usage": {
+    "prompt_tokens": 1756,
+    "completion_tokens": 572,
+    "total_tokens": 2328,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "status": "generated",
+  "error": null,
+  "automatic_flags": [
+    {
+      "rule": "position_move_or_line_unverified",
+      "source": "production_validator",
+      "confirmed_by_human": false
+    }
+  ],
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reported_model": "nvidia/nemotron-3.5-lightning:free",
+  "provider_called": "openrouter",
+  "latency_ms": 5229
+}

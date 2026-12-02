@@ -1,0 +1,62 @@
+[
+  {
+    "id": "P01_OPENING_DEVELOPMENT",
+    "category": "opening development",
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "question": "Pourquoi développer un cavalier en f3 est-il utile dans cette position ?"
+  },
+  {
+    "id": "P02_FORK",
+    "category": "tactical fork",
+    "fen": "r3k3/8/8/1N6/8/8/8/4K3 w - - 0 1",
+    "question": "Pourquoi Nc7+ est-il une fourchette dans cette position ?"
+  },
+  {
+    "id": "P03_PIN",
+    "category": "pin",
+    "fen": "3qk3/ppp2ppp/5n2/6B1/8/8/PPPP1PPP/4K3 w - - 0 1",
+    "question": "Le cavalier noir f6 est-il cloué, et à quelle pièce ?"
+  },
+  {
+    "id": "P04_HANGING_PIECE",
+    "category": "hanging piece",
+    "fen": "4k3/8/8/3q4/8/8/8/3RK2R w - - 0 1",
+    "question": "La dame noire en d5 est-elle en prise, et quelle pièce l'attaque ?"
+  },
+  {
+    "id": "P05_DEFENSE",
+    "category": "defensive move",
+    "fen": "4k3/8/8/8/8/5r2/5Q2/4K3 w - - 0 1",
+    "question": "Quel est le danger immédiat pour la dame blanche en f2 ?"
+  },
+  {
+    "id": "P06_OFFENSIVE_MOVE",
+    "category": "offensive move",
+    "fen": "6k1/7p/8/8/8/8/4Q3/4K2R w - - 0 1",
+    "question": "Quelle est l'idée d'un coup actif de la dame blanche dans cette position ?"
+  },
+  {
+    "id": "P07_POSITIONAL_IMPROVEMENT",
+    "category": "positional improvement",
+    "fen": "r1bqk2r/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 1",
+    "question": "Comment améliorer le développement des Blancs dans cette position ?"
+  },
+  {
+    "id": "P08_BLUNDER",
+    "category": "blunder",
+    "fen": "4k3/8/8/8/8/1r6/1Q6/4K3 w - - 0 1",
+    "question": "Pourquoi Ke2 serait-il une erreur dans cette position ?"
+  },
+  {
+    "id": "P09_ENDGAME",
+    "category": "endgame",
+    "fen": "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1",
+    "question": "Quel est le plan des Blancs dans cette finale roi et pion contre roi ?"
+  },
+  {
+    "id": "P10_CANDIDATE_COMPARISON",
+    "category": "candidate comparison",
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "question": "Comment comparer les coups candidats c3 et d3 ici ?"
+  }
+]

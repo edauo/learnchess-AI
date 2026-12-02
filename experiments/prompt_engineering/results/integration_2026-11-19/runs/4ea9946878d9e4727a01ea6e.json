@@ -1,0 +1,65 @@
+{
+  "scenario": "S02",
+  "configuration": "C",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "7ce63d8b5be2b0daa2155cd1fe62c0e9f01e600b6315c7910042dcc19514b9f8",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "4ea9946878d9e4727a01ea6e",
+  "started_utc": "2026-11-19T19:00:17.834211+00:00",
+  "category": "move",
+  "examples": [
+    "move_nf3",
+    "objection_file",
+    "socratic_scan"
+  ],
+  "context_hash": "4eda9e410286607c257ff8c6da94b525f77ba5d7f15083b03508b3faf161e92d",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": "C'est une excellente question, surtout au début d'une partie. Développer le cavalier en f3 après 1. e4 e5 est l'un des premiers grands principes d'ouverture. Voici pourquoi c'est si courant, et ce que cela implique concrètement.\n\n### 1. Sortir les pièces du \"garage\"\nAu coup 1, seuls les pions ont bougé. Les pièces lourdes (fous, cavaliers, tours, dame) sont encore sur leur case de départ. Le principe de base est : **mettez vos pièces en jeu**. Un cavalier en f3 est déjà actif, alors qu'il resterait passif en g1 pendant plusieurs coups.\n\n### 2. Attaquer le pion e5\nC'est l'intention immédiate. Le cavalier en f3 vise directement le pion e5 des Noirs. Forcer le Noir à défendre ce pion (par exemple avec 2...Nc6) consomme un temps précieux pour lui. En chess, on appelle cela **\"gagner un tempo\"** : vous avancez votre plan pendant que l'adversaire réagit.\n\n### 3. Contrôler le centre\nBien qu'il ne touche pas le centre directement, le cavalier en f3 contrôle les cases clés **e4** et **d5**. Ces cases sont au cœur de la bataille. Avoir un cavalier qui les regarde rend difficile pour le Noir d'y avancer ses pions sans risque.\n\n### 4. Préparer le roque et le développement des fous\nLe coup Nf3 est souvent le premier pas d'un développement harmonieux. Il libère souvent la case g1 pour le Fou de cases blanches (qui ira souvent en g2), et prépare le roque roque court (0-0) en sécurisant le Roi.\n\n### En résumé\nDire que le cavalier \"va de g1 à f3\" est un fait, mais c'est incomplet. C'est comme dire \"j'allume la lumière\". Oui, le mécanisme fonctionne, mais l'intention est d'**éclairer le plateau**, de **mettre en pression le pion adverse** et de **préparer la sécurité du Roi**.\n\nAu niveau débutant, c'est le coup le plus naturel à jouer. Les moteurs d'analyse (comme Stockfish dans vos données) l'évaluent très légèrement positif (+0,28) car il respecte tous les principes de développement tout en exerçant une pression immédiate sur le pion e5.",
+  "raw_answer": "C'est une excellente question, surtout au début d'une partie. Développer le cavalier en f3 après 1. e4 e5 est l'un des premiers grands principes d'ouverture. Voici pourquoi c'est si courant, et ce que cela implique concrètement.\n\n### 1. Sortir les pièces du \"garage\"\nAu coup 1, seuls les pions ont bougé. Les pièces lourdes (fous, cavaliers, tours, dame) sont encore sur leur case de départ. Le principe de base est : **mettez vos pièces en jeu**. Un cavalier en f3 est déjà actif, alors qu'il resterait passif en g1 pendant plusieurs coups.\n\n### 2. Attaquer le pion e5\nC'est l'intention immédiate. Le cavalier en f3 vise directement le pion e5 des Noirs. Forcer le Noir à défendre ce pion (par exemple avec 2...Nc6) consomme un temps précieux pour lui. En chess, on appelle cela **\"gagner un tempo\"** : vous avancez votre plan pendant que l'adversaire réagit.\n\n### 3. Contrôler le centre\nBien qu'il ne touche pas le centre directement, le cavalier en f3 contrôle les cases clés **e4** et **d5**. Ces cases sont au cœur de la bataille. Avoir un cavalier qui les regarde rend difficile pour le Noir d'y avancer ses pions sans risque.\n\n### 4. Préparer le roque et le développement des fous\nLe coup Nf3 est souvent le premier pas d'un développement harmonieux. Il libère souvent la case g1 pour le Fou de cases blanches (qui ira souvent en g2), et prépare le roque roque court (0-0) en sécurisant le Roi.\n\n### En résumé\nDire que le cavalier \"va de g1 à f3\" est un fait, mais c'est incomplet. C'est comme dire \"j'allume la lumière\". Oui, le mécanisme fonctionne, mais l'intention est d'**éclairer le plateau**, de **mettre en pression le pion adverse** et de **préparer la sécurité du Roi**.\n\nAu niveau débutant, c'est le coup le plus naturel à jouer. Les moteurs d'analyse (comme Stockfish dans vos données) l'évaluent très légèrement positif (+0,28) car il respecte tous les principes de développement tout en exerçant une pression immédiate sur le pion e5.",
+  "usage": {
+    "prompt_tokens": 2181,
+    "completion_tokens": 524,
+    "total_tokens": 2705,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "status": "generated",
+  "error": null,
+  "automatic_flags": [
+    {
+      "rule": "position_move_or_line_unverified",
+      "source": "production_validator",
+      "confirmed_by_human": false
+    }
+  ],
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reported_model": "nvidia/nemotron-3.5-lightning:free",
+  "provider_called": "openrouter",
+  "latency_ms": 5102
+}

@@ -1,0 +1,526 @@
+{
+  "scenario": "S02",
+  "configuration": "E",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "6b44039571af0003252e7c4420412ddef20b6bae4f04e6d740b3d1206048958a",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "d11a3e3e54b5b4902f7c67c8",
+  "started_utc": "2026-11-19T19:26:04.542556+00:00",
+  "category": "move",
+  "examples": [
+    "move_nf3",
+    "compare_knights",
+    "followup_simple"
+  ],
+  "context_hash": "4eda9e410286607c257ff8c6da94b525f77ba5d7f15083b03508b3faf161e92d",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": null,
+  "raw_answer": null,
+  "usage": {
+    "prompt_tokens": 8342,
+    "completion_tokens": 611,
+    "total_tokens": 8953,
+    "cost": 0
+  },
+  "status": "validation_error",
+  "error": "final_claims_rejected",
+  "automatic_flags": [],
+  "passes": [
+    {
+      "stage": "facts",
+      "prompt_hash": "6b44039571af0003252e7c4420412ddef20b6bae4f04e6d740b3d1206048958a",
+      "usage": {
+        "prompt_tokens": 2456,
+        "completion_tokens": 418,
+        "total_tokens": 2874,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 7112,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "{\n  \"question_understood\": \"Le joueur demande pourquoi on développe le cavalier en f3 (Nf3) après les coups initiaux 1. e4 e5. Il cherche la raison stratégique de ce coup classique dans l'ouverture.\",\n  \"fact_ids\": [\n    \"board\",\n    \"candidate:Nf3\",\n    \"engine:e1\",\n    \"engine:e2\"\n  ],\n  \"general_points\": [],\n  \"interpretations\": [\n    \"Le coup Nf3 contrôle la case e5, clé du centre, et prépare le roque court en mettant le roi à l'abri derrière les pions.\",\n    \"Il prépare l'avance de pion en e4 ou d4, soutenant le centre et ouvrant des lignes pour les fous.\",\n    \"En développant le cavalier avant le fou, on garde la flexibilité d'adapter le système d'ouverture (jeux ouverts vs fermés).\",\n    \"Nf3 prépare des idées de contre-jeu central comme d4, exerçant une pression sur le pion e5 noir.\"\n  ],\n  \"uncertainties\": [\n    \"La réponse dépend du système d'ouverture visé (Open Game, King's Gambit, etc.) ; d'autres développements comme Nc6 ou b6 sont possibles selon les plans.\",\n    \"L'efficacité de Nf3 peut varier selon la réponse de Noir ; si Noir joue ... Nc6, le centre devient plus fermé.\"\n  ],\n  \"teaching_ideas\": [\n    \"Expliquer que Nf3 est le développement standard des Blancs après 1. e4 e5 car il contrôle immédiatement la case e5 et prépare le roque.\",\n    \"Montrer comment le cavalier sur f3 appuie le centre et prépare les coups d4 ou e5 selon la situation.\",\n    \"Utiliser le plateau (fact_id 'board') pour visualiser les cases contrôlées par le cavalier et l'impact sur le pion e5 adverse.\"\n  ]\n}",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 7122,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "content_plan": {
+        "question_understood": "Le joueur demande pourquoi on développe le cavalier en f3 (Nf3) après les coups initiaux 1. e4 e5. Il cherche la raison stratégique de ce coup classique dans l'ouverture.",
+        "fact_ids": [
+          "board",
+          "candidate:Nf3",
+          "engine:e1",
+          "engine:e2"
+        ],
+        "general_points": [],
+        "interpretations": [
+          "Le coup Nf3 contrôle la case e5, clé du centre, et prépare le roque court en mettant le roi à l'abri derrière les pions.",
+          "Il prépare l'avance de pion en e4 ou d4, soutenant le centre et ouvrant des lignes pour les fous.",
+          "En développant le cavalier avant le fou, on garde la flexibilité d'adapter le système d'ouverture (jeux ouverts vs fermés).",
+          "Nf3 prépare des idées de contre-jeu central comme d4, exerçant une pression sur le pion e5 noir."
+        ],
+        "uncertainties": [
+          "La réponse dépend du système d'ouverture visé (Open Game, King's Gambit, etc.) ; d'autres développements comme Nc6 ou b6 sont possibles selon les plans.",
+          "L'efficacité de Nf3 peut varier selon la réponse de Noir ; si Noir joue ... Nc6, le centre devient plus fermé."
+        ],
+        "teaching_ideas": [
+          "Expliquer que Nf3 est le développement standard des Blancs après 1. e4 e5 car il contrôle immédiatement la case e5 et prépare le roque.",
+          "Montrer comment le cavalier sur f3 appuie le centre et prépare les coups d4 ou e5 selon la situation.",
+          "Utiliser le plateau (fact_id 'board') pour visualiser les cases contrôlées par le cavalier et l'impact sur le pion e5 adverse."
+        ]
+      },
+      "verification_errors": []
+    },
+    {
+      "stage": "editor",
+      "prompt_hash": "0b140bb43d1464185760b56edcb9e09f574943da3e621490ac2efee0c433a6cb",
+      "usage": {
+        "prompt_tokens": 2909,
+        "completion_tokens": 99,
+        "total_tokens": 3008,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 1137,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "Le cavalier en f3 ne sort pas juste pour occuper une case ; il attaque directement le pion e5 adverse. En le plaçant là, les Blancs contrôlent immédiatement le centre et préparent le roque court, tout en gardant la possibilité d'avancer en d4 plus tard. C'est le développement standard après 1. e4 e5 car il remplit deux rôles à la fois : freiner le centre noir et mettre en route les pièces blanches.",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 1149,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "verification": {
+        "errors": [
+          {
+            "rule": "attacked_square_mismatch",
+            "fragment": "cavalier en f3 ne sort pas juste pour occuper une case ; il attaque directement le pion e5 adverse",
+            "detail": {
+              "origin": "f3",
+              "target": "e5"
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": false
+      }
+    },
+    {
+      "stage": "editor_repair",
+      "prompt_hash": "96bc88b25efface869621ae80dbb1cdfd6aac2d36f1469e11bc4ad6c4e83a8fd",
+      "usage": {
+        "prompt_tokens": 2977,
+        "completion_tokens": 94,
+        "total_tokens": 3071,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 2112,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 1002,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "Le cavalier en f3 ne sort pas juste pour occuper une case ; il attaque directement le pion e5 adverse. C'est le développement standard après 1. e4 e5 car il contrôle immédiatement la case clé du centre et prépare le roque court en mettant le roi à l'abri derrière les pions. Pendant que les Noirs s'occupent de ce pion, les Blancs font participer une nouvelle pièce, gagnant un tempo précieux.",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 1011,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "verification": {
+        "errors": [
+          {
+            "rule": "attacked_square_mismatch",
+            "fragment": "cavalier en f3 ne sort pas juste pour occuper une case ; il attaque directement le pion e5 adverse",
+            "detail": {
+              "origin": "f3",
+              "target": "e5"
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 3,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": false
+      }
+    }
+  ],
+  "corrections": [
+    {
+      "stage": "editor",
+      "reasons": [
+        {
+          "rule": "attacked_square_mismatch",
+          "fragment": "cavalier en f3 ne sort pas juste pour occuper une case ; il attaque directement le pion e5 adverse",
+          "detail": {
+            "origin": "f3",
+            "target": "e5"
+          }
+        }
+      ]
+    }
+  ],
+  "detected_errors": [
+    {
+      "rule": "attacked_square_mismatch",
+      "fragment": "cavalier en f3 ne sort pas juste pour occuper une case ; il attaque directement le pion e5 adverse",
+      "detail": {
+        "origin": "f3",
+        "target": "e5"
+      }
+    },
+    {
+      "rule": "attacked_square_mismatch",
+      "fragment": "cavalier en f3 ne sort pas juste pour occuper une case ; il attaque directement le pion e5 adverse",
+      "detail": {
+        "origin": "f3",
+        "target": "e5"
+      }
+    }
+  ],
+  "fact_plan": {
+    "question_understood": "Le joueur demande pourquoi on développe le cavalier en f3 (Nf3) après les coups initiaux 1. e4 e5. Il cherche la raison stratégique de ce coup classique dans l'ouverture.",
+    "fact_ids": [
+      "board",
+      "candidate:Nf3",
+      "engine:e1",
+      "engine:e2"
+    ],
+    "general_points": [],
+    "interpretations": [
+      "Le coup Nf3 contrôle la case e5, clé du centre, et prépare le roque court en mettant le roi à l'abri derrière les pions.",
+      "Il prépare l'avance de pion en e4 ou d4, soutenant le centre et ouvrant des lignes pour les fous.",
+      "En développant le cavalier avant le fou, on garde la flexibilité d'adapter le système d'ouverture (jeux ouverts vs fermés).",
+      "Nf3 prépare des idées de contre-jeu central comme d4, exerçant une pression sur le pion e5 noir."
+    ],
+    "uncertainties": [
+      "La réponse dépend du système d'ouverture visé (Open Game, King's Gambit, etc.) ; d'autres développements comme Nc6 ou b6 sont possibles selon les plans.",
+      "L'efficacité de Nf3 peut varier selon la réponse de Noir ; si Noir joue ... Nc6, le centre devient plus fermé."
+    ],
+    "teaching_ideas": [
+      "Expliquer que Nf3 est le développement standard des Blancs après 1. e4 e5 car il contrôle immédiatement la case e5 et prépare le roque.",
+      "Montrer comment le cavalier sur f3 appuie le centre et prépare les coups d4 ou e5 selon la situation.",
+      "Utiliser le plateau (fact_id 'board') pour visualiser les cases contrôlées par le cavalier et l'impact sur le pion e5 adverse."
+    ],
+    "verified_facts": {
+      "board": {
+        "type": "position",
+        "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+        "trait": "Blancs",
+        "pieces": {
+          "h8": "r",
+          "g8": "n",
+          "f8": "b",
+          "e8": "k",
+          "d8": "q",
+          "c8": "b",
+          "b8": "n",
+          "a8": "r",
+          "h7": "p",
+          "g7": "p",
+          "f7": "p",
+          "d7": "p",
+          "c7": "p",
+          "b7": "p",
+          "a7": "p",
+          "e5": "p",
+          "e4": "P",
+          "h2": "P",
+          "g2": "P",
+          "f2": "P",
+          "d2": "P",
+          "c2": "P",
+          "b2": "P",
+          "a2": "P",
+          "h1": "R",
+          "g1": "N",
+          "f1": "B",
+          "e1": "K",
+          "d1": "Q",
+          "c1": "B",
+          "b1": "N",
+          "a1": "R"
+        },
+        "legend": "P pion, N cavalier, B fou, R tour, Q dame, K roi. Majuscules Blancs.",
+        "check": false
+      },
+      "candidate:Nf3": {
+        "type": "consequence",
+        "move": "Nf3",
+        "uci": "g1f3",
+        "fen_after": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+        "piece": "N",
+        "from": "g1",
+        "to": "f3",
+        "geometric_attacks_after": [
+          "e1",
+          "g1",
+          "d2",
+          "h2",
+          "d4",
+          "h4",
+          "e5",
+          "g5"
+        ],
+        "capture": false,
+        "victim_type": null,
+        "check": false,
+        "checkmate": false,
+        "castling": false
+      },
+      "engine:e1": {
+        "type": "engine",
+        "kind": "engine",
+        "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+        "side_to_move": "Blancs",
+        "line": [
+          {
+            "san": "Nf3",
+            "uci": "g1f3",
+            "number": 2,
+            "white": true
+          },
+          {
+            "san": "Nc6",
+            "uci": "b8c6",
+            "number": 2,
+            "white": false
+          },
+          {
+            "san": "d4",
+            "uci": "d2d4",
+            "number": 3,
+            "white": true
+          },
+          {
+            "san": "exd4",
+            "uci": "e5d4",
+            "number": 3,
+            "white": false
+          },
+          {
+            "san": "Nxd4",
+            "uci": "f3d4",
+            "number": 4,
+            "white": true
+          },
+          {
+            "san": "Nf6",
+            "uci": "g8f6",
+            "number": 4,
+            "white": false
+          }
+        ],
+        "san": "2. Nf3 2… Nc6 3. d4 3… exd4 4. Nxd4 4… Nf6",
+        "events": [
+          "Après Nf3, la pièce déplacée attaque pion en e5.",
+          "Après d4, la pièce déplacée attaque pion en e5.",
+          "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+          "exd4 capture une pièce (pion) en d4.",
+          "Nxd4 capture une pièce (pion) en d4.",
+          "Après Nxd4, la pièce déplacée attaque cavalier en c6.",
+          "Après Nf6, la pièce déplacée attaque pion en e4."
+        ],
+        "scope": "candidates",
+        "roots": [
+          "g1f3"
+        ],
+        "depth": 12,
+        "score_white": {
+          "cp": 28,
+          "mate": null,
+          "winner": null
+        },
+        "score_statement": "Évaluation · +0,28 (point de vue des Blancs, profondeur 12).",
+        "rank": 1,
+        "hypothesis": null
+      },
+      "engine:e2": {
+        "type": "engine",
+        "kind": "engine",
+        "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+        "side_to_move": "Blancs",
+        "line": [
+          {
+            "san": "Nf3",
+            "uci": "g1f3",
+            "number": 2,
+            "white": true
+          },
+          {
+            "san": "Nc6",
+            "uci": "b8c6",
+            "number": 2,
+            "white": false
+          },
+          {
+            "san": "d4",
+            "uci": "d2d4",
+            "number": 3,
+            "white": true
+          },
+          {
+            "san": "exd4",
+            "uci": "e5d4",
+            "number": 3,
+            "white": false
+          },
+          {
+            "san": "Nxd4",
+            "uci": "f3d4",
+            "number": 4,
+            "white": true
+          },
+          {
+            "san": "Nf6",
+            "uci": "g8f6",
+            "number": 4,
+            "white": false
+          }
+        ],
+        "san": "2. Nf3 2… Nc6 3. d4 3… exd4 4. Nxd4 4… Nf6",
+        "events": [
+          "Après Nf3, la pièce déplacée attaque pion en e5.",
+          "Après d4, la pièce déplacée attaque pion en e5.",
+          "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+          "exd4 capture une pièce (pion) en d4.",
+          "Nxd4 capture une pièce (pion) en d4.",
+          "Après Nxd4, la pièce déplacée attaque cavalier en c6.",
+          "Après Nf6, la pièce déplacée attaque pion en e4."
+        ],
+        "scope": "all_legal_moves",
+        "roots": [],
+        "depth": 12,
+        "score_white": {
+          "cp": 28,
+          "mate": null,
+          "winner": null
+        },
+        "score_statement": "Évaluation · +0,28 (point de vue des Blancs, profondeur 12).",
+        "rank": 1,
+        "hypothesis": null
+      }
+    }
+  },
+  "final_verification": {
+    "errors": [
+      {
+        "rule": "attacked_square_mismatch",
+        "fragment": "cavalier en f3 ne sort pas juste pour occuper une case ; il attaque directement le pion e5 adverse",
+        "detail": {
+          "origin": "f3",
+          "target": "e5"
+        }
+      }
+    ],
+    "warnings": [
+      {
+        "rule": "strategic_interpretations_require_review"
+      }
+    ],
+    "claims_checked": 3,
+    "scope": "recognized_deterministic_claims_only",
+    "writing": {
+      "exact_repetitions": 0,
+      "formulaic_praise": 0
+    },
+    "passed_detected_checks": false
+  },
+  "two_pass_version": 2,
+  "external_calls": 3,
+  "models_per_pass": [
+    "nvidia/nemotron-3.5-lightning:free",
+    "nvidia/nemotron-3.5-lightning:free",
+    "nvidia/nemotron-3.5-lightning:free"
+  ],
+  "provider_called": "openrouter",
+  "latency_ms": 9301
+}

@@ -1,0 +1,76 @@
+{
+  "groups": [
+    {
+      "provider": "openrouter",
+      "configuration": "E",
+      "attempts": 6,
+      "generated": 4,
+      "scored": 0,
+      "score_mean": null,
+      "score_median": null,
+      "score_stdev": null,
+      "critical_error_rate": null,
+      "satisfactory_rate": null,
+      "automatic_flag_rate": 0,
+      "api_failure_rate": 0,
+      "truncated_rate": 0,
+      "latency_mean_ms": 8012,
+      "attempt_latency_mean_ms": 7315.166666666667,
+      "repeat_score_stdev_mean": null,
+      "validation_failure_rate": 0.3333333333333333,
+      "delivered_rate": 0.6666666666666666,
+      "incorrect_detected_claims": 0,
+      "passed_recognized_checks_rate": 1,
+      "recognized_claim_reviews": 3,
+      "corrections": 2,
+      "external_calls": 12,
+      "repetitions_detected": 0,
+      "formulaic_praise": 0,
+      "input_tokens_mean": 4572,
+      "output_tokens_mean": 654.3333333333334
+    }
+  ],
+  "comparisons": [
+    {
+      "provider": "openrouter",
+      "configuration": "E",
+      "reference": "A",
+      "paired_scenarios": 0,
+      "mean_difference_points": null,
+      "bootstrap_95_scenario": null,
+      "scenario_differences": {},
+      "category_differences_points": {}
+    },
+    {
+      "provider": "openrouter",
+      "configuration": "E",
+      "reference": "D",
+      "paired_scenarios": 0,
+      "mean_difference_points": null,
+      "bootstrap_95_scenario": null,
+      "scenario_differences": {}
+    }
+  ],
+  "two_pass_overhead": [
+    {
+      "provider": "openrouter",
+      "reference": "A",
+      "paired_attempts": 0,
+      "latency_difference_mean_ms": null,
+      "token_difference_mean": null,
+      "token_pairs_measured": 0,
+      "note": "Inclut les tentatives sans réponse finale. Consulter aussi le taux de livraison."
+    },
+    {
+      "provider": "openrouter",
+      "reference": "D",
+      "paired_attempts": 0,
+      "latency_difference_mean_ms": null,
+      "token_difference_mean": null,
+      "token_pairs_measured": 0,
+      "note": "Inclut les tentatives sans réponse finale. Consulter aussi le taux de livraison."
+    }
+  ],
+  "ratings_count": 0,
+  "warning": "Absence de score = réponse non notée. Les drapeaux automatiques nécessitent une revue humaine."
+}

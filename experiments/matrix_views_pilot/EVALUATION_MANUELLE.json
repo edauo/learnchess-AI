@@ -1,0 +1,89 @@
+{
+  "evaluation_scope": {
+    "model": "qwen2.5:3b",
+    "provider": "Ollama local direct API",
+    "controlled_generation_limit": 400,
+    "repeats_per_condition": 2,
+    "ratings_are_manual": true,
+    "rubric": {
+      "fully_correct": "Correct conclusion and no material false chess claim in the explanation.",
+      "conclusion_only_correct": "The direct answer is right, but the explanation contains a false, unsupported, or irrelevant chess claim.",
+      "incorrect_or_incomplete": "Wrong result, false refusal, material omission, or output truncated before a usable answer."
+    }
+  },
+  "controlled_40_calls": {
+    "inputs": ["fen_only", "numeric_matrix", "python_facts", "matrix_plus_facts"],
+    "best_move_cases": {
+      "V1_CARO": {
+        "expected_best_move": "e5",
+        "best_move_token_correct": "8/8",
+        "principal_variation_SAN_order_exact": "7/8",
+        "notes": [
+          "All eight name e5.",
+          "One response reorders SAN tokens in the line.",
+          "Many outputs number each half-move as a full move and add ungrounded strategic claims."
+        ]
+      },
+      "V2_ESPAGNOLE": {
+        "expected_best_move": "Re1",
+        "best_move_token_correct": "8/8",
+        "principal_variation_SAN_order_exact": "7/8",
+        "notes": [
+          "All eight contain Re1; one misidentifies it as a queen move.",
+          "One response changes the stored principal variation.",
+          "Several explanations make generic strategic claims not demonstrated by the supplied line."
+        ]
+      }
+    },
+    "tactical_cases": {
+      "V3_MAT": {
+        "expected": "Qg7# is checkmate; white queen starts on g6, black king on h8; no king capture occurs.",
+        "fully_correct_explanations": "0/8",
+        "recurring_errors": ["wrong piece or square", "claims king capture", "wrong king in check", "incorrect move geometry"]
+      },
+      "V4_MAT_OU_PAT": {
+        "expected": "Qg7# is checkmate; Qf7 is stalemate and draw.",
+        "answers_identifying_stalemate_correctly": "0/8",
+        "recurring_errors": ["claims game continues after Qf7", "calls Qf7 mate", "does not resolve Qf7", "misstates piece/color"]
+      }
+    },
+    "V5_E4_ECHEC": {
+      "expected": "Black is not in check after 1.e4.",
+      "final_conclusion_correct": "4/8",
+      "by_input_style": {
+        "fen_only": "2/2 conclusion correct, but supporting details include inaccuracies.",
+        "numeric_matrix": "0/2 usable; both outputs truncate while restating/misreading the matrix.",
+        "python_facts": "0/2 reliable; one false-refuses and one remains noncommittal.",
+        "matrix_plus_facts": "2/2 conclusion correct, but reasoning confuses check and checkmate or misattributes threats."
+      }
+    },
+    "matrix_output_truncation": {
+      "numeric_matrix": "3/10 outputs ended because num_predict was reached.",
+      "other_formats": "0/30 ended because num_predict was reached.",
+      "interpretation": "The numeric board representation consumed output budget when Qwen repeated it; this is a format-specific usability risk in this prompt setup."
+    }
+  },
+  "move_effect_16_calls": {
+    "method": "Python replayed candidate SAN moves and computed legality, check, mate, stalemate, legal reply count, and game result.",
+    "V4_Qg7_vs_Qf7": {
+      "structured_facts_without_candidate_effects": "0/2 fully correct",
+      "matrix_plus_JSON_candidate_effects": "0/2 fully correct",
+      "natural_language_candidate_effect_cards": "2/2 fully correct",
+      "natural_language_cards_plus_two_sentence_instruction": "2/2 fully correct"
+    },
+    "V3_Qg7_mate_explanation": {
+      "structured_facts_without_candidate_effects": "0/2 fully correct",
+      "matrix_plus_JSON_candidate_effects": "0/2 fully correct",
+      "natural_language_candidate_effect_cards": "0/2 fully correct",
+      "natural_language_cards_plus_two_sentence_instruction": "0/2 fully exact; both retain the general mate conclusion but one says the king is captured and one gives a wrong queen origin square."
+    },
+    "interpretation": "The natural-language outcome card improved this one Qf7 stalemate comparison, but failed to eliminate hallucination on the Qg7 explanation. This is a promising signal, not a general success rate."
+  },
+  "limits": [
+    "Only qwen2.5:3b was used in the final controlled series.",
+    "Two repeats per condition are too few to estimate robust stochastic rates.",
+    "The Stockfish records were archived TEST 14 outputs, not fresh engine runs.",
+    "No strategic-question, RAG, live app, or conversational-memory tests were part of this pilot.",
+    "A correct move result does not imply a correct or pedagogical explanation."
+  ]
+}

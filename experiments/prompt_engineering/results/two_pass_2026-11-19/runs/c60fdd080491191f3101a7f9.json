@@ -1,0 +1,55 @@
+{
+  "scenario": "S02",
+  "configuration": "E",
+  "provider": "ollama",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "7e1598a36eca3602255816e7652a506a4c4ffa7ce9f595253a044097e2e3ee34",
+  "requested_model": "qwen3:0.6b",
+  "id": "c60fdd080491191f3101a7f9",
+  "started_utc": "2026-11-19T19:23:52.107225+00:00",
+  "category": "move",
+  "examples": [
+    "move_nf3",
+    "compare_knights",
+    "followup_simple"
+  ],
+  "context_hash": "4eda9e410286607c257ff8c6da94b525f77ba5d7f15083b03508b3faf161e92d",
+  "parameters": {},
+  "model": null,
+  "answer": null,
+  "raw_answer": null,
+  "usage": null,
+  "status": "api_error",
+  "error": "ConnectError",
+  "automatic_flags": [],
+  "passes": [
+    {
+      "stage": "facts",
+      "prompt_hash": "7e1598a36eca3602255816e7652a506a4c4ffa7ce9f595253a044097e2e3ee34",
+      "usage": null,
+      "parameters": {
+        "options": {
+          "temperature": 0.3,
+          "num_predict": 2048,
+          "num_ctx": 8192
+        },
+        "think": false
+      },
+      "error": "ConnectError",
+      "latency_ms": 2062,
+      "model": null
+    }
+  ],
+  "corrections": [],
+  "detected_errors": [],
+  "fact_plan": null,
+  "final_verification": null,
+  "two_pass_version": 1,
+  "external_calls": 1,
+  "models_per_pass": [
+    null
+  ],
+  "provider_called": "ollama",
+  "latency_ms": 2066
+}

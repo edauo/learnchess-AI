@@ -1,0 +1,1 @@
+"""Optional chess reference retrieval."""

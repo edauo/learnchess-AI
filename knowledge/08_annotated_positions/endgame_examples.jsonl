@@ -1,0 +1,1 @@
+{"id":"endgame_promotion","title":"Promotion avec mat","fen":"7k/5P2/6K1/8/8/8/8/8 w - - 0 1","theme":"promotion pawn promotion mate finale","difficulty":"débutant","best_move":"f7f8q","line":["f7f8q"],"source":"original","mate":true,"explanation":"La promotion en dame donne échec sur la dernière rangée. Le roi blanc en g6 contrôle g7 et h7."}

@@ -1,0 +1,345 @@
+{
+  "scenario": "S06",
+  "configuration": "E",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "dad15a23f6d25f511e6f55facf0c15a69012f16bc27b30b60f22f5f50af63315",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "9993b13af4fde563f30d2c68",
+  "started_utc": "2026-11-19T19:29:03.840357+00:00",
+  "category": "tactic",
+  "examples": [
+    "tactic_mate",
+    "error_f3"
+  ],
+  "context_hash": "22e2ea1072162f6452ba8f052d16880b02140945c8ec3e322cb75a462ac16d0a",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": "La position actuelle est celle d'une ouverture classique italienne, mais la question porte sur un motif tactique précis. La reine noire sur d8 peut donner échec et mat en un coup en allant sur h4 (Qh4#). Ce mat est possible car le roi blanc est piégé et ses cases de fuite sont bloquées ou attaquées. Après Qh4, la reine attaque les pions blancs en h2 et g4, ce qui contribue à la maturité du coup. Vérifier les cases g1, f1, g2, f2, g3, h3 confirme qu'aucune sortie légale n'existe pour le roi adverse.",
+  "raw_answer": "La position actuelle est celle d'une ouverture classique italienne, mais la question porte sur un motif tactique précis. La reine noire sur d8 peut donner échec et mat en un coup en allant sur h4 (Qh4#). Ce mat est possible car le roi blanc est piégé et ses cases de fuite sont bloquées ou attaquées. Après Qh4, la reine attaque les pions blancs en h2 et g4, ce qui contribue à la maturité du coup. Vérifier les cases g1, f1, g2, f2, g3, h3 confirme qu'aucune sortie légale n'existe pour le roi adverse.",
+  "usage": {
+    "prompt_tokens": 4336,
+    "completion_tokens": 522,
+    "total_tokens": 4858,
+    "cost": 0
+  },
+  "status": "generated",
+  "error": null,
+  "automatic_flags": [],
+  "passes": [
+    {
+      "stage": "facts",
+      "prompt_hash": "dad15a23f6d25f511e6f55facf0c15a69012f16bc27b30b60f22f5f50af63315",
+      "usage": {
+        "prompt_tokens": 2249,
+        "completion_tokens": 385,
+        "total_tokens": 2634,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 4712,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "{\n  \"question_understood\": \"Le joueur demande pourquoi la dame noire peut terminer la partie immédiatement depuis la position donnée.\",\n  \"fact_ids\": [\n    \"board\",\n    \"candidate:Qh4#\",\n    \"engine:e1\",\n    \"engine:e2\"\n  ],\n  \"general_points\": [],\n  \"interpretations\": [\n    \"La reine noire sur d8 peut donner échec et mat en un coup en allant sur h4 (Qh4#).\",\n    \"Ce mat est possible car le roi blanc est piégé et les cases de fuite sont bloquées ou attaquées.\",\n    \"Après Qh4, la reine attaque les pions blancs en h2 et g4, ce qui contribue à la maturité du coup.\"\n  ],\n  \"uncertainties\": [\n    \"La position initiale est celle d'une partie classique (partie italienne potentielle) mais le coup Qh4# n'est pas le premier coup joué ; il s'agit d'un motif tactique découvert ou d'une variante.\",\n    \"Il faut s'assurer que le coup Qh4 est légal et ne laisse aucune case de fuite au roi blanc (vérifier les cases g1, f1, g2, f2, g3, h3).\"\n  ],\n  \"teaching_ideas\": [\n    \"Montrer comment la reine peut traverser le plateau pour donner mat sur le flanc roi.\",\n    \"Expliquer la notion de cases de fuite et pourquoi Qh4# est mat (le roi blanc ne peut pas se déplacer sur g1, f1, g2, f2 sans se mettre en échec, et les cases g3, h3 sont attaquées ou bloquées).\",\n    \"Utiliser le motif Qh4# pour illustrer la puissance de la dame dans une attaque sur le flanc roi.\"\n  ]\n}",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 4722,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "content_plan": {
+        "question_understood": "Le joueur demande pourquoi la dame noire peut terminer la partie immédiatement depuis la position donnée.",
+        "fact_ids": [
+          "board",
+          "candidate:Qh4#",
+          "engine:e1",
+          "engine:e2"
+        ],
+        "general_points": [],
+        "interpretations": [
+          "La reine noire sur d8 peut donner échec et mat en un coup en allant sur h4 (Qh4#).",
+          "Ce mat est possible car le roi blanc est piégé et les cases de fuite sont bloquées ou attaquées.",
+          "Après Qh4, la reine attaque les pions blancs en h2 et g4, ce qui contribue à la maturité du coup."
+        ],
+        "uncertainties": [
+          "La position initiale est celle d'une partie classique (partie italienne potentielle) mais le coup Qh4# n'est pas le premier coup joué ; il s'agit d'un motif tactique découvert ou d'une variante.",
+          "Il faut s'assurer que le coup Qh4 est légal et ne laisse aucune case de fuite au roi blanc (vérifier les cases g1, f1, g2, f2, g3, h3)."
+        ],
+        "teaching_ideas": [
+          "Montrer comment la reine peut traverser le plateau pour donner mat sur le flanc roi.",
+          "Expliquer la notion de cases de fuite et pourquoi Qh4# est mat (le roi blanc ne peut pas se déplacer sur g1, f1, g2, f2 sans se mettre en échec, et les cases g3, h3 sont attaquées ou bloquées).",
+          "Utiliser le motif Qh4# pour illustrer la puissance de la dame dans une attaque sur le flanc roi."
+        ]
+      },
+      "verification_errors": []
+    },
+    {
+      "stage": "editor",
+      "prompt_hash": "275c0b57029240136bdaece406f32899954b6ea32dbc22790d4046bc60b9c478",
+      "usage": {
+        "prompt_tokens": 2087,
+        "completion_tokens": 137,
+        "total_tokens": 2224,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 1820,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "La position actuelle est celle d'une ouverture classique italienne, mais la question porte sur un motif tactique précis. La reine noire sur d8 peut donner échec et mat en un coup en allant sur h4 (Qh4#). Ce mat est possible car le roi blanc est piégé et ses cases de fuite sont bloquées ou attaquées. Après Qh4, la reine attaque les pions blancs en h2 et g4, ce qui contribue à la maturité du coup. Vérifier les cases g1, f1, g2, f2, g3, h3 confirme qu'aucune sortie légale n'existe pour le roi adverse.",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 1830,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "verification": {
+        "errors": [],
+        "warnings": [
+          {
+            "rule": "strategic_interpretations_require_review"
+          }
+        ],
+        "claims_checked": 2,
+        "verifier_version": 2,
+        "scope": "recognized_deterministic_claims_only",
+        "writing": {
+          "exact_repetitions": 0,
+          "formulaic_praise": 0
+        },
+        "passed_detected_checks": true
+      }
+    }
+  ],
+  "corrections": [],
+  "detected_errors": [],
+  "fact_plan": {
+    "question_understood": "Le joueur demande pourquoi la dame noire peut terminer la partie immédiatement depuis la position donnée.",
+    "fact_ids": [
+      "board",
+      "candidate:Qh4#",
+      "engine:e1",
+      "engine:e2"
+    ],
+    "general_points": [],
+    "interpretations": [
+      "La reine noire sur d8 peut donner échec et mat en un coup en allant sur h4 (Qh4#).",
+      "Ce mat est possible car le roi blanc est piégé et les cases de fuite sont bloquées ou attaquées.",
+      "Après Qh4, la reine attaque les pions blancs en h2 et g4, ce qui contribue à la maturité du coup."
+    ],
+    "uncertainties": [
+      "La position initiale est celle d'une partie classique (partie italienne potentielle) mais le coup Qh4# n'est pas le premier coup joué ; il s'agit d'un motif tactique découvert ou d'une variante.",
+      "Il faut s'assurer que le coup Qh4 est légal et ne laisse aucune case de fuite au roi blanc (vérifier les cases g1, f1, g2, f2, g3, h3)."
+    ],
+    "teaching_ideas": [
+      "Montrer comment la reine peut traverser le plateau pour donner mat sur le flanc roi.",
+      "Expliquer la notion de cases de fuite et pourquoi Qh4# est mat (le roi blanc ne peut pas se déplacer sur g1, f1, g2, f2 sans se mettre en échec, et les cases g3, h3 sont attaquées ou bloquées).",
+      "Utiliser le motif Qh4# pour illustrer la puissance de la dame dans une attaque sur le flanc roi."
+    ],
+    "verified_facts": {
+      "board": {
+        "type": "position",
+        "fen": "rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 2",
+        "trait": "Noirs",
+        "pieces": {
+          "h8": "r",
+          "g8": "n",
+          "f8": "b",
+          "e8": "k",
+          "d8": "q",
+          "c8": "b",
+          "b8": "n",
+          "a8": "r",
+          "h7": "p",
+          "g7": "p",
+          "f7": "p",
+          "d7": "p",
+          "c7": "p",
+          "b7": "p",
+          "a7": "p",
+          "e5": "p",
+          "g4": "P",
+          "f3": "P",
+          "h2": "P",
+          "e2": "P",
+          "d2": "P",
+          "c2": "P",
+          "b2": "P",
+          "a2": "P",
+          "h1": "R",
+          "g1": "N",
+          "f1": "B",
+          "e1": "K",
+          "d1": "Q",
+          "c1": "B",
+          "b1": "N",
+          "a1": "R"
+        },
+        "legend": "P pion, N cavalier, B fou, R tour, Q dame, K roi. Majuscules Blancs.",
+        "check": false
+      },
+      "candidate:Qh4#": {
+        "type": "consequence",
+        "move": "Qh4#",
+        "uci": "d8h4",
+        "fen_after": "rnb1kbnr/pppp1ppp/8/4p3/6Pq/5P2/PPPPP2P/RNBQKBNR w KQkq - 1 3",
+        "piece": "q",
+        "from": "d8",
+        "to": "h4",
+        "geometric_attacks_after": [
+          "e1",
+          "f2",
+          "h2",
+          "g3",
+          "h3",
+          "g4",
+          "g5",
+          "h5",
+          "f6",
+          "h6",
+          "e7",
+          "h7",
+          "d8"
+        ],
+        "capture": false,
+        "victim_type": null,
+        "check": true,
+        "checkmate": true,
+        "castling": false
+      },
+      "engine:e1": {
+        "type": "engine",
+        "kind": "engine",
+        "fen": "rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 2",
+        "side_to_move": "Noirs",
+        "line": [
+          {
+            "san": "Qh4#",
+            "uci": "d8h4",
+            "number": 2,
+            "white": false
+          }
+        ],
+        "san": "2… Qh4#",
+        "events": [
+          "Qh4# donne échec et mat.",
+          "Après Qh4#, la pièce déplacée attaque pion en h2, pion en g4."
+        ],
+        "scope": "candidates",
+        "roots": [
+          "d8h4"
+        ],
+        "depth": 12,
+        "score_white": {
+          "cp": null,
+          "mate": -1,
+          "winner": "Noirs"
+        },
+        "score_statement": "Stockfish trouve un mat en 1 pour les Noirs.",
+        "rank": 1,
+        "hypothesis": null
+      },
+      "engine:e2": {
+        "type": "engine",
+        "kind": "engine",
+        "fen": "rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 2",
+        "side_to_move": "Noirs",
+        "line": [
+          {
+            "san": "Qh4#",
+            "uci": "d8h4",
+            "number": 2,
+            "white": false
+          }
+        ],
+        "san": "2… Qh4#",
+        "events": [
+          "Qh4# donne échec et mat.",
+          "Après Qh4#, la pièce déplacée attaque pion en h2, pion en g4."
+        ],
+        "scope": "all_legal_moves",
+        "roots": [],
+        "depth": 12,
+        "score_white": {
+          "cp": null,
+          "mate": -1,
+          "winner": "Noirs"
+        },
+        "score_statement": "Stockfish trouve un mat en 1 pour les Noirs.",
+        "rank": 1,
+        "hypothesis": null
+      }
+    }
+  },
+  "final_verification": {
+    "errors": [],
+    "warnings": [
+      {
+        "rule": "strategic_interpretations_require_review"
+      }
+    ],
+    "claims_checked": 2,
+    "verifier_version": 2,
+    "scope": "recognized_deterministic_claims_only",
+    "writing": {
+      "exact_repetitions": 0,
+      "formulaic_praise": 0
+    },
+    "passed_detected_checks": true
+  },
+  "two_pass_version": 2,
+  "external_calls": 2,
+  "models_per_pass": [
+    "nvidia/nemotron-3.5-lightning:free",
+    "nvidia/nemotron-3.5-lightning:free"
+  ],
+  "provider_called": "openrouter",
+  "latency_ms": 6560
+}

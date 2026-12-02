@@ -1,0 +1,59 @@
+{
+  "scenario": "S18",
+  "configuration": "C",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "b372c36caa660b60ae7af54f135ab2da9cdeea8fd930ce6cef6a2773438da8ee",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "4c44cc596023fa228b1104f5",
+  "started_utc": "2026-11-19T18:59:33.900711+00:00",
+  "category": "followup",
+  "examples": [
+    "move_nf3",
+    "objection_file",
+    "socratic_scan"
+  ],
+  "context_hash": "92b02c91d15d11bec17e49ea4238ca67e6c69823c213aef312f8db45f67b8a5a",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": "Imagine que le centre est le cœur de l'échiquier. Si tu le contrôles, c'est comme si tu avais le volant de la voiture : tu décides où vont tes pièces, et tu rends la vie difficile à l'adversaire.\n\nPlus concrètement, c'est utile pour deux raisons :\n\n1.  **Le raccourci :** C'est le chemin le plus court pour aller d'un côté à l'autre. Si tu contrôles le centre, tes pièces (cavaliers, fous, tours) peuvent intervenir rapidement sur les deux ailes, là où l'action se passe.\n2.  **L'espace vital :** C'est comme avoir plus d'espace dans une pièce. Si tuoccupes le centre, l'adversaire se sent à l'étroit. Ses pièces ont moins de cases libres, elles sont un peu \"coincées\", tandis que les tiennes ont de la marge de manœuvre.\n\nEn résumé : contrôler le centre, c'est avoir la mainmise sur le jeu, un peu comme être le chef d'orchestre au milieu de la partie.",
+  "raw_answer": "Imagine que le centre est le cœur de l'échiquier. Si tu le contrôles, c'est comme si tu avais le volant de la voiture : tu décides où vont tes pièces, et tu rends la vie difficile à l'adversaire.\n\nPlus concrètement, c'est utile pour deux raisons :\n\n1.  **Le raccourci :** C'est le chemin le plus court pour aller d'un côté à l'autre. Si tu contrôles le centre, tes pièces (cavaliers, fous, tours) peuvent intervenir rapidement sur les deux ailes, là où l'action se passe.\n2.  **L'espace vital :** C'est comme avoir plus d'espace dans une pièce. Si tuoccupes le centre, l'adversaire se sent à l'étroit. Ses pièces ont moins de cases libres, elles sont un peu \"coincées\", tandis que les tiennes ont de la marge de manœuvre.\n\nEn résumé : contrôler le centre, c'est avoir la mainmise sur le jeu, un peu comme être le chef d'orchestre au milieu de la partie.",
+  "usage": {
+    "prompt_tokens": 836,
+    "completion_tokens": 223,
+    "total_tokens": 1059,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "status": "generated",
+  "error": null,
+  "automatic_flags": [],
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reported_model": "nvidia/nemotron-3.5-lightning:free",
+  "provider_called": "openrouter",
+  "latency_ms": 19349
+}

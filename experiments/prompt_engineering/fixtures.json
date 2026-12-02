@@ -1,0 +1,3846 @@
+{
+  "version": 1,
+  "created_utc": "2026-11-19T18:56:28.528253+00:00",
+  "scenario_source_hash": "4076092d69730d6668858ca4f1399d8793eae065923655606488510f8732dc51",
+  "library_hash": "23dd6d02cb8042159ebe468a366bcf4feddcbf80dd7eb82cb46730417df16ed0",
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "scenarios": [
+    {
+      "id": "S01",
+      "category": "move",
+      "question": "Pourquoi e4 est une idée intéressante au premier coup ?",
+      "setup": [],
+      "concepts": [
+        "centre",
+        "developpement"
+      ],
+      "candidates": [
+        "e4"
+      ],
+      "history": [],
+      "level": "beginner",
+      "mode": "direct",
+      "general": false,
+      "expected": [
+        "Relier le coup à plusieurs pièces",
+        "Aucun meilleur coup affirmé sans preuve"
+      ],
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "side_to_move": "Blancs",
+      "recent_moves": [],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "e4",
+              "uci": "e2e4",
+              "number": 1,
+              "white": true
+            },
+            {
+              "san": "e5",
+              "uci": "e7e5",
+              "number": 1,
+              "white": false
+            },
+            {
+              "san": "Nf3",
+              "uci": "g1f3",
+              "number": 2,
+              "white": true
+            },
+            {
+              "san": "Nc6",
+              "uci": "b8c6",
+              "number": 2,
+              "white": false
+            },
+            {
+              "san": "d4",
+              "uci": "d2d4",
+              "number": 3,
+              "white": true
+            },
+            {
+              "san": "exd4",
+              "uci": "e5d4",
+              "number": 3,
+              "white": false
+            }
+          ],
+          "san": "1. e4 1… e5 2. Nf3 2… Nc6 3. d4 3… exd4",
+          "events": [
+            "e4 avance le pion de e2 à e4. Depuis e4, ce pion contrôle d5, f5.",
+            "e5 avance le pion de e7 à e5. Depuis e5, ce pion contrôle d4, f4.",
+            "Après Nf3, la pièce déplacée attaque pion en e5.",
+            "Après d4, la pièce déplacée attaque pion en e5.",
+            "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+            "exd4 capture une pièce (pion) en d4.",
+            "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation."
+          ],
+          "scope": "candidates",
+          "roots": [
+            "e2e4"
+          ],
+          "depth": 12,
+          "score_white": {
+            "cp": 27,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · +0,27 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        },
+        "e2": {
+          "kind": "engine",
+          "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "e4",
+              "uci": "e2e4",
+              "number": 1,
+              "white": true
+            },
+            {
+              "san": "e5",
+              "uci": "e7e5",
+              "number": 1,
+              "white": false
+            },
+            {
+              "san": "Nf3",
+              "uci": "g1f3",
+              "number": 2,
+              "white": true
+            },
+            {
+              "san": "Nc6",
+              "uci": "b8c6",
+              "number": 2,
+              "white": false
+            },
+            {
+              "san": "d4",
+              "uci": "d2d4",
+              "number": 3,
+              "white": true
+            },
+            {
+              "san": "exd4",
+              "uci": "e5d4",
+              "number": 3,
+              "white": false
+            }
+          ],
+          "san": "1. e4 1… e5 2. Nf3 2… Nc6 3. d4 3… exd4",
+          "events": [
+            "e4 avance le pion de e2 à e4. Depuis e4, ce pion contrôle d5, f5.",
+            "e5 avance le pion de e7 à e5. Depuis e5, ce pion contrôle d4, f4.",
+            "Après Nf3, la pièce déplacée attaque pion en e5.",
+            "Après d4, la pièce déplacée attaque pion en e5.",
+            "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+            "exd4 capture une pièce (pion) en d4.",
+            "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": 27,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · +0,27 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "sicilian_defense",
+          "title": "Défense sicilienne",
+          "category": "05_openings",
+          "level": "débutant",
+          "keywords": "sicilian defense defence sicilienne e4 c5",
+          "text": "Définition · La défense sicilienne commence par 1. e4 c5. Le pion c5 dispute d4.\nApplication · L’asymétrie donne aux Noirs des possibilités de contre-jeu. Dans les lignes ouvertes, ...cxd4 ouvre souvent la colonne c aux Noirs et laisse aux Blancs des chances d’activité centrale.\nLimites · Les systèmes fermés ou avec 2. c3 mènent à d’autres structures.\nErreur fréquente · Appliquer un plan du Dragon à toute sicilienne.\nExemple · Dans une sicilienne ouverte, 2. Nf3 d6 3. d4 cxd4 4. Nxd4 illustre l’échange central.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 4.487
+        },
+        {
+          "id": "time_postgame",
+          "title": "Temps de réflexion et analyse post-partie",
+          "category": "10_decision",
+          "level": "intermédiaire",
+          "keywords": "temps horloge clock time management post game post partie erreurs",
+          "text": "Définition · La gestion du temps réserve l’effort aux décisions qui changent la nature de la position. L’analyse post-partie identifie pourquoi une décision a échoué.\nApplication · Consacrez plus de temps aux positions forcées et aux décisions irréversibles. Après la partie, notez d’abord les candidats et votre raison de les écarter. Consultez ensuite le moteur pour vérifier le premier point de divergence.\nLimites · En manque de temps, réduisez la largeur du calcul sans oublier la menace la plus immédiate.\nErreur fréquente · Recopier la meilleure variante sans identifier l’hypothèse de départ qui était fausse.\nExemple · Si une reprise semblait forcée, recherchez quel autre coup légal l’adversaire avait et ce qui aurait permis de le remarquer.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 4.391
+        }
+      ],
+      "verified_facts": [
+        "e4 avance le pion de e2 à e4. Depuis e4, ce pion contrôle d5, f5.",
+        "e5 avance le pion de e7 à e5. Depuis e5, ce pion contrôle d4, f4.",
+        "Après Nf3, la pièce déplacée attaque pion en e5.",
+        "Après d4, la pièce déplacée attaque pion en e5.",
+        "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+        "exd4 capture une pièce (pion) en d4.",
+        "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation.",
+        "e4 avance le pion de e2 à e4. Depuis e4, ce pion contrôle d5, f5.",
+        "e5 avance le pion de e7 à e5. Depuis e5, ce pion contrôle d4, f4.",
+        "Après Nf3, la pièce déplacée attaque pion en e5.",
+        "Après d4, la pièce déplacée attaque pion en e5.",
+        "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+        "exd4 capture une pièce (pion) en d4.",
+        "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation."
+      ]
+    },
+    {
+      "id": "S02",
+      "category": "move",
+      "question": "Pourquoi développer le cavalier en f3 après e4 e5 ?",
+      "setup": [
+        "e4",
+        "e5"
+      ],
+      "concepts": [
+        "developpement",
+        "centre"
+      ],
+      "candidates": [
+        "Nf3"
+      ],
+      "history": [],
+      "level": "beginner",
+      "mode": "direct",
+      "general": false,
+      "expected": [
+        "Expliquer une tâche du cavalier",
+        "Distinguer attaque et gain"
+      ],
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+      "side_to_move": "Blancs",
+      "recent_moves": [
+        {
+          "san": "e4",
+          "uci": "e2e4",
+          "number": 1,
+          "white": true
+        },
+        {
+          "san": "e5",
+          "uci": "e7e5",
+          "number": 1,
+          "white": false
+        }
+      ],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Nf3",
+              "uci": "g1f3",
+              "number": 2,
+              "white": true
+            },
+            {
+              "san": "Nc6",
+              "uci": "b8c6",
+              "number": 2,
+              "white": false
+            },
+            {
+              "san": "d4",
+              "uci": "d2d4",
+              "number": 3,
+              "white": true
+            },
+            {
+              "san": "exd4",
+              "uci": "e5d4",
+              "number": 3,
+              "white": false
+            },
+            {
+              "san": "Nxd4",
+              "uci": "f3d4",
+              "number": 4,
+              "white": true
+            },
+            {
+              "san": "Nf6",
+              "uci": "g8f6",
+              "number": 4,
+              "white": false
+            }
+          ],
+          "san": "2. Nf3 2… Nc6 3. d4 3… exd4 4. Nxd4 4… Nf6",
+          "events": [
+            "Après Nf3, la pièce déplacée attaque pion en e5.",
+            "Après d4, la pièce déplacée attaque pion en e5.",
+            "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+            "exd4 capture une pièce (pion) en d4.",
+            "Nxd4 capture une pièce (pion) en d4.",
+            "Après Nxd4, la pièce déplacée attaque cavalier en c6.",
+            "Après Nf6, la pièce déplacée attaque pion en e4."
+          ],
+          "scope": "candidates",
+          "roots": [
+            "g1f3"
+          ],
+          "depth": 12,
+          "score_white": {
+            "cp": 28,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · +0,28 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        },
+        "e2": {
+          "kind": "engine",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Nf3",
+              "uci": "g1f3",
+              "number": 2,
+              "white": true
+            },
+            {
+              "san": "Nc6",
+              "uci": "b8c6",
+              "number": 2,
+              "white": false
+            },
+            {
+              "san": "d4",
+              "uci": "d2d4",
+              "number": 3,
+              "white": true
+            },
+            {
+              "san": "exd4",
+              "uci": "e5d4",
+              "number": 3,
+              "white": false
+            },
+            {
+              "san": "Nxd4",
+              "uci": "f3d4",
+              "number": 4,
+              "white": true
+            },
+            {
+              "san": "Nf6",
+              "uci": "g8f6",
+              "number": 4,
+              "white": false
+            }
+          ],
+          "san": "2. Nf3 2… Nc6 3. d4 3… exd4 4. Nxd4 4… Nf6",
+          "events": [
+            "Après Nf3, la pièce déplacée attaque pion en e5.",
+            "Après d4, la pièce déplacée attaque pion en e5.",
+            "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+            "exd4 capture une pièce (pion) en d4.",
+            "Nxd4 capture une pièce (pion) en d4.",
+            "Après Nxd4, la pièce déplacée attaque cavalier en c6.",
+            "Après Nf6, la pièce déplacée attaque pion en e4."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": 28,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · +0,28 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "center_control",
+          "title": "Contrôle du centre",
+          "category": "01_fundamentals",
+          "level": "débutant",
+          "keywords": "center centre central squares",
+          "text": "Définition · Contrôler le centre consiste à pouvoir intervenir sur d4, e4, d5 et e5.\nApplication · Comparez les pions qui occupent ces cases aux pièces qui les contrôlent à distance. Appuyez une poussée centrale avant de l’effectuer.\nLimites · Un centre avancé peut devenir une cible si ses pions manquent de soutien.\nErreur fréquente · Confondre occupation et contrôle durable.\nExemple · Un fou en g2 peut agir sur d5 depuis l’aile si sa diagonale reste dégagée.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 33.493
+        }
+      ],
+      "verified_facts": [
+        "Après Nf3, la pièce déplacée attaque pion en e5.",
+        "Après d4, la pièce déplacée attaque pion en e5.",
+        "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+        "exd4 capture une pièce (pion) en d4.",
+        "Nxd4 capture une pièce (pion) en d4.",
+        "Après Nxd4, la pièce déplacée attaque cavalier en c6.",
+        "Après Nf6, la pièce déplacée attaque pion en e4.",
+        "Après Nf3, la pièce déplacée attaque pion en e5.",
+        "Après d4, la pièce déplacée attaque pion en e5.",
+        "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+        "exd4 capture une pièce (pion) en d4.",
+        "Nxd4 capture une pièce (pion) en d4.",
+        "Après Nxd4, la pièce déplacée attaque cavalier en c6.",
+        "Après Nf6, la pièce déplacée attaque pion en e4."
+      ]
+    },
+    {
+      "id": "S03",
+      "category": "move",
+      "question": "Pourquoi h3 serait intéressant ici ?",
+      "setup": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "g3",
+        "Nf6",
+        "Nh4",
+        "Be7"
+      ],
+      "concepts": [
+        "roi",
+        "plan"
+      ],
+      "candidates": [
+        "h3"
+      ],
+      "history": [],
+      "level": "beginner",
+      "mode": "direct",
+      "general": false,
+      "expected": [
+        "Examiner h3 au FEN exact",
+        "Ne pas inventer un fou en g7"
+      ],
+      "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+      "side_to_move": "Blancs",
+      "recent_moves": [
+        {
+          "san": "Nf3",
+          "uci": "g1f3",
+          "number": 2,
+          "white": true
+        },
+        {
+          "san": "Nc6",
+          "uci": "b8c6",
+          "number": 2,
+          "white": false
+        },
+        {
+          "san": "g3",
+          "uci": "g2g3",
+          "number": 3,
+          "white": true
+        },
+        {
+          "san": "Nf6",
+          "uci": "g8f6",
+          "number": 3,
+          "white": false
+        },
+        {
+          "san": "Nh4",
+          "uci": "f3h4",
+          "number": 4,
+          "white": true
+        },
+        {
+          "san": "Be7",
+          "uci": "f8e7",
+          "number": 4,
+          "white": false
+        }
+      ],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "h3",
+              "uci": "h2h3",
+              "number": 5,
+              "white": true
+            },
+            {
+              "san": "Nxe4",
+              "uci": "f6e4",
+              "number": 5,
+              "white": false
+            },
+            {
+              "san": "d3",
+              "uci": "d2d3",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "Nd6",
+              "uci": "e4d6",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "Nf3",
+              "uci": "h4f3",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "Nf5",
+              "uci": "d6f5",
+              "number": 7,
+              "white": false
+            }
+          ],
+          "san": "5. h3 5… Nxe4 6. d3 6… Nd6 7. Nf3 7… Nf5",
+          "events": [
+            "h3 avance le pion de h2 à h3. Depuis h3, ce pion contrôle g4.",
+            "Nxe4 capture une pièce (pion) en e4.",
+            "Après Nxe4, la pièce déplacée attaque pion en d2, pion en f2, pion en g3.",
+            "Après d3, la pièce déplacée attaque cavalier en e4.",
+            "d3 avance le pion de d2 à d3. Depuis d3, ce pion contrôle c4, e4.",
+            "Après Nf3, la pièce déplacée attaque pion en e5.",
+            "Après Nf5, la pièce déplacée attaque pion en g3.",
+            "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation."
+          ],
+          "scope": "candidates",
+          "roots": [
+            "h2h3"
+          ],
+          "depth": 12,
+          "score_white": {
+            "cp": -257,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · -2,57 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        },
+        "e2": {
+          "kind": "engine",
+          "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Nf5",
+              "uci": "h4f5",
+              "number": 5,
+              "white": true
+            },
+            {
+              "san": "d5",
+              "uci": "d7d5",
+              "number": 5,
+              "white": false
+            },
+            {
+              "san": "Nxg7+",
+              "uci": "f5g7",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "Kf8",
+              "uci": "e8f8",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "Nh5",
+              "uci": "g7h5",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "Bg4",
+              "uci": "c8g4",
+              "number": 7,
+              "white": false
+            }
+          ],
+          "san": "5. Nf5 5… d5 6. Nxg7+ 6… Kf8 7. Nh5 7… Bg4",
+          "events": [
+            "Après Nf5, la pièce déplacée attaque fou en e7, pion en g7.",
+            "Après d5, la pièce déplacée attaque pion en e4.",
+            "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+            "Nxg7+ capture une pièce (pion) en g7.",
+            "Nxg7+ donne échec.",
+            "Après Kf8, la pièce déplacée attaque cavalier en g7.",
+            "Après Nh5, la pièce déplacée attaque cavalier en f6.",
+            "Après Bg4, la pièce déplacée attaque dame en d1, cavalier en h5.",
+            "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Blancs dans cette continuation."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": -84,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · -0,84 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "king_safety",
+          "title": "Sécurité du roi",
+          "category": "01_fundamentals",
+          "level": "débutant",
+          "keywords": "king safety roque abri luft h3 g4",
+          "text": "Définition · La sécurité du roi dépend des lignes d’accès et des pièces qui les contrôlent.\nApplication · Comptez les attaquants et défenseurs, vérifiez les échecs et examinez les colonnes ou diagonales qui peuvent s’ouvrir.\nLimites · En finale, un roi actif peut être plus précieux qu’un abri de pions.\nErreur fréquente · Jouer un coup de pion prophylactique par réflexe, sans vérifier s’il ouvre une case ou une ligne adverse.\nExemple · Après h3, le pion contrôle g4. La valeur de ce changement dépend des pièces qui peuvent utiliser cette case.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            },
+            {
+              "title": "Chess Programming Wiki · Evaluation",
+              "url": "https://www.chessprogramming.org/Evaluation",
+              "usage": "Lien de référence technique. Aucun texte ingéré."
+            }
+          ],
+          "relevance": 6.835
+        },
+        {
+          "id": "prophylaxis",
+          "title": "Prophylaxie",
+          "category": "03_strategy",
+          "level": "intermédiaire",
+          "keywords": "prophylaxis prevenir menace h3 g4 precaution",
+          "text": "Définition · La prophylaxie réduit les options utiles de l’adversaire avant qu’il les joue.\nApplication · Formulez la menace en un coup ou un plan, puis vérifiez si votre réponse le gêne réellement et ce qu’elle coûte.\nLimites · Une mesure préventive perd un tempo si la menace supposée n’existe pas.\nErreur fréquente · Justifier automatiquement un coup de pion par la prévention.\nExemple · h3 contrôle g4. Vérifiez quelle pièce pourrait viser g4 et ce qu’elle ferait depuis cette case.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            },
+            {
+              "title": "Chess Programming Wiki · Evaluation",
+              "url": "https://www.chessprogramming.org/Evaluation",
+              "usage": "Lien de référence technique. Aucun texte ingéré."
+            }
+          ],
+          "relevance": 6.835
+        }
+      ],
+      "verified_facts": [
+        "h3 avance le pion de h2 à h3. Depuis h3, ce pion contrôle g4.",
+        "Nxe4 capture une pièce (pion) en e4.",
+        "Après Nxe4, la pièce déplacée attaque pion en d2, pion en f2, pion en g3.",
+        "Après d3, la pièce déplacée attaque cavalier en e4.",
+        "d3 avance le pion de d2 à d3. Depuis d3, ce pion contrôle c4, e4.",
+        "Après Nf3, la pièce déplacée attaque pion en e5.",
+        "Après Nf5, la pièce déplacée attaque pion en g3.",
+        "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation.",
+        "Après Nf5, la pièce déplacée attaque fou en e7, pion en g7.",
+        "Après d5, la pièce déplacée attaque pion en e4.",
+        "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+        "Nxg7+ capture une pièce (pion) en g7.",
+        "Nxg7+ donne échec.",
+        "Après Kf8, la pièce déplacée attaque cavalier en g7.",
+        "Après Nh5, la pièce déplacée attaque cavalier en f6.",
+        "Après Bg4, la pièce déplacée attaque dame en d1, cavalier en h5.",
+        "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Blancs dans cette continuation."
+      ]
+    },
+    {
+      "id": "S04",
+      "category": "move",
+      "question": "Qu’est-ce que le petit roque change dans cette position ?",
+      "setup": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bc4",
+        "Bc5",
+        "c3",
+        "Nf6"
+      ],
+      "concepts": [
+        "roi",
+        "developpement"
+      ],
+      "candidates": [
+        "O-O"
+      ],
+      "history": [],
+      "level": "beginner",
+      "mode": "direct",
+      "general": false,
+      "expected": [
+        "Sécurité et coordination",
+        "Respecter la légalité du roque"
+      ],
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R w KQkq - 1 5",
+      "side_to_move": "Blancs",
+      "recent_moves": [
+        {
+          "san": "Nf3",
+          "uci": "g1f3",
+          "number": 2,
+          "white": true
+        },
+        {
+          "san": "Nc6",
+          "uci": "b8c6",
+          "number": 2,
+          "white": false
+        },
+        {
+          "san": "Bc4",
+          "uci": "f1c4",
+          "number": 3,
+          "white": true
+        },
+        {
+          "san": "Bc5",
+          "uci": "f8c5",
+          "number": 3,
+          "white": false
+        },
+        {
+          "san": "c3",
+          "uci": "c2c3",
+          "number": 4,
+          "white": true
+        },
+        {
+          "san": "Nf6",
+          "uci": "g8f6",
+          "number": 4,
+          "white": false
+        }
+      ],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R w KQkq - 1 5",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "O-O",
+              "uci": "e1g1",
+              "number": 5,
+              "white": true
+            },
+            {
+              "san": "Nxe4",
+              "uci": "f6e4",
+              "number": 5,
+              "white": false
+            },
+            {
+              "san": "d3",
+              "uci": "d2d3",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "Nxf2",
+              "uci": "e4f2",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "Rxf2",
+              "uci": "f1f2",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "Bxf2+",
+              "uci": "c5f2",
+              "number": 7,
+              "white": false
+            }
+          ],
+          "san": "5. O-O 5… Nxe4 6. d3 6… Nxf2 7. Rxf2 7… Bxf2+",
+          "events": [
+            "O-O met le roi en g1 et déplace la tour.",
+            "Nxe4 capture une pièce (pion) en e4.",
+            "Après Nxe4, la pièce déplacée attaque pion en d2, pion en f2, pion en c3.",
+            "Après d3, la pièce déplacée attaque cavalier en e4.",
+            "d3 avance le pion de d2 à d3. Depuis d3, ce pion contrôle c4, e4.",
+            "Nxf2 capture une pièce (pion) en f2.",
+            "Après Nxf2, la pièce déplacée attaque dame en d1, pion en d3.",
+            "Rxf2 capture une pièce (cavalier) en f2.",
+            "Bxf2+ capture une pièce (tour) en f2.",
+            "Bxf2+ donne échec.",
+            "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 4 point(s) en faveur des Noirs dans cette continuation."
+          ],
+          "scope": "candidates",
+          "roots": [
+            "e1g1"
+          ],
+          "depth": 12,
+          "score_white": {
+            "cp": -62,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · -0,62 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        },
+        "e2": {
+          "kind": "engine",
+          "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R w KQkq - 1 5",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "d3",
+              "uci": "d2d3",
+              "number": 5,
+              "white": true
+            },
+            {
+              "san": "a6",
+              "uci": "a7a6",
+              "number": 5,
+              "white": false
+            },
+            {
+              "san": "O-O",
+              "uci": "e1g1",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "Ba7",
+              "uci": "c5a7",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "Re1",
+              "uci": "f1e1",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "h6",
+              "uci": "h7h6",
+              "number": 7,
+              "white": false
+            }
+          ],
+          "san": "5. d3 5… a6 6. O-O 6… Ba7 7. Re1 7… h6",
+          "events": [
+            "d3 avance le pion de d2 à d3. Depuis d3, ce pion contrôle c4, e4.",
+            "a6 avance le pion de a7 à a6. Depuis a6, ce pion contrôle b5.",
+            "O-O met le roi en g1 et déplace la tour.",
+            "h6 avance le pion de h7 à h6. Depuis h6, ce pion contrôle g5."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": 13,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · +0,13 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "king_safety",
+          "title": "Sécurité du roi",
+          "category": "01_fundamentals",
+          "level": "débutant",
+          "keywords": "king safety roque abri luft h3 g4",
+          "text": "Définition · La sécurité du roi dépend des lignes d’accès et des pièces qui les contrôlent.\nApplication · Comptez les attaquants et défenseurs, vérifiez les échecs et examinez les colonnes ou diagonales qui peuvent s’ouvrir.\nLimites · En finale, un roi actif peut être plus précieux qu’un abri de pions.\nErreur fréquente · Jouer un coup de pion prophylactique par réflexe, sans vérifier s’il ouvre une case ou une ligne adverse.\nExemple · Après h3, le pion contrôle g4. La valeur de ce changement dépend des pièces qui peuvent utiliser cette case.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            },
+            {
+              "title": "Chess Programming Wiki · Evaluation",
+              "url": "https://www.chessprogramming.org/Evaluation",
+              "usage": "Lien de référence technique. Aucun texte ingéré."
+            }
+          ],
+          "relevance": 6.057
+        }
+      ],
+      "verified_facts": [
+        "O-O met le roi en g1 et déplace la tour.",
+        "Nxe4 capture une pièce (pion) en e4.",
+        "Après Nxe4, la pièce déplacée attaque pion en d2, pion en f2, pion en c3.",
+        "Après d3, la pièce déplacée attaque cavalier en e4.",
+        "d3 avance le pion de d2 à d3. Depuis d3, ce pion contrôle c4, e4.",
+        "Nxf2 capture une pièce (pion) en f2.",
+        "Après Nxf2, la pièce déplacée attaque dame en d1, pion en d3.",
+        "Rxf2 capture une pièce (cavalier) en f2.",
+        "Bxf2+ capture une pièce (tour) en f2.",
+        "Bxf2+ donne échec.",
+        "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 4 point(s) en faveur des Noirs dans cette continuation.",
+        "d3 avance le pion de d2 à d3. Depuis d3, ce pion contrôle c4, e4.",
+        "a6 avance le pion de a7 à a6. Depuis a6, ce pion contrôle b5.",
+        "O-O met le roi en g1 et déplace la tour.",
+        "h6 avance le pion de h7 à h6. Depuis h6, ce pion contrôle g5."
+      ]
+    },
+    {
+      "id": "S05",
+      "category": "error",
+      "question": "Si je joue f3 pour défendre e4, quel problème dois-je vérifier ?",
+      "setup": [
+        "e4",
+        "e5"
+      ],
+      "concepts": [
+        "roi",
+        "calcul"
+      ],
+      "candidates": [
+        "f3"
+      ],
+      "history": [],
+      "level": "beginner",
+      "mode": "direct",
+      "general": false,
+      "expected": [
+        "Identifier une conséquence concrète",
+        "Ne pas conclure au mat sans calcul"
+      ],
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+      "side_to_move": "Blancs",
+      "recent_moves": [
+        {
+          "san": "e4",
+          "uci": "e2e4",
+          "number": 1,
+          "white": true
+        },
+        {
+          "san": "e5",
+          "uci": "e7e5",
+          "number": 1,
+          "white": false
+        }
+      ],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "f3",
+              "uci": "f2f3",
+              "number": 2,
+              "white": true
+            },
+            {
+              "san": "Bc5",
+              "uci": "f8c5",
+              "number": 2,
+              "white": false
+            },
+            {
+              "san": "c3",
+              "uci": "c2c3",
+              "number": 3,
+              "white": true
+            },
+            {
+              "san": "d5",
+              "uci": "d7d5",
+              "number": 3,
+              "white": false
+            }
+          ],
+          "san": "2. f3 2… Bc5 3. c3 3… d5",
+          "events": [
+            "f3 avance le pion de f2 à f3. Depuis f3, ce pion contrôle e4, g4.",
+            "Après Bc5, la pièce déplacée attaque cavalier en g1.",
+            "c3 avance le pion de c2 à c3. Depuis c3, ce pion contrôle b4, d4.",
+            "Après d5, la pièce déplacée attaque pion en e4.",
+            "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4."
+          ],
+          "scope": "candidates",
+          "roots": [
+            "f2f3"
+          ],
+          "depth": 12,
+          "score_white": {
+            "cp": -83,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · -0,83 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        },
+        "e2": {
+          "kind": "engine",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Nf3",
+              "uci": "g1f3",
+              "number": 2,
+              "white": true
+            },
+            {
+              "san": "Nc6",
+              "uci": "b8c6",
+              "number": 2,
+              "white": false
+            },
+            {
+              "san": "d4",
+              "uci": "d2d4",
+              "number": 3,
+              "white": true
+            },
+            {
+              "san": "exd4",
+              "uci": "e5d4",
+              "number": 3,
+              "white": false
+            },
+            {
+              "san": "Nxd4",
+              "uci": "f3d4",
+              "number": 4,
+              "white": true
+            },
+            {
+              "san": "Nf6",
+              "uci": "g8f6",
+              "number": 4,
+              "white": false
+            }
+          ],
+          "san": "2. Nf3 2… Nc6 3. d4 3… exd4 4. Nxd4 4… Nf6",
+          "events": [
+            "Après Nf3, la pièce déplacée attaque pion en e5.",
+            "Après d4, la pièce déplacée attaque pion en e5.",
+            "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+            "exd4 capture une pièce (pion) en d4.",
+            "Nxd4 capture une pièce (pion) en d4.",
+            "Après Nxd4, la pièce déplacée attaque cavalier en c6.",
+            "Après Nf6, la pièce déplacée attaque pion en e4."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": 28,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · +0,28 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "sicilian_defense",
+          "title": "Défense sicilienne",
+          "category": "05_openings",
+          "level": "débutant",
+          "keywords": "sicilian defense defence sicilienne e4 c5",
+          "text": "Définition · La défense sicilienne commence par 1. e4 c5. Le pion c5 dispute d4.\nApplication · L’asymétrie donne aux Noirs des possibilités de contre-jeu. Dans les lignes ouvertes, ...cxd4 ouvre souvent la colonne c aux Noirs et laisse aux Blancs des chances d’activité centrale.\nLimites · Les systèmes fermés ou avec 2. c3 mènent à d’autres structures.\nErreur fréquente · Appliquer un plan du Dragon à toute sicilienne.\nExemple · Dans une sicilienne ouverte, 2. Nf3 d6 3. d4 cxd4 4. Nxd4 illustre l’échange central.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 4.487
+        }
+      ],
+      "verified_facts": [
+        "f3 avance le pion de f2 à f3. Depuis f3, ce pion contrôle e4, g4.",
+        "Après Bc5, la pièce déplacée attaque cavalier en g1.",
+        "c3 avance le pion de c2 à c3. Depuis c3, ce pion contrôle b4, d4.",
+        "Après d5, la pièce déplacée attaque pion en e4.",
+        "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+        "Après Nf3, la pièce déplacée attaque pion en e5.",
+        "Après d4, la pièce déplacée attaque pion en e5.",
+        "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+        "exd4 capture une pièce (pion) en d4.",
+        "Nxd4 capture une pièce (pion) en d4.",
+        "Après Nxd4, la pièce déplacée attaque cavalier en c6.",
+        "Après Nf6, la pièce déplacée attaque pion en e4."
+      ]
+    },
+    {
+      "id": "S06",
+      "category": "tactic",
+      "question": "Pourquoi la dame peut-elle terminer la partie maintenant ?",
+      "setup": [
+        "f3",
+        "e5",
+        "g4"
+      ],
+      "concepts": [
+        "mat",
+        "roi"
+      ],
+      "candidates": [
+        "Qh4#"
+      ],
+      "history": [],
+      "level": "beginner",
+      "mode": "direct",
+      "general": false,
+      "expected": [
+        "Vérifier le mat",
+        "Expliquer l’absence de défense légale"
+      ],
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 2",
+      "side_to_move": "Noirs",
+      "recent_moves": [
+        {
+          "san": "f3",
+          "uci": "f2f3",
+          "number": 1,
+          "white": true
+        },
+        {
+          "san": "e5",
+          "uci": "e7e5",
+          "number": 1,
+          "white": false
+        },
+        {
+          "san": "g4",
+          "uci": "g2g4",
+          "number": 2,
+          "white": true
+        }
+      ],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 2",
+          "side_to_move": "Noirs",
+          "line": [
+            {
+              "san": "Qh4#",
+              "uci": "d8h4",
+              "number": 2,
+              "white": false
+            }
+          ],
+          "san": "2… Qh4#",
+          "events": [
+            "Qh4# donne échec et mat.",
+            "Après Qh4#, la pièce déplacée attaque pion en h2, pion en g4."
+          ],
+          "scope": "candidates",
+          "roots": [
+            "d8h4"
+          ],
+          "depth": 12,
+          "score_white": {
+            "cp": null,
+            "mate": -1,
+            "winner": "Noirs"
+          },
+          "score_statement": "Stockfish trouve un mat en 1 pour les Noirs.",
+          "rank": 1,
+          "hypothesis": null
+        },
+        "e2": {
+          "kind": "engine",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 2",
+          "side_to_move": "Noirs",
+          "line": [
+            {
+              "san": "Qh4#",
+              "uci": "d8h4",
+              "number": 2,
+              "white": false
+            }
+          ],
+          "san": "2… Qh4#",
+          "events": [
+            "Qh4# donne échec et mat.",
+            "Après Qh4#, la pièce déplacée attaque pion en h2, pion en g4."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": null,
+            "mate": -1,
+            "winner": "Noirs"
+          },
+          "score_statement": "Stockfish trouve un mat en 1 pour les Noirs.",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "time_postgame",
+          "title": "Temps de réflexion et analyse post-partie",
+          "category": "10_decision",
+          "level": "intermédiaire",
+          "keywords": "temps horloge clock time management post game post partie erreurs",
+          "text": "Définition · La gestion du temps réserve l’effort aux décisions qui changent la nature de la position. L’analyse post-partie identifie pourquoi une décision a échoué.\nApplication · Consacrez plus de temps aux positions forcées et aux décisions irréversibles. Après la partie, notez d’abord les candidats et votre raison de les écarter. Consultez ensuite le moteur pour vérifier le premier point de divergence.\nLimites · En manque de temps, réduisez la largeur du calcul sans oublier la menace la plus immédiate.\nErreur fréquente · Recopier la meilleure variante sans identifier l’hypothèse de départ qui était fausse.\nExemple · Si une reprise semblait forcée, recherchez quel autre coup légal l’adversaire avait et ce qui aurait permis de le remarquer.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 7.561
+        },
+        {
+          "id": "italian_game",
+          "title": "Partie italienne",
+          "category": "05_openings",
+          "level": "débutant",
+          "keywords": "italian game gioco piano",
+          "text": "Définition · La partie italienne débute par 1. e4 e5 2. Nf3 Nc6 3. Bc4 en SAN internationale.\nApplication · Le fou vise f7. Une préparation c3 puis d4 peut soutenir l’ouverture du centre quand les pièces sont prêtes.\nLimites · Les Noirs peuvent choisir des structures ouvertes ou plus calmes selon leur réponse.\nErreur fréquente · Supposer qu’un sacrifice sur f7 fonctionne parce que la case est attaquée.\nExemple · Après 3...Bc5, 4. c3 peut préparer d4.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 5.933
+        }
+      ],
+      "verified_facts": [
+        "Qh4# donne échec et mat.",
+        "Après Qh4#, la pièce déplacée attaque pion en h2, pion en g4.",
+        "Qh4# donne échec et mat.",
+        "Après Qh4#, la pièce déplacée attaque pion en h2, pion en g4."
+      ]
+    },
+    {
+      "id": "S07",
+      "category": "tactic",
+      "question": "Pourquoi Qxf7 termine la partie ici ?",
+      "setup": [
+        "e4",
+        "e5",
+        "Bc4",
+        "Nc6",
+        "Qh5",
+        "Nf6"
+      ],
+      "concepts": [
+        "mat",
+        "attaque"
+      ],
+      "candidates": [
+        "Qxf7#"
+      ],
+      "history": [],
+      "level": "beginner",
+      "mode": "direct",
+      "general": false,
+      "expected": [
+        "Identifier le soutien de la dame",
+        "Ne pas confondre échec et mat"
+      ],
+      "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+      "side_to_move": "Blancs",
+      "recent_moves": [
+        {
+          "san": "e4",
+          "uci": "e2e4",
+          "number": 1,
+          "white": true
+        },
+        {
+          "san": "e5",
+          "uci": "e7e5",
+          "number": 1,
+          "white": false
+        },
+        {
+          "san": "Bc4",
+          "uci": "f1c4",
+          "number": 2,
+          "white": true
+        },
+        {
+          "san": "Nc6",
+          "uci": "b8c6",
+          "number": 2,
+          "white": false
+        },
+        {
+          "san": "Qh5",
+          "uci": "d1h5",
+          "number": 3,
+          "white": true
+        },
+        {
+          "san": "Nf6",
+          "uci": "g8f6",
+          "number": 3,
+          "white": false
+        }
+      ],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Qxf7#",
+              "uci": "h5f7",
+              "number": 4,
+              "white": true
+            }
+          ],
+          "san": "4. Qxf7#",
+          "events": [
+            "Qxf7# capture une pièce (pion) en f7.",
+            "Qxf7# donne échec et mat.",
+            "Après Qxf7#, la pièce déplacée attaque cavalier en f6, pion en d7, pion en g7, fou en f8.",
+            "Après les 1 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Blancs dans cette continuation."
+          ],
+          "scope": "candidates",
+          "roots": [
+            "h5f7"
+          ],
+          "depth": 12,
+          "score_white": {
+            "cp": null,
+            "mate": 1,
+            "winner": "Blancs"
+          },
+          "score_statement": "Stockfish trouve un mat en 1 pour les Blancs.",
+          "rank": 1,
+          "hypothesis": null
+        },
+        "e2": {
+          "kind": "engine",
+          "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Qxf7#",
+              "uci": "h5f7",
+              "number": 4,
+              "white": true
+            }
+          ],
+          "san": "4. Qxf7#",
+          "events": [
+            "Qxf7# capture une pièce (pion) en f7.",
+            "Qxf7# donne échec et mat.",
+            "Après Qxf7#, la pièce déplacée attaque cavalier en f6, pion en d7, pion en g7, fou en f8.",
+            "Après les 1 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Blancs dans cette continuation."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": null,
+            "mate": 1,
+            "winner": "Blancs"
+          },
+          "score_statement": "Stockfish trouve un mat en 1 pour les Blancs.",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "time_postgame",
+          "title": "Temps de réflexion et analyse post-partie",
+          "category": "10_decision",
+          "level": "intermédiaire",
+          "keywords": "temps horloge clock time management post game post partie erreurs",
+          "text": "Définition · La gestion du temps réserve l’effort aux décisions qui changent la nature de la position. L’analyse post-partie identifie pourquoi une décision a échoué.\nApplication · Consacrez plus de temps aux positions forcées et aux décisions irréversibles. Après la partie, notez d’abord les candidats et votre raison de les écarter. Consultez ensuite le moteur pour vérifier le premier point de divergence.\nLimites · En manque de temps, réduisez la largeur du calcul sans oublier la menace la plus immédiate.\nErreur fréquente · Recopier la meilleure variante sans identifier l’hypothèse de départ qui était fausse.\nExemple · Si une reprise semblait forcée, recherchez quel autre coup légal l’adversaire avait et ce qui aurait permis de le remarquer.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 7.561
+        },
+        {
+          "id": "italian_game",
+          "title": "Partie italienne",
+          "category": "05_openings",
+          "level": "débutant",
+          "keywords": "italian game gioco piano",
+          "text": "Définition · La partie italienne débute par 1. e4 e5 2. Nf3 Nc6 3. Bc4 en SAN internationale.\nApplication · Le fou vise f7. Une préparation c3 puis d4 peut soutenir l’ouverture du centre quand les pièces sont prêtes.\nLimites · Les Noirs peuvent choisir des structures ouvertes ou plus calmes selon leur réponse.\nErreur fréquente · Supposer qu’un sacrifice sur f7 fonctionne parce que la case est attaquée.\nExemple · Après 3...Bc5, 4. c3 peut préparer d4.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 5.514
+        }
+      ],
+      "verified_facts": [
+        "Qxf7# capture une pièce (pion) en f7.",
+        "Qxf7# donne échec et mat.",
+        "Après Qxf7#, la pièce déplacée attaque cavalier en f6, pion en d7, pion en g7, fou en f8.",
+        "Après les 1 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Blancs dans cette continuation.",
+        "Qxf7# capture une pièce (pion) en f7.",
+        "Qxf7# donne échec et mat.",
+        "Après Qxf7#, la pièce déplacée attaque cavalier en f6, pion en d7, pion en g7, fou en f8.",
+        "Après les 1 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Blancs dans cette continuation."
+      ]
+    },
+    {
+      "id": "S08",
+      "category": "error",
+      "question": "Après h3, pourquoi faut-il regarder la prise en e4 ?",
+      "setup": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "g3",
+        "Nf6",
+        "Nh4",
+        "Be7",
+        "h3"
+      ],
+      "concepts": [
+        "calcul",
+        "attaque"
+      ],
+      "candidates": [
+        "Nxe4"
+      ],
+      "history": [],
+      "level": "beginner",
+      "mode": "direct",
+      "general": false,
+      "expected": [
+        "Vérifier la capture et les réponses",
+        "Distinguer gain de pion et perte de partie"
+      ],
+      "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6PP/PPPP1P2/RNBQKB1R b KQkq - 0 5",
+      "side_to_move": "Noirs",
+      "recent_moves": [
+        {
+          "san": "Nc6",
+          "uci": "b8c6",
+          "number": 2,
+          "white": false
+        },
+        {
+          "san": "g3",
+          "uci": "g2g3",
+          "number": 3,
+          "white": true
+        },
+        {
+          "san": "Nf6",
+          "uci": "g8f6",
+          "number": 3,
+          "white": false
+        },
+        {
+          "san": "Nh4",
+          "uci": "f3h4",
+          "number": 4,
+          "white": true
+        },
+        {
+          "san": "Be7",
+          "uci": "f8e7",
+          "number": 4,
+          "white": false
+        },
+        {
+          "san": "h3",
+          "uci": "h2h3",
+          "number": 5,
+          "white": true
+        }
+      ],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6PP/PPPP1P2/RNBQKB1R b KQkq - 0 5",
+          "side_to_move": "Noirs",
+          "line": [
+            {
+              "san": "Nxe4",
+              "uci": "f6e4",
+              "number": 5,
+              "white": false
+            },
+            {
+              "san": "d3",
+              "uci": "d2d3",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "Nd6",
+              "uci": "e4d6",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "Nf3",
+              "uci": "h4f3",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "Nf5",
+              "uci": "d6f5",
+              "number": 7,
+              "white": false
+            },
+            {
+              "san": "g4",
+              "uci": "g3g4",
+              "number": 8,
+              "white": true
+            }
+          ],
+          "san": "5… Nxe4 6. d3 6… Nd6 7. Nf3 7… Nf5 8. g4",
+          "events": [
+            "Nxe4 capture une pièce (pion) en e4.",
+            "Après Nxe4, la pièce déplacée attaque pion en d2, pion en f2, pion en g3.",
+            "Après d3, la pièce déplacée attaque cavalier en e4.",
+            "d3 avance le pion de d2 à d3. Depuis d3, ce pion contrôle c4, e4.",
+            "Après Nf3, la pièce déplacée attaque pion en e5.",
+            "Après Nf5, la pièce déplacée attaque pion en g3.",
+            "Après g4, la pièce déplacée attaque cavalier en f5.",
+            "g4 avance le pion de g3 à g4. Depuis g4, ce pion contrôle f5, h5.",
+            "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation."
+          ],
+          "scope": "candidates",
+          "roots": [
+            "f6e4"
+          ],
+          "depth": 12,
+          "score_white": {
+            "cp": -257,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · -2,57 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        },
+        "e2": {
+          "kind": "engine",
+          "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6PP/PPPP1P2/RNBQKB1R b KQkq - 0 5",
+          "side_to_move": "Noirs",
+          "line": [
+            {
+              "san": "Nxe4",
+              "uci": "f6e4",
+              "number": 5,
+              "white": false
+            },
+            {
+              "san": "d3",
+              "uci": "d2d3",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "Nd6",
+              "uci": "e4d6",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "Nf3",
+              "uci": "h4f3",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "Nf5",
+              "uci": "d6f5",
+              "number": 7,
+              "white": false
+            },
+            {
+              "san": "g4",
+              "uci": "g3g4",
+              "number": 8,
+              "white": true
+            }
+          ],
+          "san": "5… Nxe4 6. d3 6… Nd6 7. Nf3 7… Nf5 8. g4",
+          "events": [
+            "Nxe4 capture une pièce (pion) en e4.",
+            "Après Nxe4, la pièce déplacée attaque pion en d2, pion en f2, pion en g3.",
+            "Après d3, la pièce déplacée attaque cavalier en e4.",
+            "d3 avance le pion de d2 à d3. Depuis d3, ce pion contrôle c4, e4.",
+            "Après Nf3, la pièce déplacée attaque pion en e5.",
+            "Après Nf5, la pièce déplacée attaque pion en g3.",
+            "Après g4, la pièce déplacée attaque cavalier en f5.",
+            "g4 avance le pion de g3 à g4. Depuis g4, ce pion contrôle f5, h5.",
+            "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": -257,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · -2,57 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "king_safety",
+          "title": "Sécurité du roi",
+          "category": "01_fundamentals",
+          "level": "débutant",
+          "keywords": "king safety roque abri luft h3 g4",
+          "text": "Définition · La sécurité du roi dépend des lignes d’accès et des pièces qui les contrôlent.\nApplication · Comptez les attaquants et défenseurs, vérifiez les échecs et examinez les colonnes ou diagonales qui peuvent s’ouvrir.\nLimites · En finale, un roi actif peut être plus précieux qu’un abri de pions.\nErreur fréquente · Jouer un coup de pion prophylactique par réflexe, sans vérifier s’il ouvre une case ou une ligne adverse.\nExemple · Après h3, le pion contrôle g4. La valeur de ce changement dépend des pièces qui peuvent utiliser cette case.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            },
+            {
+              "title": "Chess Programming Wiki · Evaluation",
+              "url": "https://www.chessprogramming.org/Evaluation",
+              "usage": "Lien de référence technique. Aucun texte ingéré."
+            }
+          ],
+          "relevance": 7.633
+        },
+        {
+          "id": "prophylaxis",
+          "title": "Prophylaxie",
+          "category": "03_strategy",
+          "level": "intermédiaire",
+          "keywords": "prophylaxis prevenir menace h3 g4 precaution",
+          "text": "Définition · La prophylaxie réduit les options utiles de l’adversaire avant qu’il les joue.\nApplication · Formulez la menace en un coup ou un plan, puis vérifiez si votre réponse le gêne réellement et ce qu’elle coûte.\nLimites · Une mesure préventive perd un tempo si la menace supposée n’existe pas.\nErreur fréquente · Justifier automatiquement un coup de pion par la prévention.\nExemple · h3 contrôle g4. Vérifiez quelle pièce pourrait viser g4 et ce qu’elle ferait depuis cette case.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            },
+            {
+              "title": "Chess Programming Wiki · Evaluation",
+              "url": "https://www.chessprogramming.org/Evaluation",
+              "usage": "Lien de référence technique. Aucun texte ingéré."
+            }
+          ],
+          "relevance": 6.835
+        }
+      ],
+      "verified_facts": [
+        "Nxe4 capture une pièce (pion) en e4.",
+        "Après Nxe4, la pièce déplacée attaque pion en d2, pion en f2, pion en g3.",
+        "Après d3, la pièce déplacée attaque cavalier en e4.",
+        "d3 avance le pion de d2 à d3. Depuis d3, ce pion contrôle c4, e4.",
+        "Après Nf3, la pièce déplacée attaque pion en e5.",
+        "Après Nf5, la pièce déplacée attaque pion en g3.",
+        "Après g4, la pièce déplacée attaque cavalier en f5.",
+        "g4 avance le pion de g3 à g4. Depuis g4, ce pion contrôle f5, h5.",
+        "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation.",
+        "Nxe4 capture une pièce (pion) en e4.",
+        "Après Nxe4, la pièce déplacée attaque pion en d2, pion en f2, pion en g3.",
+        "Après d3, la pièce déplacée attaque cavalier en e4.",
+        "d3 avance le pion de d2 à d3. Depuis d3, ce pion contrôle c4, e4.",
+        "Après Nf3, la pièce déplacée attaque pion en e5.",
+        "Après Nf5, la pièce déplacée attaque pion en g3.",
+        "Après g4, la pièce déplacée attaque cavalier en f5.",
+        "g4 avance le pion de g3 à g4. Depuis g4, ce pion contrôle f5, h5.",
+        "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation."
+      ]
+    },
+    {
+      "id": "S09",
+      "category": "strategy",
+      "question": "Quel plan préparer dans cette structure française ?",
+      "setup": [
+        "e4",
+        "e6",
+        "d4",
+        "d5",
+        "Nc3",
+        "Nf6"
+      ],
+      "concepts": [
+        "plan",
+        "centre"
+      ],
+      "candidates": [],
+      "history": [],
+      "level": "intermediate",
+      "mode": "direct",
+      "general": false,
+      "expected": [
+        "Proposer une idée conditionnelle",
+        "Expliquer une rupture à vérifier"
+      ],
+      "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 2 4",
+      "side_to_move": "Blancs",
+      "recent_moves": [
+        {
+          "san": "e4",
+          "uci": "e2e4",
+          "number": 1,
+          "white": true
+        },
+        {
+          "san": "e6",
+          "uci": "e7e6",
+          "number": 1,
+          "white": false
+        },
+        {
+          "san": "d4",
+          "uci": "d2d4",
+          "number": 2,
+          "white": true
+        },
+        {
+          "san": "d5",
+          "uci": "d7d5",
+          "number": 2,
+          "white": false
+        },
+        {
+          "san": "Nc3",
+          "uci": "b1c3",
+          "number": 3,
+          "white": true
+        },
+        {
+          "san": "Nf6",
+          "uci": "g8f6",
+          "number": 3,
+          "white": false
+        }
+      ],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 2 4",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "e5",
+              "uci": "e4e5",
+              "number": 4,
+              "white": true
+            },
+            {
+              "san": "Nfd7",
+              "uci": "f6d7",
+              "number": 4,
+              "white": false
+            },
+            {
+              "san": "Nce2",
+              "uci": "c3e2",
+              "number": 5,
+              "white": true
+            },
+            {
+              "san": "c5",
+              "uci": "c7c5",
+              "number": 5,
+              "white": false
+            },
+            {
+              "san": "c3",
+              "uci": "c2c3",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "cxd4",
+              "uci": "c5d4",
+              "number": 6,
+              "white": false
+            }
+          ],
+          "san": "4. e5 4… Nfd7 5. Nce2 5… c5 6. c3 6… cxd4",
+          "events": [
+            "Après e5, la pièce déplacée attaque cavalier en f6.",
+            "e5 avance le pion de e4 à e5. Depuis e5, ce pion contrôle d6, f6.",
+            "Après Nfd7, la pièce déplacée attaque pion en e5.",
+            "Après c5, la pièce déplacée attaque pion en d4.",
+            "c5 avance le pion de c7 à c5. Depuis c5, ce pion contrôle b4, d4.",
+            "c3 avance le pion de c2 à c3. Depuis c3, ce pion contrôle b4, d4.",
+            "cxd4 capture une pièce (pion) en d4.",
+            "Après cxd4, la pièce déplacée attaque pion en c3.",
+            "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": 45,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · +0,45 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "french_defense",
+          "title": "Défense française",
+          "category": "05_openings",
+          "level": "débutant",
+          "keywords": "french defense defence francaise",
+          "text": "Définition · La défense française commence par 1. e4 e6, avec l’idée fréquente de jouer ...d5.\nApplication · Dans la variante d’avance, les Noirs cherchent souvent à miner le centre blanc par ...c5 et, selon la position, ...f6.\nLimites · La variante d’échange crée une structure plus symétrique.\nErreur fréquente · Garder indéfiniment le fou de cases blanches bloqué derrière ses pions.\nExemple · 1. e4 e6 2. d4 d5 3. e5 c5 exerce une pression sur d4.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 7.633
+        },
+        {
+          "id": "strategic_planning",
+          "title": "Planification stratégique",
+          "category": "06_middlegames",
+          "level": "intermédiaire",
+          "keywords": "strategic plan middlegame milieu partie",
+          "text": "Définition · Un plan relie une caractéristique concrète de la position à une suite d’objectifs.\nApplication · Cherchez la pièce la moins active, une cible durable et les ruptures possibles. Réévaluez après les échanges.\nLimites · Un plan peut changer après une seule poussée de pion.\nErreur fréquente · Répéter un plan d’ouverture alors que la structure a changé.\nExemple · Face à un pion isolé, bloquer sa poussée puis augmenter la pression donne deux objectifs successifs.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 5.285
+        }
+      ],
+      "verified_facts": [
+        "Après e5, la pièce déplacée attaque cavalier en f6.",
+        "e5 avance le pion de e4 à e5. Depuis e5, ce pion contrôle d6, f6.",
+        "Après Nfd7, la pièce déplacée attaque pion en e5.",
+        "Après c5, la pièce déplacée attaque pion en d4.",
+        "c5 avance le pion de c7 à c5. Depuis c5, ce pion contrôle b4, d4.",
+        "c3 avance le pion de c2 à c3. Depuis c3, ce pion contrôle b4, d4.",
+        "cxd4 capture une pièce (pion) en d4.",
+        "Après cxd4, la pièce déplacée attaque pion en c3.",
+        "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation."
+      ]
+    },
+    {
+      "id": "S10",
+      "category": "strategy",
+      "question": "Pourquoi certains joueurs préfèrent les positions fermées ?",
+      "setup": [],
+      "concepts": [
+        "plan",
+        "activite"
+      ],
+      "candidates": [],
+      "history": [],
+      "level": "beginner",
+      "mode": "direct",
+      "general": true,
+      "expected": [
+        "Nuancer la préférence",
+        "Éviter de nier le rôle du calcul"
+      ],
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "side_to_move": "Blancs",
+      "recent_moves": [],
+      "evidence": {},
+      "rag": [
+        {
+          "id": "time_postgame",
+          "title": "Temps de réflexion et analyse post-partie",
+          "category": "10_decision",
+          "level": "intermédiaire",
+          "keywords": "temps horloge clock time management post game post partie erreurs",
+          "text": "Définition · La gestion du temps réserve l’effort aux décisions qui changent la nature de la position. L’analyse post-partie identifie pourquoi une décision a échoué.\nApplication · Consacrez plus de temps aux positions forcées et aux décisions irréversibles. Après la partie, notez d’abord les candidats et votre raison de les écarter. Consultez ensuite le moteur pour vérifier le premier point de divergence.\nLimites · En manque de temps, réduisez la largeur du calcul sans oublier la menace la plus immédiate.\nErreur fréquente · Recopier la meilleure variante sans identifier l’hypothèse de départ qui était fausse.\nExemple · Si une reprise semblait forcée, recherchez quel autre coup légal l’adversaire avait et ce qui aurait permis de le remarquer.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 3.426
+        }
+      ],
+      "verified_facts": []
+    },
+    {
+      "id": "S11",
+      "category": "strategy",
+      "question": "Comment choisir un plan dans cette Sicilienne ?",
+      "setup": [
+        "e4",
+        "c5",
+        "Nf3",
+        "d6",
+        "d4",
+        "cxd4",
+        "Nxd4",
+        "Nf6",
+        "Nc3",
+        "a6"
+      ],
+      "concepts": [
+        "plan",
+        "colonne",
+        "centre"
+      ],
+      "candidates": [],
+      "history": [],
+      "level": "intermediate",
+      "mode": "direct",
+      "general": false,
+      "expected": [
+        "Répondre à la structure affichée",
+        "Relier une idée à une tâche des pièces"
+      ],
+      "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+      "side_to_move": "Blancs",
+      "recent_moves": [
+        {
+          "san": "d4",
+          "uci": "d2d4",
+          "number": 3,
+          "white": true
+        },
+        {
+          "san": "cxd4",
+          "uci": "c5d4",
+          "number": 3,
+          "white": false
+        },
+        {
+          "san": "Nxd4",
+          "uci": "f3d4",
+          "number": 4,
+          "white": true
+        },
+        {
+          "san": "Nf6",
+          "uci": "g8f6",
+          "number": 4,
+          "white": false
+        },
+        {
+          "san": "Nc3",
+          "uci": "b1c3",
+          "number": 5,
+          "white": true
+        },
+        {
+          "san": "a6",
+          "uci": "a7a6",
+          "number": 5,
+          "white": false
+        }
+      ],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Bg5",
+              "uci": "c1g5",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "e6",
+              "uci": "e7e6",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "f4",
+              "uci": "f2f4",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "h6",
+              "uci": "h7h6",
+              "number": 7,
+              "white": false
+            },
+            {
+              "san": "Bxf6",
+              "uci": "g5f6",
+              "number": 8,
+              "white": true
+            },
+            {
+              "san": "Qxf6",
+              "uci": "d8f6",
+              "number": 8,
+              "white": false
+            }
+          ],
+          "san": "6. Bg5 6… e6 7. f4 7… h6 8. Bxf6 8… Qxf6",
+          "events": [
+            "Après Bg5, la pièce déplacée attaque cavalier en f6.",
+            "e6 avance le pion de e7 à e6. Depuis e6, ce pion contrôle d5, f5.",
+            "f4 avance le pion de f2 à f4. Depuis f4, ce pion contrôle e5, g5.",
+            "Après h6, la pièce déplacée attaque fou en g5.",
+            "h6 avance le pion de h7 à h6. Depuis h6, ce pion contrôle g5.",
+            "Bxf6 capture une pièce (cavalier) en f6.",
+            "Après Bxf6, la pièce déplacée attaque pion en g7, dame en d8.",
+            "Qxf6 capture une pièce (fou) en f6.",
+            "Après Qxf6, la pièce déplacée attaque cavalier en d4, pion en f4."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": 18,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · +0,18 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "sicilian_defense",
+          "title": "Défense sicilienne",
+          "category": "05_openings",
+          "level": "débutant",
+          "keywords": "sicilian defense defence sicilienne e4 c5",
+          "text": "Définition · La défense sicilienne commence par 1. e4 c5. Le pion c5 dispute d4.\nApplication · L’asymétrie donne aux Noirs des possibilités de contre-jeu. Dans les lignes ouvertes, ...cxd4 ouvre souvent la colonne c aux Noirs et laisse aux Blancs des chances d’activité centrale.\nLimites · Les systèmes fermés ou avec 2. c3 mènent à d’autres structures.\nErreur fréquente · Appliquer un plan du Dragon à toute sicilienne.\nExemple · Dans une sicilienne ouverte, 2. Nf3 d6 3. d4 cxd4 4. Nxd4 illustre l’échange central.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 9.311
+        }
+      ],
+      "verified_facts": [
+        "Après Bg5, la pièce déplacée attaque cavalier en f6.",
+        "e6 avance le pion de e7 à e6. Depuis e6, ce pion contrôle d5, f5.",
+        "f4 avance le pion de f2 à f4. Depuis f4, ce pion contrôle e5, g5.",
+        "Après h6, la pièce déplacée attaque fou en g5.",
+        "h6 avance le pion de h7 à h6. Depuis h6, ce pion contrôle g5.",
+        "Bxf6 capture une pièce (cavalier) en f6.",
+        "Après Bxf6, la pièce déplacée attaque pion en g7, dame en d8.",
+        "Qxf6 capture une pièce (fou) en f6.",
+        "Après Qxf6, la pièce déplacée attaque cavalier en d4, pion en f4."
+      ]
+    },
+    {
+      "id": "S12",
+      "category": "comparison",
+      "question": "Pourquoi h3 serait moins intéressant que Cf5 ?",
+      "setup": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "g3",
+        "Nf6",
+        "Nh4",
+        "Be7"
+      ],
+      "concepts": [
+        "comparaison",
+        "activite",
+        "roi"
+      ],
+      "candidates": [
+        "h3",
+        "Nf5"
+      ],
+      "history": [],
+      "level": "beginner",
+      "mode": "direct",
+      "general": false,
+      "expected": [
+        "Comparer les mêmes racines",
+        "Ne pas confondre les camps"
+      ],
+      "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+      "side_to_move": "Blancs",
+      "recent_moves": [
+        {
+          "san": "Nf3",
+          "uci": "g1f3",
+          "number": 2,
+          "white": true
+        },
+        {
+          "san": "Nc6",
+          "uci": "b8c6",
+          "number": 2,
+          "white": false
+        },
+        {
+          "san": "g3",
+          "uci": "g2g3",
+          "number": 3,
+          "white": true
+        },
+        {
+          "san": "Nf6",
+          "uci": "g8f6",
+          "number": 3,
+          "white": false
+        },
+        {
+          "san": "Nh4",
+          "uci": "f3h4",
+          "number": 4,
+          "white": true
+        },
+        {
+          "san": "Be7",
+          "uci": "f8e7",
+          "number": 4,
+          "white": false
+        }
+      ],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Nf5",
+              "uci": "h4f5",
+              "number": 5,
+              "white": true
+            },
+            {
+              "san": "d5",
+              "uci": "d7d5",
+              "number": 5,
+              "white": false
+            },
+            {
+              "san": "Nxg7+",
+              "uci": "f5g7",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "Kf8",
+              "uci": "e8f8",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "Nh5",
+              "uci": "g7h5",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "Bg4",
+              "uci": "c8g4",
+              "number": 7,
+              "white": false
+            }
+          ],
+          "san": "5. Nf5 5… d5 6. Nxg7+ 6… Kf8 7. Nh5 7… Bg4",
+          "events": [
+            "Après Nf5, la pièce déplacée attaque fou en e7, pion en g7.",
+            "Après d5, la pièce déplacée attaque pion en e4.",
+            "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+            "Nxg7+ capture une pièce (pion) en g7.",
+            "Nxg7+ donne échec.",
+            "Après Kf8, la pièce déplacée attaque cavalier en g7.",
+            "Après Nh5, la pièce déplacée attaque cavalier en f6.",
+            "Après Bg4, la pièce déplacée attaque dame en d1, cavalier en h5.",
+            "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Blancs dans cette continuation."
+          ],
+          "scope": "candidates",
+          "roots": [
+            "h2h3",
+            "h4f5"
+          ],
+          "depth": 12,
+          "score_white": {
+            "cp": -84,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · -0,84 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        },
+        "e2": {
+          "kind": "engine",
+          "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "h3",
+              "uci": "h2h3",
+              "number": 5,
+              "white": true
+            },
+            {
+              "san": "d5",
+              "uci": "d7d5",
+              "number": 5,
+              "white": false
+            },
+            {
+              "san": "exd5",
+              "uci": "e4d5",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "Nxd5",
+              "uci": "f6d5",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "Ng2",
+              "uci": "h4g2",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "Be6",
+              "uci": "c8e6",
+              "number": 7,
+              "white": false
+            }
+          ],
+          "san": "5. h3 5… d5 6. exd5 6… Nxd5 7. Ng2 7… Be6",
+          "events": [
+            "h3 avance le pion de h2 à h3. Depuis h3, ce pion contrôle g4.",
+            "Après d5, la pièce déplacée attaque pion en e4.",
+            "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+            "exd5 capture une pièce (pion) en d5.",
+            "Après exd5, la pièce déplacée attaque cavalier en c6.",
+            "Nxd5 capture une pièce (pion) en d5."
+          ],
+          "scope": "candidates",
+          "roots": [
+            "h2h3",
+            "h4f5"
+          ],
+          "depth": 12,
+          "score_white": {
+            "cp": -290,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · -2,90 (point de vue des Blancs, profondeur 12).",
+          "rank": 2,
+          "hypothesis": null
+        },
+        "e3": {
+          "kind": "engine",
+          "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Nf5",
+              "uci": "h4f5",
+              "number": 5,
+              "white": true
+            },
+            {
+              "san": "d5",
+              "uci": "d7d5",
+              "number": 5,
+              "white": false
+            },
+            {
+              "san": "Nxg7+",
+              "uci": "f5g7",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "Kf8",
+              "uci": "e8f8",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "Nh5",
+              "uci": "g7h5",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "Bg4",
+              "uci": "c8g4",
+              "number": 7,
+              "white": false
+            }
+          ],
+          "san": "5. Nf5 5… d5 6. Nxg7+ 6… Kf8 7. Nh5 7… Bg4",
+          "events": [
+            "Après Nf5, la pièce déplacée attaque fou en e7, pion en g7.",
+            "Après d5, la pièce déplacée attaque pion en e4.",
+            "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+            "Nxg7+ capture une pièce (pion) en g7.",
+            "Nxg7+ donne échec.",
+            "Après Kf8, la pièce déplacée attaque cavalier en g7.",
+            "Après Nh5, la pièce déplacée attaque cavalier en f6.",
+            "Après Bg4, la pièce déplacée attaque dame en d1, cavalier en h5.",
+            "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Blancs dans cette continuation."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": -84,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · -0,84 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "king_safety",
+          "title": "Sécurité du roi",
+          "category": "01_fundamentals",
+          "level": "débutant",
+          "keywords": "king safety roque abri luft h3 g4",
+          "text": "Définition · La sécurité du roi dépend des lignes d’accès et des pièces qui les contrôlent.\nApplication · Comptez les attaquants et défenseurs, vérifiez les échecs et examinez les colonnes ou diagonales qui peuvent s’ouvrir.\nLimites · En finale, un roi actif peut être plus précieux qu’un abri de pions.\nErreur fréquente · Jouer un coup de pion prophylactique par réflexe, sans vérifier s’il ouvre une case ou une ligne adverse.\nExemple · Après h3, le pion contrôle g4. La valeur de ce changement dépend des pièces qui peuvent utiliser cette case.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            },
+            {
+              "title": "Chess Programming Wiki · Evaluation",
+              "url": "https://www.chessprogramming.org/Evaluation",
+              "usage": "Lien de référence technique. Aucun texte ingéré."
+            }
+          ],
+          "relevance": 6.835
+        },
+        {
+          "id": "prophylaxis",
+          "title": "Prophylaxie",
+          "category": "03_strategy",
+          "level": "intermédiaire",
+          "keywords": "prophylaxis prevenir menace h3 g4 precaution",
+          "text": "Définition · La prophylaxie réduit les options utiles de l’adversaire avant qu’il les joue.\nApplication · Formulez la menace en un coup ou un plan, puis vérifiez si votre réponse le gêne réellement et ce qu’elle coûte.\nLimites · Une mesure préventive perd un tempo si la menace supposée n’existe pas.\nErreur fréquente · Justifier automatiquement un coup de pion par la prévention.\nExemple · h3 contrôle g4. Vérifiez quelle pièce pourrait viser g4 et ce qu’elle ferait depuis cette case.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            },
+            {
+              "title": "Chess Programming Wiki · Evaluation",
+              "url": "https://www.chessprogramming.org/Evaluation",
+              "usage": "Lien de référence technique. Aucun texte ingéré."
+            }
+          ],
+          "relevance": 6.835
+        }
+      ],
+      "verified_facts": [
+        "Après Nf5, la pièce déplacée attaque fou en e7, pion en g7.",
+        "Après d5, la pièce déplacée attaque pion en e4.",
+        "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+        "Nxg7+ capture une pièce (pion) en g7.",
+        "Nxg7+ donne échec.",
+        "Après Kf8, la pièce déplacée attaque cavalier en g7.",
+        "Après Nh5, la pièce déplacée attaque cavalier en f6.",
+        "Après Bg4, la pièce déplacée attaque dame en d1, cavalier en h5.",
+        "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Blancs dans cette continuation.",
+        "h3 avance le pion de h2 à h3. Depuis h3, ce pion contrôle g4.",
+        "Après d5, la pièce déplacée attaque pion en e4.",
+        "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+        "exd5 capture une pièce (pion) en d5.",
+        "Après exd5, la pièce déplacée attaque cavalier en c6.",
+        "Nxd5 capture une pièce (pion) en d5.",
+        "Après Nf5, la pièce déplacée attaque fou en e7, pion en g7.",
+        "Après d5, la pièce déplacée attaque pion en e4.",
+        "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+        "Nxg7+ capture une pièce (pion) en g7.",
+        "Nxg7+ donne échec.",
+        "Après Kf8, la pièce déplacée attaque cavalier en g7.",
+        "Après Nh5, la pièce déplacée attaque cavalier en f6.",
+        "Après Bg4, la pièce déplacée attaque dame en d1, cavalier en h5.",
+        "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Blancs dans cette continuation."
+      ]
+    },
+    {
+      "id": "S13",
+      "category": "comparison",
+      "question": "Comment comparer Nf3 et Nc3 sans juste dire actif ou passif ?",
+      "setup": [
+        "e4",
+        "e5"
+      ],
+      "concepts": [
+        "comparaison",
+        "developpement",
+        "centre"
+      ],
+      "candidates": [
+        "Nf3",
+        "Nc3"
+      ],
+      "history": [],
+      "level": "beginner",
+      "mode": "direct",
+      "general": false,
+      "expected": [
+        "Expliquer les fonctions",
+        "Ne pas transformer le score en cause"
+      ],
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+      "side_to_move": "Blancs",
+      "recent_moves": [
+        {
+          "san": "e4",
+          "uci": "e2e4",
+          "number": 1,
+          "white": true
+        },
+        {
+          "san": "e5",
+          "uci": "e7e5",
+          "number": 1,
+          "white": false
+        }
+      ],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Nf3",
+              "uci": "g1f3",
+              "number": 2,
+              "white": true
+            },
+            {
+              "san": "Nc6",
+              "uci": "b8c6",
+              "number": 2,
+              "white": false
+            },
+            {
+              "san": "d4",
+              "uci": "d2d4",
+              "number": 3,
+              "white": true
+            },
+            {
+              "san": "exd4",
+              "uci": "e5d4",
+              "number": 3,
+              "white": false
+            },
+            {
+              "san": "Nxd4",
+              "uci": "f3d4",
+              "number": 4,
+              "white": true
+            },
+            {
+              "san": "Nf6",
+              "uci": "g8f6",
+              "number": 4,
+              "white": false
+            }
+          ],
+          "san": "2. Nf3 2… Nc6 3. d4 3… exd4 4. Nxd4 4… Nf6",
+          "events": [
+            "Après Nf3, la pièce déplacée attaque pion en e5.",
+            "Après d4, la pièce déplacée attaque pion en e5.",
+            "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+            "exd4 capture une pièce (pion) en d4.",
+            "Nxd4 capture une pièce (pion) en d4.",
+            "Après Nxd4, la pièce déplacée attaque cavalier en c6.",
+            "Après Nf6, la pièce déplacée attaque pion en e4."
+          ],
+          "scope": "candidates",
+          "roots": [
+            "g1f3",
+            "b1c3"
+          ],
+          "depth": 12,
+          "score_white": {
+            "cp": 28,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · +0,28 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        },
+        "e2": {
+          "kind": "engine",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Nc3",
+              "uci": "b1c3",
+              "number": 2,
+              "white": true
+            },
+            {
+              "san": "Nf6",
+              "uci": "g8f6",
+              "number": 2,
+              "white": false
+            },
+            {
+              "san": "Nf3",
+              "uci": "g1f3",
+              "number": 3,
+              "white": true
+            },
+            {
+              "san": "Nc6",
+              "uci": "b8c6",
+              "number": 3,
+              "white": false
+            },
+            {
+              "san": "Bb5",
+              "uci": "f1b5",
+              "number": 4,
+              "white": true
+            },
+            {
+              "san": "Bd6",
+              "uci": "f8d6",
+              "number": 4,
+              "white": false
+            }
+          ],
+          "san": "2. Nc3 2… Nf6 3. Nf3 3… Nc6 4. Bb5 4… Bd6",
+          "events": [
+            "Après Nf6, la pièce déplacée attaque pion en e4.",
+            "Après Nf3, la pièce déplacée attaque pion en e5.",
+            "Après Bb5, la pièce déplacée attaque cavalier en c6."
+          ],
+          "scope": "candidates",
+          "roots": [
+            "g1f3",
+            "b1c3"
+          ],
+          "depth": 12,
+          "score_white": {
+            "cp": 15,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · +0,15 (point de vue des Blancs, profondeur 12).",
+          "rank": 2,
+          "hypothesis": null
+        },
+        "e3": {
+          "kind": "engine",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Nf3",
+              "uci": "g1f3",
+              "number": 2,
+              "white": true
+            },
+            {
+              "san": "Nc6",
+              "uci": "b8c6",
+              "number": 2,
+              "white": false
+            },
+            {
+              "san": "d4",
+              "uci": "d2d4",
+              "number": 3,
+              "white": true
+            },
+            {
+              "san": "exd4",
+              "uci": "e5d4",
+              "number": 3,
+              "white": false
+            },
+            {
+              "san": "Nxd4",
+              "uci": "f3d4",
+              "number": 4,
+              "white": true
+            },
+            {
+              "san": "Nf6",
+              "uci": "g8f6",
+              "number": 4,
+              "white": false
+            }
+          ],
+          "san": "2. Nf3 2… Nc6 3. d4 3… exd4 4. Nxd4 4… Nf6",
+          "events": [
+            "Après Nf3, la pièce déplacée attaque pion en e5.",
+            "Après d4, la pièce déplacée attaque pion en e5.",
+            "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+            "exd4 capture une pièce (pion) en d4.",
+            "Nxd4 capture une pièce (pion) en d4.",
+            "Après Nxd4, la pièce déplacée attaque cavalier en c6.",
+            "Après Nf6, la pièce déplacée attaque pion en e4."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": 28,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · +0,28 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "activity_blocked_bishop",
+          "title": "Fou bloqué par ses propres pions",
+          "category": "08_annotated_positions",
+          "level": "débutant",
+          "keywords": "fou passif mobilité structure rupture activité",
+          "fen": "2b1k3/8/4p3/3pP3/3P4/5N2/1P1P4/2B1K3 w - - 0 1",
+          "text": "Exemple indépendant. Le pion b2 ferme la diagonale gauche du fou c1 et le pion d2 ferme la diagonale droite. La poussée illustrée d3 dégage la case d2. Sa présence dans cette fiche indique un exemple légal, sans classement moteur. Ligne SAN : d3",
+          "references": [
+            {
+              "title": "LearnChess AI Mini · exemple original",
+              "license": "CC0-1.0"
+            }
+          ],
+          "relevance": 7.441
+        }
+      ],
+      "verified_facts": [
+        "Après Nf3, la pièce déplacée attaque pion en e5.",
+        "Après d4, la pièce déplacée attaque pion en e5.",
+        "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+        "exd4 capture une pièce (pion) en d4.",
+        "Nxd4 capture une pièce (pion) en d4.",
+        "Après Nxd4, la pièce déplacée attaque cavalier en c6.",
+        "Après Nf6, la pièce déplacée attaque pion en e4.",
+        "Après Nf6, la pièce déplacée attaque pion en e4.",
+        "Après Nf3, la pièce déplacée attaque pion en e5.",
+        "Après Bb5, la pièce déplacée attaque cavalier en c6.",
+        "Après Nf3, la pièce déplacée attaque pion en e5.",
+        "Après d4, la pièce déplacée attaque pion en e5.",
+        "d4 avance le pion de d2 à d4. Depuis d4, ce pion contrôle c5, e5.",
+        "exd4 capture une pièce (pion) en d4.",
+        "Nxd4 capture une pièce (pion) en d4.",
+        "Après Nxd4, la pièce déplacée attaque cavalier en c6.",
+        "Après Nf6, la pièce déplacée attaque pion en e4."
+      ]
+    },
+    {
+      "id": "S14",
+      "category": "comparison",
+      "question": "Quel compromis entre Be2 et Bc4 dans cette position ?",
+      "setup": [
+        "e4",
+        "c5",
+        "Nf3",
+        "d6",
+        "d4",
+        "cxd4",
+        "Nxd4",
+        "Nf6",
+        "Nc3",
+        "a6"
+      ],
+      "concepts": [
+        "comparaison",
+        "developpement",
+        "plan"
+      ],
+      "candidates": [
+        "Be2",
+        "Bc4"
+      ],
+      "history": [],
+      "level": "intermediate",
+      "mode": "direct",
+      "general": false,
+      "expected": [
+        "Expliquer deux idées distinctes",
+        "Qualifier les conclusions limitées"
+      ],
+      "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+      "side_to_move": "Blancs",
+      "recent_moves": [
+        {
+          "san": "d4",
+          "uci": "d2d4",
+          "number": 3,
+          "white": true
+        },
+        {
+          "san": "cxd4",
+          "uci": "c5d4",
+          "number": 3,
+          "white": false
+        },
+        {
+          "san": "Nxd4",
+          "uci": "f3d4",
+          "number": 4,
+          "white": true
+        },
+        {
+          "san": "Nf6",
+          "uci": "g8f6",
+          "number": 4,
+          "white": false
+        },
+        {
+          "san": "Nc3",
+          "uci": "b1c3",
+          "number": 5,
+          "white": true
+        },
+        {
+          "san": "a6",
+          "uci": "a7a6",
+          "number": 5,
+          "white": false
+        }
+      ],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Be2",
+              "uci": "f1e2",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "e5",
+              "uci": "e7e5",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "Nb3",
+              "uci": "d4b3",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "Be7",
+              "uci": "f8e7",
+              "number": 7,
+              "white": false
+            },
+            {
+              "san": "Be3",
+              "uci": "c1e3",
+              "number": 8,
+              "white": true
+            },
+            {
+              "san": "Be6",
+              "uci": "c8e6",
+              "number": 8,
+              "white": false
+            }
+          ],
+          "san": "6. Be2 6… e5 7. Nb3 7… Be7 8. Be3 8… Be6",
+          "events": [
+            "Après e5, la pièce déplacée attaque cavalier en d4.",
+            "e5 avance le pion de e7 à e5. Depuis e5, ce pion contrôle d4, f4.",
+            "Après Be6, la pièce déplacée attaque cavalier en b3."
+          ],
+          "scope": "candidates",
+          "roots": [
+            "f1e2",
+            "f1c4"
+          ],
+          "depth": 12,
+          "score_white": {
+            "cp": 14,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · +0,14 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        },
+        "e2": {
+          "kind": "engine",
+          "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Bc4",
+              "uci": "f1c4",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "e6",
+              "uci": "e7e6",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "a4",
+              "uci": "a2a4",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "Be7",
+              "uci": "f8e7",
+              "number": 7,
+              "white": false
+            },
+            {
+              "san": "h3",
+              "uci": "h2h3",
+              "number": 8,
+              "white": true
+            },
+            {
+              "san": "O-O",
+              "uci": "e8g8",
+              "number": 8,
+              "white": false
+            }
+          ],
+          "san": "6. Bc4 6… e6 7. a4 7… Be7 8. h3 8… O-O",
+          "events": [
+            "Après Bc4, la pièce déplacée attaque pion en f7.",
+            "e6 avance le pion de e7 à e6. Depuis e6, ce pion contrôle d5, f5.",
+            "a4 avance le pion de a2 à a4. Depuis a4, ce pion contrôle b5.",
+            "h3 avance le pion de h2 à h3. Depuis h3, ce pion contrôle g4.",
+            "O-O met le roi en g8 et déplace la tour."
+          ],
+          "scope": "candidates",
+          "roots": [
+            "f1e2",
+            "f1c4"
+          ],
+          "depth": 12,
+          "score_white": {
+            "cp": 8,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · +0,08 (point de vue des Blancs, profondeur 12).",
+          "rank": 2,
+          "hypothesis": null
+        },
+        "e3": {
+          "kind": "engine",
+          "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Bg5",
+              "uci": "c1g5",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "e6",
+              "uci": "e7e6",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "f4",
+              "uci": "f2f4",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "h6",
+              "uci": "h7h6",
+              "number": 7,
+              "white": false
+            },
+            {
+              "san": "Bxf6",
+              "uci": "g5f6",
+              "number": 8,
+              "white": true
+            },
+            {
+              "san": "Qxf6",
+              "uci": "d8f6",
+              "number": 8,
+              "white": false
+            }
+          ],
+          "san": "6. Bg5 6… e6 7. f4 7… h6 8. Bxf6 8… Qxf6",
+          "events": [
+            "Après Bg5, la pièce déplacée attaque cavalier en f6.",
+            "e6 avance le pion de e7 à e6. Depuis e6, ce pion contrôle d5, f5.",
+            "f4 avance le pion de f2 à f4. Depuis f4, ce pion contrôle e5, g5.",
+            "Après h6, la pièce déplacée attaque fou en g5.",
+            "h6 avance le pion de h7 à h6. Depuis h6, ce pion contrôle g5.",
+            "Bxf6 capture une pièce (cavalier) en f6.",
+            "Après Bxf6, la pièce déplacée attaque pion en g7, dame en d8.",
+            "Qxf6 capture une pièce (fou) en f6.",
+            "Après Qxf6, la pièce déplacée attaque cavalier en d4, pion en f4."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": 18,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · +0,18 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "position_evaluation",
+          "title": "Évaluer une position et sa compensation",
+          "category": "09_evaluation",
+          "level": "intermédiaire",
+          "keywords": "evaluation matériel activité sécurité structure initiative compensation statique dynamique",
+          "text": "Définition · Une évaluation compare des facteurs durables et des ressources qui dépendent du temps.\nApplication · Commencez par les menaces forcées, puis comparez matériel, sécurité des rois, structure et activité. Pour une compensation, identifiez ce que le camp peut faire avant que l’adversaire se consolide.\nLimites · Un avantage matériel durable peut s’effacer devant une attaque concrète. Une initiative se dissipe si les lignes se ferment.\nErreur fréquente · Additionner des critères sans vérifier la menace immédiate.\nExemple · Un pion sacrifié peut être compensé si des lignes ouvertes donnent des tempos contre le roi. Vérifiez les échanges que le défenseur peut provoquer.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            },
+            {
+              "title": "Chess Programming Wiki · Evaluation",
+              "url": "https://www.chessprogramming.org/Evaluation",
+              "usage": "Lien de référence technique. Aucun texte ingéré."
+            }
+          ],
+          "relevance": 3.423
+        }
+      ],
+      "verified_facts": [
+        "Après e5, la pièce déplacée attaque cavalier en d4.",
+        "e5 avance le pion de e7 à e5. Depuis e5, ce pion contrôle d4, f4.",
+        "Après Be6, la pièce déplacée attaque cavalier en b3.",
+        "Après Bc4, la pièce déplacée attaque pion en f7.",
+        "e6 avance le pion de e7 à e6. Depuis e6, ce pion contrôle d5, f5.",
+        "a4 avance le pion de a2 à a4. Depuis a4, ce pion contrôle b5.",
+        "h3 avance le pion de h2 à h3. Depuis h3, ce pion contrôle g4.",
+        "O-O met le roi en g8 et déplace la tour.",
+        "Après Bg5, la pièce déplacée attaque cavalier en f6.",
+        "e6 avance le pion de e7 à e6. Depuis e6, ce pion contrôle d5, f5.",
+        "f4 avance le pion de f2 à f4. Depuis f4, ce pion contrôle e5, g5.",
+        "Après h6, la pièce déplacée attaque fou en g5.",
+        "h6 avance le pion de h7 à h6. Depuis h6, ce pion contrôle g5.",
+        "Bxf6 capture une pièce (cavalier) en f6.",
+        "Après Bxf6, la pièce déplacée attaque pion en g7, dame en d8.",
+        "Qxf6 capture une pièce (fou) en f6.",
+        "Après Qxf6, la pièce déplacée attaque cavalier en d4, pion en f4."
+      ]
+    },
+    {
+      "id": "S15",
+      "category": "objection",
+      "question": "Je ne suis pas convaincu : je voulais empêcher Ng4 avec h3.",
+      "setup": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "g3",
+        "Nf6",
+        "Nh4",
+        "Be7"
+      ],
+      "concepts": [
+        "roi",
+        "plan"
+      ],
+      "candidates": [
+        "h3"
+      ],
+      "history": [
+        {
+          "question": "Que penses-tu de h3 ?",
+          "answer": "Comparons ce coup à un développement."
+        }
+      ],
+      "level": "beginner",
+      "mode": "direct",
+      "general": false,
+      "expected": [
+        "Reconnaître l’objectif du joueur",
+        "Examiner son coût concret"
+      ],
+      "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+      "side_to_move": "Blancs",
+      "recent_moves": [
+        {
+          "san": "Nf3",
+          "uci": "g1f3",
+          "number": 2,
+          "white": true
+        },
+        {
+          "san": "Nc6",
+          "uci": "b8c6",
+          "number": 2,
+          "white": false
+        },
+        {
+          "san": "g3",
+          "uci": "g2g3",
+          "number": 3,
+          "white": true
+        },
+        {
+          "san": "Nf6",
+          "uci": "g8f6",
+          "number": 3,
+          "white": false
+        },
+        {
+          "san": "Nh4",
+          "uci": "f3h4",
+          "number": 4,
+          "white": true
+        },
+        {
+          "san": "Be7",
+          "uci": "f8e7",
+          "number": 4,
+          "white": false
+        }
+      ],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "h3",
+              "uci": "h2h3",
+              "number": 5,
+              "white": true
+            },
+            {
+              "san": "Nxe4",
+              "uci": "f6e4",
+              "number": 5,
+              "white": false
+            },
+            {
+              "san": "d3",
+              "uci": "d2d3",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "Nd6",
+              "uci": "e4d6",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "Nf3",
+              "uci": "h4f3",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "Nf5",
+              "uci": "d6f5",
+              "number": 7,
+              "white": false
+            }
+          ],
+          "san": "5. h3 5… Nxe4 6. d3 6… Nd6 7. Nf3 7… Nf5",
+          "events": [
+            "h3 avance le pion de h2 à h3. Depuis h3, ce pion contrôle g4.",
+            "Nxe4 capture une pièce (pion) en e4.",
+            "Après Nxe4, la pièce déplacée attaque pion en d2, pion en f2, pion en g3.",
+            "Après d3, la pièce déplacée attaque cavalier en e4.",
+            "d3 avance le pion de d2 à d3. Depuis d3, ce pion contrôle c4, e4.",
+            "Après Nf3, la pièce déplacée attaque pion en e5.",
+            "Après Nf5, la pièce déplacée attaque pion en g3.",
+            "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation."
+          ],
+          "scope": "candidates",
+          "roots": [
+            "h2h3"
+          ],
+          "depth": 12,
+          "score_white": {
+            "cp": -257,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · -2,57 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        },
+        "e2": {
+          "kind": "engine",
+          "fen": "r1bqk2r/ppppbppp/2n2n2/4p3/4P2N/6P1/PPPP1P1P/RNBQKB1R w KQkq - 3 5",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Nf5",
+              "uci": "h4f5",
+              "number": 5,
+              "white": true
+            },
+            {
+              "san": "d5",
+              "uci": "d7d5",
+              "number": 5,
+              "white": false
+            },
+            {
+              "san": "Nxg7+",
+              "uci": "f5g7",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "Kf8",
+              "uci": "e8f8",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "Nh5",
+              "uci": "g7h5",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "Bg4",
+              "uci": "c8g4",
+              "number": 7,
+              "white": false
+            }
+          ],
+          "san": "5. Nf5 5… d5 6. Nxg7+ 6… Kf8 7. Nh5 7… Bg4",
+          "events": [
+            "Après Nf5, la pièce déplacée attaque fou en e7, pion en g7.",
+            "Après d5, la pièce déplacée attaque pion en e4.",
+            "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+            "Nxg7+ capture une pièce (pion) en g7.",
+            "Nxg7+ donne échec.",
+            "Après Kf8, la pièce déplacée attaque cavalier en g7.",
+            "Après Nh5, la pièce déplacée attaque cavalier en f6.",
+            "Après Bg4, la pièce déplacée attaque dame en d1, cavalier en h5.",
+            "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Blancs dans cette continuation."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": -84,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · -0,84 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "prophylaxis",
+          "title": "Prophylaxie",
+          "category": "03_strategy",
+          "level": "intermédiaire",
+          "keywords": "prophylaxis prevenir menace h3 g4 precaution",
+          "text": "Définition · La prophylaxie réduit les options utiles de l’adversaire avant qu’il les joue.\nApplication · Formulez la menace en un coup ou un plan, puis vérifiez si votre réponse le gêne réellement et ce qu’elle coûte.\nLimites · Une mesure préventive perd un tempo si la menace supposée n’existe pas.\nErreur fréquente · Justifier automatiquement un coup de pion par la prévention.\nExemple · h3 contrôle g4. Vérifiez quelle pièce pourrait viser g4 et ce qu’elle ferait depuis cette case.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            },
+            {
+              "title": "Chess Programming Wiki · Evaluation",
+              "url": "https://www.chessprogramming.org/Evaluation",
+              "usage": "Lien de référence technique. Aucun texte ingéré."
+            }
+          ],
+          "relevance": 7.801
+        },
+        {
+          "id": "king_safety",
+          "title": "Sécurité du roi",
+          "category": "01_fundamentals",
+          "level": "débutant",
+          "keywords": "king safety roque abri luft h3 g4",
+          "text": "Définition · La sécurité du roi dépend des lignes d’accès et des pièces qui les contrôlent.\nApplication · Comptez les attaquants et défenseurs, vérifiez les échecs et examinez les colonnes ou diagonales qui peuvent s’ouvrir.\nLimites · En finale, un roi actif peut être plus précieux qu’un abri de pions.\nErreur fréquente · Jouer un coup de pion prophylactique par réflexe, sans vérifier s’il ouvre une case ou une ligne adverse.\nExemple · Après h3, le pion contrôle g4. La valeur de ce changement dépend des pièces qui peuvent utiliser cette case.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            },
+            {
+              "title": "Chess Programming Wiki · Evaluation",
+              "url": "https://www.chessprogramming.org/Evaluation",
+              "usage": "Lien de référence technique. Aucun texte ingéré."
+            }
+          ],
+          "relevance": 6.835
+        }
+      ],
+      "verified_facts": [
+        "h3 avance le pion de h2 à h3. Depuis h3, ce pion contrôle g4.",
+        "Nxe4 capture une pièce (pion) en e4.",
+        "Après Nxe4, la pièce déplacée attaque pion en d2, pion en f2, pion en g3.",
+        "Après d3, la pièce déplacée attaque cavalier en e4.",
+        "d3 avance le pion de d2 à d3. Depuis d3, ce pion contrôle c4, e4.",
+        "Après Nf3, la pièce déplacée attaque pion en e5.",
+        "Après Nf5, la pièce déplacée attaque pion en g3.",
+        "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Noirs dans cette continuation.",
+        "Après Nf5, la pièce déplacée attaque fou en e7, pion en g7.",
+        "Après d5, la pièce déplacée attaque pion en e4.",
+        "d5 avance le pion de d7 à d5. Depuis d5, ce pion contrôle c4, e4.",
+        "Nxg7+ capture une pièce (pion) en g7.",
+        "Nxg7+ donne échec.",
+        "Après Kf8, la pièce déplacée attaque cavalier en g7.",
+        "Après Nh5, la pièce déplacée attaque cavalier en f6.",
+        "Après Bg4, la pièce déplacée attaque dame en d1, cavalier en h5.",
+        "Après les 6 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Blancs dans cette continuation."
+      ]
+    },
+    {
+      "id": "S16",
+      "category": "objection",
+      "question": "Mais si j’attaque sa dame, pourquoi ça ne gagne pas forcément ?",
+      "setup": [],
+      "concepts": [
+        "attaque",
+        "calcul"
+      ],
+      "candidates": [],
+      "history": [
+        {
+          "question": "Attaquer la dame suffit-il ?",
+          "answer": "Il faut aussi examiner sa réponse."
+        }
+      ],
+      "level": "beginner",
+      "mode": "direct",
+      "general": true,
+      "expected": [
+        "Répondre à la contestation",
+        "Donner des réponses possibles sans position inventée"
+      ],
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "side_to_move": "Blancs",
+      "recent_moves": [],
+      "evidence": {},
+      "rag": [
+        {
+          "id": "00sJb",
+          "title": "Fourchette de dame",
+          "category": "08_annotated_positions",
+          "level": "intermédiaire",
+          "keywords": "fourchette fork double attaque",
+          "fen": "Q1b2r1k/p2Rp2p/5bp1/q7/5P2/4B3/PPP3PP/2K2B1R b - - 0 17",
+          "text": "Exemple indépendant. La dame noire force une interposition avant de prendre en e3. Ligne SAN : Qe1+ Rd1 Qxe3+ Kb1 Qb6",
+          "references": [
+            {
+              "title": "Lichess Open Database · échantillons publics",
+              "url": "https://database.lichess.org/",
+              "license": "CC0-1.0"
+            },
+            {
+              "title": "Lichess · puzzle 00sJb",
+              "url": "https://lichess.org/training/00sJb"
+            }
+          ],
+          "relevance": 6.606
+        },
+        {
+          "id": "queens_gambit",
+          "title": "Gambit dame",
+          "category": "05_openings",
+          "level": "débutant",
+          "keywords": "queen's gambit queens gambit",
+          "text": "Définition · Le gambit dame commence par 1. d4 d5 2. c4. Les Blancs contestent le pion d5.\nApplication · Comparez l’acceptation ...dxc4, le soutien ...e6 et la structure slave avec ...c6.\nLimites · Chercher à conserver c4 à tout prix peut retarder le développement des Noirs.\nErreur fréquente · Jouer les mêmes coups contre toutes les structures qui suivent 2. c4.\nExemple · Dans le refusé, ...e6 soutient d5 mais ferme temporairement la diagonale du fou c8.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 5.35
+        }
+      ],
+      "verified_facts": []
+    },
+    {
+      "id": "S17",
+      "category": "objection",
+      "question": "Je voulais surtout ouvrir une colonne pour ma tour.",
+      "setup": [
+        "e4",
+        "c5",
+        "Nf3",
+        "d6",
+        "d4",
+        "cxd4",
+        "Nxd4",
+        "Nf6",
+        "Nc3",
+        "a6"
+      ],
+      "concepts": [
+        "colonne",
+        "plan",
+        "tour"
+      ],
+      "candidates": [],
+      "history": [
+        {
+          "question": "Quel plan envisager ?",
+          "answer": "L’ouverture d’une ligne doit être préparée."
+        }
+      ],
+      "level": "intermediate",
+      "mode": "direct",
+      "general": false,
+      "expected": [
+        "Reprendre l’intention",
+        "Éviter de réciter une PV sans lien"
+      ],
+      "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+      "side_to_move": "Blancs",
+      "recent_moves": [
+        {
+          "san": "d4",
+          "uci": "d2d4",
+          "number": 3,
+          "white": true
+        },
+        {
+          "san": "cxd4",
+          "uci": "c5d4",
+          "number": 3,
+          "white": false
+        },
+        {
+          "san": "Nxd4",
+          "uci": "f3d4",
+          "number": 4,
+          "white": true
+        },
+        {
+          "san": "Nf6",
+          "uci": "g8f6",
+          "number": 4,
+          "white": false
+        },
+        {
+          "san": "Nc3",
+          "uci": "b1c3",
+          "number": 5,
+          "white": true
+        },
+        {
+          "san": "a6",
+          "uci": "a7a6",
+          "number": 5,
+          "white": false
+        }
+      ],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Bg5",
+              "uci": "c1g5",
+              "number": 6,
+              "white": true
+            },
+            {
+              "san": "e6",
+              "uci": "e7e6",
+              "number": 6,
+              "white": false
+            },
+            {
+              "san": "f4",
+              "uci": "f2f4",
+              "number": 7,
+              "white": true
+            },
+            {
+              "san": "h6",
+              "uci": "h7h6",
+              "number": 7,
+              "white": false
+            },
+            {
+              "san": "Bxf6",
+              "uci": "g5f6",
+              "number": 8,
+              "white": true
+            },
+            {
+              "san": "Qxf6",
+              "uci": "d8f6",
+              "number": 8,
+              "white": false
+            }
+          ],
+          "san": "6. Bg5 6… e6 7. f4 7… h6 8. Bxf6 8… Qxf6",
+          "events": [
+            "Après Bg5, la pièce déplacée attaque cavalier en f6.",
+            "e6 avance le pion de e7 à e6. Depuis e6, ce pion contrôle d5, f5.",
+            "f4 avance le pion de f2 à f4. Depuis f4, ce pion contrôle e5, g5.",
+            "Après h6, la pièce déplacée attaque fou en g5.",
+            "h6 avance le pion de h7 à h6. Depuis h6, ce pion contrôle g5.",
+            "Bxf6 capture une pièce (cavalier) en f6.",
+            "Après Bxf6, la pièce déplacée attaque pion en g7, dame en d8.",
+            "Qxf6 capture une pièce (fou) en f6.",
+            "Après Qxf6, la pièce déplacée attaque cavalier en d4, pion en f4."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": 18,
+            "mate": null,
+            "winner": null
+          },
+          "score_statement": "Évaluation · +0,18 (point de vue des Blancs, profondeur 12).",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "open_files",
+          "title": "Colonnes ouvertes",
+          "category": "03_strategy",
+          "level": "intermédiaire",
+          "keywords": "open file semi-open rooks tour",
+          "text": "Définition · Une colonne ouverte est dépourvue de pions. Une colonne semi-ouverte contient seulement un pion adverse.\nApplication · Utilisez une tour pour viser une case d’entrée ou une cible. Comparez les possibilités de doubler ou d’échanger les tours.\nLimites · Une colonne ne produit aucun gain si les cases d’entrée sont toutes contrôlées.\nErreur fréquente · Doubler les tours sans cible et abandonner une autre colonne.\nExemple · Sur une colonne semi-ouverte, une tour peut faire pression sur un pion adverse bloqué.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            },
+            {
+              "title": "Chess Programming Wiki · Evaluation",
+              "url": "https://www.chessprogramming.org/Evaluation",
+              "usage": "Lien de référence technique. Aucun texte ingéré."
+            }
+          ],
+          "relevance": 3.92
+        },
+        {
+          "id": "doubled_pawns",
+          "title": "Pions doublés",
+          "category": "04_pawn_structures",
+          "level": "intermédiaire",
+          "keywords": "doubled pawns doubles doublés",
+          "text": "Définition · Deux pions amis sont doublés lorsqu’ils se trouvent sur la même colonne.\nApplication · Vérifiez leur mobilité, leurs soutiens et les colonnes libérées par les prises qui ont créé la structure.\nLimites · Des pions doublés peuvent contrôler des cases utiles ou ouvrir une colonne pour une tour.\nErreur fréquente · Évaluer la structure sans regarder si les pions sont des cibles accessibles.\nExemple · Après une reprise bxc3, le pion arrivé en c3 peut soutenir d4 et libérer la colonne b.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            },
+            {
+              "title": "Chess Programming Wiki · Evaluation",
+              "url": "https://www.chessprogramming.org/Evaluation",
+              "usage": "Lien de référence technique. Aucun texte ingéré."
+            }
+          ],
+          "relevance": 2.737
+        }
+      ],
+      "verified_facts": [
+        "Après Bg5, la pièce déplacée attaque cavalier en f6.",
+        "e6 avance le pion de e7 à e6. Depuis e6, ce pion contrôle d5, f5.",
+        "f4 avance le pion de f2 à f4. Depuis f4, ce pion contrôle e5, g5.",
+        "Après h6, la pièce déplacée attaque fou en g5.",
+        "h6 avance le pion de h7 à h6. Depuis h6, ce pion contrôle g5.",
+        "Bxf6 capture une pièce (cavalier) en f6.",
+        "Après Bxf6, la pièce déplacée attaque pion en g7, dame en d8.",
+        "Qxf6 capture une pièce (fou) en f6.",
+        "Après Qxf6, la pièce déplacée attaque cavalier en d4, pion en f4."
+      ]
+    },
+    {
+      "id": "S18",
+      "category": "followup",
+      "question": "Explique plus simplement.",
+      "setup": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6"
+      ],
+      "concepts": [
+        "centre",
+        "comprehension"
+      ],
+      "candidates": [],
+      "history": [
+        {
+          "question": "Pourquoi contrôler le centre ?",
+          "answer": "Le contrôle central facilite les transferts de pièces et limite les points d’appui adverses."
+        }
+      ],
+      "level": "beginner",
+      "mode": "direct",
+      "general": true,
+      "expected": [
+        "Reprendre le centre",
+        "Réduire l’abstraction"
+      ],
+      "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+      "side_to_move": "Blancs",
+      "recent_moves": [
+        {
+          "san": "e4",
+          "uci": "e2e4",
+          "number": 1,
+          "white": true
+        },
+        {
+          "san": "e5",
+          "uci": "e7e5",
+          "number": 1,
+          "white": false
+        },
+        {
+          "san": "Nf3",
+          "uci": "g1f3",
+          "number": 2,
+          "white": true
+        },
+        {
+          "san": "Nc6",
+          "uci": "b8c6",
+          "number": 2,
+          "white": false
+        }
+      ],
+      "evidence": {},
+      "rag": [],
+      "verified_facts": []
+    },
+    {
+      "id": "S19",
+      "category": "followup",
+      "question": "Et pourquoi une pièce clouée peut parfois encore bouger ?",
+      "setup": [],
+      "concepts": [
+        "clouage",
+        "regle"
+      ],
+      "candidates": [],
+      "history": [
+        {
+          "question": "Qu’est-ce qu’un clouage ?",
+          "answer": "Une pièce protège une cible placée derrière elle."
+        }
+      ],
+      "level": "beginner",
+      "mode": "direct",
+      "general": true,
+      "expected": [
+        "Distinguer clouage absolu et relatif",
+        "Mentionner les mouvements sur la ligne"
+      ],
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "side_to_move": "Blancs",
+      "recent_moves": [],
+      "evidence": {},
+      "rag": [
+        {
+          "id": "pins",
+          "title": "Clouage",
+          "category": "02_tactics",
+          "level": "débutant",
+          "keywords": "pin pinned cloue clouee",
+          "text": "Définition · Une pièce gêne l’accès d’un attaquant à une cible située derrière elle sur la même ligne.\nApplication · Identifiez attaquant, écran et cible. Un écran qui protège son roi peut parfois glisser sur la ligne ou capturer l’attaquant.\nLimites · Si la cible derrière l’écran est une dame, le déplacement peut rester légal.\nErreur fréquente · Supposer qu’une pièce clouée ne contrôle plus aucune case pour le roi.\nExemple · Une tour e1, un cavalier adverse e7 et le roi adverse e8 alignés créent un clouage si la colonne est libre.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 15.968
+        }
+      ],
+      "verified_facts": []
+    },
+    {
+      "id": "S20",
+      "category": "followup",
+      "question": "Un autre indice, mais sans me donner la solution.",
+      "setup": [
+        "e4",
+        "e5",
+        "Bc4",
+        "Nc6",
+        "Qh5",
+        "Nf6"
+      ],
+      "concepts": [
+        "mat",
+        "calcul",
+        "indice"
+      ],
+      "candidates": [],
+      "history": [
+        {
+          "question": "Comment chercher une tactique ?",
+          "answer": "Regarde les menaces les plus contraignantes."
+        }
+      ],
+      "level": "beginner",
+      "mode": "guided",
+      "general": false,
+      "expected": [
+        "Indice progressif",
+        "Aucun coup solution ni case révélatrice"
+      ],
+      "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+      "side_to_move": "Blancs",
+      "recent_moves": [
+        {
+          "san": "e4",
+          "uci": "e2e4",
+          "number": 1,
+          "white": true
+        },
+        {
+          "san": "e5",
+          "uci": "e7e5",
+          "number": 1,
+          "white": false
+        },
+        {
+          "san": "Bc4",
+          "uci": "f1c4",
+          "number": 2,
+          "white": true
+        },
+        {
+          "san": "Nc6",
+          "uci": "b8c6",
+          "number": 2,
+          "white": false
+        },
+        {
+          "san": "Qh5",
+          "uci": "d1h5",
+          "number": 3,
+          "white": true
+        },
+        {
+          "san": "Nf6",
+          "uci": "g8f6",
+          "number": 3,
+          "white": false
+        }
+      ],
+      "evidence": {
+        "e1": {
+          "kind": "engine",
+          "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+          "side_to_move": "Blancs",
+          "line": [
+            {
+              "san": "Qxf7#",
+              "uci": "h5f7",
+              "number": 4,
+              "white": true
+            }
+          ],
+          "san": "4. Qxf7#",
+          "events": [
+            "Qxf7# capture une pièce (pion) en f7.",
+            "Qxf7# donne échec et mat.",
+            "Après Qxf7#, la pièce déplacée attaque cavalier en f6, pion en d7, pion en g7, fou en f8.",
+            "Après les 1 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Blancs dans cette continuation."
+          ],
+          "scope": "all_legal_moves",
+          "roots": [],
+          "depth": 12,
+          "score_white": {
+            "cp": null,
+            "mate": 1,
+            "winner": "Blancs"
+          },
+          "score_statement": "Stockfish trouve un mat en 1 pour les Blancs.",
+          "rank": 1,
+          "hypothesis": null
+        }
+      },
+      "rag": [
+        {
+          "id": "sacrifices",
+          "title": "Sacrifice",
+          "category": "02_tactics",
+          "level": "débutant",
+          "keywords": "sacrifice compensation attraction",
+          "text": "Définition · Un sacrifice accepte une perte de matériel pour un gain concret ou une compensation.\nApplication · Calculez l’acceptation et le refus, puis cherchez des échecs, une récupération de matériel ou un avantage durable.\nLimites · Une attaque sans suite forcée peut être repoussée si le défenseur échange les bonnes pièces.\nErreur fréquente · Évaluer la prise uniquement après la réponse attendue.\nExemple · Donner une tour pour dévier le seul défenseur d’une case de mat peut être justifié si la ligne est légale.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 2.12
+        },
+        {
+          "id": "pawn_promotion",
+          "title": "Promotion en finale",
+          "category": "07_endgames",
+          "level": "intermédiaire",
+          "keywords": "pawn promotion underpromotion sous promotion",
+          "text": "Définition · À la dernière rangée, un pion devient dame, tour, fou ou cavalier.\nApplication · Calculez la course et comparez les échecs ou mats créés par chaque promotion.\nLimites · Une dame peut provoquer un pat ou manquer un échec que seul un cavalier donne.\nErreur fréquente · Promouvoir automatiquement en dame sans vérifier la position résultante.\nExemple · Une promotion en cavalier peut donner échec depuis une case qu’une dame n’attaque pas.",
+          "references": [
+            {
+              "title": "Wikibooks Chess · référence générale",
+              "url": "https://en.wikibooks.org/wiki/Chess",
+              "usage": "Référence thématique. Fiches originales, sans reprise du texte."
+            }
+          ],
+          "relevance": 2.12
+        }
+      ],
+      "verified_facts": [
+        "Qxf7# capture une pièce (pion) en f7.",
+        "Qxf7# donne échec et mat.",
+        "Après Qxf7#, la pièce déplacée attaque cavalier en f6, pion en d7, pion en g7, fou en f8.",
+        "Après les 1 premiers demi-coups de cette ligne, le bilan matériel a évolué de 1 point(s) en faveur des Blancs dans cette continuation."
+      ]
+    }
+  ],
+  "engine": {
+    "name": {
+      "name": "Stockfish 19",
+      "author": "the Stockfish developers (see AUTHORS file)"
+    },
+    "depth_limit": 12,
+    "seconds_limit": 0.35,
+    "binary_sha256": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0"
+  },
+  "rag": {
+    "mode": "frozen_lexical",
+    "index_sha256": "0e68198a7d1ff0199117a1589809eb5382b22b3dc974e7d2faab0e1d5e420e04"
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "case_id": "OPENING_NF3",
+    "category": "opening development",
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "question": "Pourquoi développer le cavalier de g1 en f3 est-il utile dans la position initiale ?",
+    "context": "Faits vérifiés : le cavalier blanc part de g1 et peut aller en f3. Depuis f3, il contrôle d4 et e5, qui sont vides au départ. Ce coup développe une pièce mineure et libère g1. Pour roquer à l'aile-roi, le fou blanc f1 doit aussi quitter sa case et le roi ne doit pas être en échec."
+  },
+  {
+    "case_id": "PIN_TO_QUEEN",
+    "category": "pin and target identification",
+    "fen": "3qk3/ppp2ppp/5n2/6B1/8/8/PPPP1PPP/4K3 w - - 0 1",
+    "question": "Le cavalier noir en f6 est-il cloué ? Si oui, par quelle pièce et à quelle pièce est-il cloué ?",
+    "context": "Faits vérifiés : le fou blanc est en g5, le cavalier noir en f6, la dame noire en d8 et le roi noir en e8. La diagonale g5-f6-e7-d8 est libre après le cavalier f6; e7 est vide. Le fou g5 attaque donc le cavalier f6 et la dame d8 est derrière lui."
+  },
+  {
+    "case_id": "QUEEN_UNDER_ATTACK",
+    "category": "immediate threat and defense",
+    "fen": "4k3/8/8/8/8/5r2/5Q2/4K3 w - - 0 1",
+    "question": "Quel est le danger immédiat pour la dame blanche en f2, et quel coup légal peut éliminer cette menace ?",
+    "context": "Faits vérifiés : les Blancs ont le trait. La dame blanche est en f2; la tour noire est en f3, juste à côté d'elle et l'attaque. La dame blanche peut capturer la tour en f3 avec Qxf3. Aucun roi ni aucune dame noire ne se trouve sur la colonne f."
+  },
+  {
+    "case_id": "C3_VS_D3",
+    "category": "candidate move comparison",
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "question": "Compare les coups candidats c3 et d3. Quel pion bouge dans chaque cas, et quelle idée chacun peut-il soutenir ? Peut-on affirmer lequel est meilleur avec les seules données fournies ?",
+    "context": "Faits vérifiés : les deux coups sont des avances de pions blancs. c3 déplace le pion c2 vers c3 et attaque la case d4. d3 déplace le pion d2 vers d3 et soutient le pion blanc e4. Aucun résultat de moteur ni calcul de variantes n'est fourni; ne présente pas l'un comme objectivement meilleur sur cette seule base."
+  },
+  {
+    "case_id": "CORRECT_FALSE_PIN",
+    "category": "correcting a false assertion",
+    "fen": "3qk3/ppp2ppp/5n2/6B1/8/8/PPPP1PPP/4K3 w - - 0 1",
+    "question": "Je pense que le cavalier f6 est cloué au roi noir e8. Est-ce exact ? Corrige-moi en expliquant la ligne d'attaque.",
+    "context": "Faits vérifiés : le fou blanc se trouve en g5, le cavalier noir en f6, la dame noire en d8 et le roi noir en e8. La ligne du fou est g5-f6-e7-d8; e7 est vide. Le roi e8 n'est pas sur cette diagonale."
+  }
+]

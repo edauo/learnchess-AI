@@ -1,0 +1,246 @@
+{
+  "scenario": "S18",
+  "configuration": "E",
+  "provider": "openrouter",
+  "repetition": 1,
+  "fixture_hash": "e289e02ba97bf91b2384d2b0ffa0c1f352b7d3ca6e157b7e673c79874557561c",
+  "prompt_hash": "e528cfc42920f1b7d55c199259badfca7e3e1afebc0d9a9bb9c8d0478241c65c",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "id": "187c16cda0912a1aa7ad912a",
+  "started_utc": "2026-11-19T19:24:05.954821+00:00",
+  "category": "followup",
+  "examples": [
+    "followup_simple",
+    "compare_knights",
+    "move_e4"
+  ],
+  "context_hash": "92b02c91d15d11bec17e49ea4238ca67e6c69823c213aef312f8db45f67b8a5a",
+  "parameters": {
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "answer": null,
+  "raw_answer": null,
+  "usage": {
+    "prompt_tokens": 1229,
+    "completion_tokens": 1154,
+    "total_tokens": 2383,
+    "cost": 0
+  },
+  "status": "validation_error",
+  "error": "first_pass_invalid",
+  "automatic_flags": [],
+  "passes": [
+    {
+      "stage": "facts",
+      "prompt_hash": "e528cfc42920f1b7d55c199259badfca7e3e1afebc0d9a9bb9c8d0478241c65c",
+      "usage": {
+        "prompt_tokens": 605,
+        "completion_tokens": 584,
+        "total_tokens": 1189,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 15155,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "{\n  \"question_understood\": \"Explique plus simplement la notion de contrôle du centre aux échecs.\",\n  \"fact_ids\": [\n    \"fact_001\",\n    \"fact_002\",\n    \"fact_003\",\n    \"fact_004\",\n    \"fact_005\",\n    \"fact_006\",\n    \"fact_007\",\n    \"fact_008\",\n    \"fact_009\",\n    \"fact_010\",\n    \"fact_011\",\n    \"fact_012\"\n  ],\n  \"general_points\": [\n    \"Le centre (cases e4, d4, e5, d5) est le cœur du plateau.\",\n    \"Contrôler le centre permet aux pièces de se déplacer rapidement d'un côté à l'autre.\",\n    \"Les pions au centre limitent les mouvements de l'adversaire et créent des points d'appui.\",\n    \"Un contrôle central fort offre plus d'options tactiques et stratégiques.\",\n    \"Les pièces (cavaliers, fous) sont les plus efficaces lorsqu'elles sont placées ou actives au centre.\"\n  ],\n  \"interpretations\": [\n    \"Prioriser le développement des pièces vers les cases centrales plutôt que de déplacer excessivement les pions.\",\n    \"Un pion central avancé peut devenir une cible si les pièces de soutien ne le protègent pas.\",\n    \"Le contrôle du centre ne se limite pas aux pions ; la présence de pièces y est tout aussi cruciale.\",\n    \"Céder le centre peut parfois être un choix stratégique pour tendre une embuscade ou lancer une attaque sur un aile.\"\n  ],\n  \"uncertainties\": [\n    \"La simplicité de l'explication peut masquer la profondeur stratégique du contrôle du centre.\",\n    \"Le niveau 'beginner' suppose une compréhension de base ; des nuances s'ajoutent dans les parties avancées.\",\n    \"L'efficacité du contrôle central dépend du plan global et de la structure de pions spécifique.\",\n    \"Interpréter 'plus simplement' peut varier selon le background culturel ou éducatif du joueur.\"\n  ],\n  \"teaching_ideas\": [\n    \"Utiliser une démonstration visuelle : placer des pions au centre vs sur les ailes et montrer la différence de mobilité.\",\n    \"Proposer un exercice de 'contrôle central' où le joueur doit identifier les cases centrales contrôlées par chaque pièce.\",\n    \"Utiliser des parties célèbres où le contrôle du centre a déterminé l'issue, pour illustrer concrètement l'avantage.\",\n    \"Introduire le concept par des parties de petite taille (3 cases de large) pour isoler le concept avant d'appliquer sur un plateau complet.\"\n  ]\n}",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 15163,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "content_plan": {
+        "question_understood": "Explique plus simplement la notion de contrôle du centre aux échecs.",
+        "fact_ids": [
+          "fact_001",
+          "fact_002",
+          "fact_003",
+          "fact_004",
+          "fact_005",
+          "fact_006",
+          "fact_007",
+          "fact_008",
+          "fact_009",
+          "fact_010",
+          "fact_011",
+          "fact_012"
+        ],
+        "general_points": [
+          "Le centre (cases e4, d4, e5, d5) est le cœur du plateau.",
+          "Contrôler le centre permet aux pièces de se déplacer rapidement d'un côté à l'autre.",
+          "Les pions au centre limitent les mouvements de l'adversaire et créent des points d'appui.",
+          "Un contrôle central fort offre plus d'options tactiques et stratégiques.",
+          "Les pièces (cavaliers, fous) sont les plus efficaces lorsqu'elles sont placées ou actives au centre."
+        ],
+        "interpretations": [
+          "Prioriser le développement des pièces vers les cases centrales plutôt que de déplacer excessivement les pions.",
+          "Un pion central avancé peut devenir une cible si les pièces de soutien ne le protègent pas.",
+          "Le contrôle du centre ne se limite pas aux pions ; la présence de pièces y est tout aussi cruciale.",
+          "Céder le centre peut parfois être un choix stratégique pour tendre une embuscade ou lancer une attaque sur un aile."
+        ],
+        "uncertainties": [
+          "La simplicité de l'explication peut masquer la profondeur stratégique du contrôle du centre.",
+          "Le niveau 'beginner' suppose une compréhension de base ; des nuances s'ajoutent dans les parties avancées.",
+          "L'efficacité du contrôle central dépend du plan global et de la structure de pions spécifique.",
+          "Interpréter 'plus simplement' peut varier selon le background culturel ou éducatif du joueur."
+        ],
+        "teaching_ideas": [
+          "Utiliser une démonstration visuelle : placer des pions au centre vs sur les ailes et montrer la différence de mobilité.",
+          "Proposer un exercice de 'contrôle central' où le joueur doit identifier les cases centrales contrôlées par chaque pièce.",
+          "Utiliser des parties célèbres où le contrôle du centre a déterminé l'issue, pour illustrer concrètement l'avantage.",
+          "Introduire le concept par des parties de petite taille (3 cases de large) pour isoler le concept avant d'appliquer sur un plateau complet."
+        ]
+      },
+      "verification_errors": [
+        {
+          "rule": "unknown_or_duplicate_fact_id"
+        }
+      ]
+    },
+    {
+      "stage": "facts",
+      "prompt_hash": "c65ab10faea8b8201230e7fc85246c7495baac82183ff5924be545acc37caae5",
+      "usage": {
+        "prompt_tokens": 624,
+        "completion_tokens": 570,
+        "total_tokens": 1194,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "parameters": {
+        "temperature": 0.3,
+        "max_tokens": 2048,
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "request_ms": 4574,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "raw_answer": "{\n  \"question_understood\": \"Explique plus simplement la notion de contrôle du centre aux échecs.\",\n  \"fact_ids\": [\n    \"fact_001\",\n    \"fact_002\",\n    \"fact_003\",\n    \"fact_004\",\n    \"fact_005\",\n    \"fact_006\",\n    \"fact_007\",\n    \"fact_008\",\n    \"fact_009\",\n    \"fact_010\",\n    \"fact_011\",\n    \"fact_012\"\n  ],\n  \"general_points\": [\n    \"Le centre (cases e4, d4, e5, d5) est le cœur de l'échiquier.\",\n    \"Contrôler le centre permet aux pièces de se déplacer plus rapidement d'un côté à l'autre.\",\n    \"Les pions et pièces au centre exercent une pression sur toute l'échiquier.\",\n    \"Un centre contrôlé limite les points d'appui (outposts) pour l'adversaire.\",\n    \"Le contrôle central facilite les roques et la sécurité du roi.\"\n  ],\n  \"interpretations\": [\n    \"Si vous placez un pion au centre, vos pièces peuvent intervenir plus tôt dans la partie.\",\n    \"Ignorer le centre peut entraîner un jeu lent et des pièces inactives.\",\n    \"Un manque de contrôle central donne à l'adversaire l'espace nécessaire pour développer ses pièces.\",\n    \"Attaquer le centre adverse peut ouvrir des lignes pour vos pièces lourdes.\",\n    \"La bataille du centre détermine souvent le rythme et le plan stratégique de la partie.\"\n  ],\n  \"uncertainties\": [\n    \"L'importance relative du centre peut varier selon les ouvertures choisies.\",\n    \"Un contrôle temporaire du centre peut suffire selon la structure de pions.\",\n    \"Les plans d'attaque sur le flanc roi ou dame peuvent parfois primer sur le centre.\",\n    \"Le concept de « contrôle » inclut à la fois la présence physique et l'influence à distance.\",\n    \"L'efficacité du contrôle central dépend de la coordination des pièces.\"\n  ],\n  \"teaching_ideas\": [\n    \"Utilisez une carte d'échecs pour montrer comment les pièces bougent mieux depuis le centre.\",\n    \"Montrez des parties où le joueur qui contrôle le centre l'emporte grâce à une meilleure mobilité.\",\n    \"Exercez des exercices de placement de pions pour sentir l'espace gagné ou perdu.\",\n    \"Comparer des positions avec et sans contrôle central pour illustrer la différence de développement.\",\n    \"Expliquez que le centre n'est pas seulement quatre cases, mais une zone d'influence.\"\n  ]\n}",
+      "reported_model": "nvidia/nemotron-3.5-lightning:free",
+      "latency_ms": 4589,
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "content_plan": {
+        "question_understood": "Explique plus simplement la notion de contrôle du centre aux échecs.",
+        "fact_ids": [
+          "fact_001",
+          "fact_002",
+          "fact_003",
+          "fact_004",
+          "fact_005",
+          "fact_006",
+          "fact_007",
+          "fact_008",
+          "fact_009",
+          "fact_010",
+          "fact_011",
+          "fact_012"
+        ],
+        "general_points": [
+          "Le centre (cases e4, d4, e5, d5) est le cœur de l'échiquier.",
+          "Contrôler le centre permet aux pièces de se déplacer plus rapidement d'un côté à l'autre.",
+          "Les pions et pièces au centre exercent une pression sur toute l'échiquier.",
+          "Un centre contrôlé limite les points d'appui (outposts) pour l'adversaire.",
+          "Le contrôle central facilite les roques et la sécurité du roi."
+        ],
+        "interpretations": [
+          "Si vous placez un pion au centre, vos pièces peuvent intervenir plus tôt dans la partie.",
+          "Ignorer le centre peut entraîner un jeu lent et des pièces inactives.",
+          "Un manque de contrôle central donne à l'adversaire l'espace nécessaire pour développer ses pièces.",
+          "Attaquer le centre adverse peut ouvrir des lignes pour vos pièces lourdes.",
+          "La bataille du centre détermine souvent le rythme et le plan stratégique de la partie."
+        ],
+        "uncertainties": [
+          "L'importance relative du centre peut varier selon les ouvertures choisies.",
+          "Un contrôle temporaire du centre peut suffire selon la structure de pions.",
+          "Les plans d'attaque sur le flanc roi ou dame peuvent parfois primer sur le centre.",
+          "Le concept de « contrôle » inclut à la fois la présence physique et l'influence à distance.",
+          "L'efficacité du contrôle central dépend de la coordination des pièces."
+        ],
+        "teaching_ideas": [
+          "Utilisez une carte d'échecs pour montrer comment les pièces bougent mieux depuis le centre.",
+          "Montrez des parties où le joueur qui contrôle le centre l'emporte grâce à une meilleure mobilité.",
+          "Exercez des exercices de placement de pions pour sentir l'espace gagné ou perdu.",
+          "Comparer des positions avec et sans contrôle central pour illustrer la différence de développement.",
+          "Expliquez que le centre n'est pas seulement quatre cases, mais une zone d'influence."
+        ]
+      },
+      "verification_errors": [
+        {
+          "rule": "unknown_or_duplicate_fact_id"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "stage": "facts",
+      "reasons": [
+        {
+          "rule": "unknown_or_duplicate_fact_id"
+        }
+      ]
+    }
+  ],
+  "detected_errors": [
+    {
+      "rule": "unknown_or_duplicate_fact_id"
+    },
+    {
+      "rule": "unknown_or_duplicate_fact_id"
+    }
+  ],
+  "fact_plan": null,
+  "final_verification": null,
+  "two_pass_version": 1,
+  "external_calls": 2,
+  "models_per_pass": [
+    "nvidia/nemotron-3.5-lightning:free",
+    "nvidia/nemotron-3.5-lightning:free"
+  ],
+  "provider_called": "openrouter",
+  "latency_ms": 19754
+}
