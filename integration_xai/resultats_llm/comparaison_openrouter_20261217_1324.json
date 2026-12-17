@@ -1,0 +1,264 @@
+{
+  "provider": "openrouter",
+  "resume": {
+    "sans_xai": {
+      "questions": 5,
+      "sans_appel_llm": 0,
+      "acceptees_1er_essai": 0,
+      "acceptees_total": 0,
+      "replis_locaux": 5,
+      "fait_attendu_present": 5,
+      "erreurs_connues": 0,
+      "rejets_par_regle": {
+        "position_tactical_claim_unverified": 1,
+        "fact_material_change": 1,
+        "position_move_or_line_unverified": 4
+      }
+    },
+    "avec_xai": {
+      "questions": 5,
+      "sans_appel_llm": 0,
+      "acceptees_1er_essai": 0,
+      "acceptees_total": 0,
+      "replis_locaux": 5,
+      "fait_attendu_present": 5,
+      "erreurs_connues": 0,
+      "rejets_par_regle": {
+        "position_tactical_claim_unverified": 2,
+        "position_move_or_line_unverified": 2
+      }
+    }
+  },
+  "details": [
+    {
+      "source": "repli local",
+      "accepte_par_validateurs": false,
+      "repli": true,
+      "raison_repli": "fact_material_change",
+      "regles_rejetees": [
+        "position_tactical_claim_unverified",
+        "fact_material_change"
+      ],
+      "essais": 2,
+      "xai": null,
+      "duree_s": 84.16,
+      "texte": "Comparaison des coups candidats.\n\nRe8# · mat en 1 pour les Blancs pour le point de vue des Blancs (profondeur 17).\n\nRe7 · -7,30 pour le point de vue des Blancs (profondeur 17).\n\nLes scores sont des estimations de recherches distinctes.\n\nRe8# donne échec et mat.\n\nFaits vérifiés\n• Rxe7 prend une pièce (tour) en e7.",
+      "reponses_brutes_llm": [
+        "**Réponse courte : Re8# est infiniment supérieur — c'est mat en 1. Re7 perd la tour et la partie.**\n\n---\n\n### Preuves serveur\n\n| Coup | Évaluation (profondeur 17, point de vue Blancs) | Suite principale |\n|------|--------------------------------------------------|------------------|\n| **Re8#** | **Mat en 1** (`mate: 1`, `winner: \"Blancs\"`) | 1. Re8# — « Re8# donne échec et mat. » |\n| **Re7** | **–7,30** (`cp: -730`) | 1. Re7 Rxe7 2. Kh2 Re8 3. Kg3 f6 — « Après Re7, la pièce déplacée attaque tour en a7, pion en f7. » puis « Rxe7 capture une pièce (tour) en e7. » et « le bilan matériel a évolué de 5 point(s) en faveur des Noirs ». |\n\n---\n\n### Pourquoi la différence est abyssale\n\n- **Re8#** : la tour va en e8, donne échec au roi noir en g8, et aucune case de fuite, aucune interception, aucune capture n'est possible. La partie s'arrête immédiatement — **victoire blanche**.\n- **Re7** : la tour va en e7, *attaque* bien la tour a7 et le pion f7, mais **elle est prise gratuitement** par `Rxe7` (la tour noire en a7). Après l'échange, les Blancs ont perdu une tour (5 points) et se retrouvent dans une finale de pions perdue (évaluation –7,30).\n\n---\n\n### En résumé\n\n| Critère | Re8# | Re7 |\n|---------|------|-----|\n| Résultat | **Mat forcé (1 coup)** | Perte de matériel, position perdue |\n| Évaluation moteur | `mate: 1` | `cp: -730` |\n| Risque | Aucun | Perte immédiate de la tour |\n\n**Conclusion : jouez Re8# et gagnez sur le champ. Re7 est une erreur grossière.**",
+        "**Comparaison factuelle (basée uniquement sur les preuves serveur fournies)**\n\n| Coup | Évaluation (profondeur 17, point de vue des Blancs) | Suite principale (preuve) | Conséquences matérielles / tactiques |\n|------|---------------------------------------------------|---------------------------|--------------------------------------|\n| **Re8#** | **Mat en 1** (`mate: 1`, `winner: \"Blancs\"`) — [[e1]] | `1. Re8#` | Donne échec et mat immédiatement — [[e1]], [[e6]]. |\n| **Re7** | **-7,30** (`cp: -730`, pas de mat) — [[e2]] | `1. Re7 Rxe7 2. Kh2 Re8 3. Kg3 f6` | La tour en e7 est capturée (`Rxe7` prend une pièce en e7) — [[e2]], [[e5]]. Après 6 demi-coups, le bilan matériel a basculé de **5 points en faveur des Noirs** — [[e2]]. |\n\n**Conclusion**  \n- **Re8#** est le seul coup gagnant : il termine la partie sur l’échiquier.  \n- **Re7** perd la tour, laisse les Noirs avec un avantage décisif (≈ 7 pions) et ne mène à aucun mat forcé dans la ligne analysée.\n\n*Aucune autre variante n’a été fournie pour Re7 ; l’évaluation -7,30 reflète la continuation principale trouvée par le moteur à profondeur 17.*"
+      ],
+      "fait_attendu": true,
+      "erreur_connue": false,
+      "id": "T1",
+      "question": "Compare Re8# et Re7 : lequel est le meilleur ?",
+      "condition": "sans_xai"
+    },
+    {
+      "source": "repli local",
+      "accepte_par_validateurs": false,
+      "repli": true,
+      "raison_repli": "position_tactical_claim_unverified",
+      "regles_rejetees": [
+        "position_tactical_claim_unverified",
+        "position_tactical_claim_unverified"
+      ],
+      "essais": 2,
+      "xai": {
+        "event": "coach.xai_context",
+        "request_id": null,
+        "status": "ok",
+        "facts": 4,
+        "lines": 2
+      },
+      "duree_s": 61.81,
+      "texte": "Comparaison des coups candidats.\n\nRe8# · mat en 1 pour les Blancs pour le point de vue des Blancs (profondeur 17).\n\nRe7 · -7,06 pour le point de vue des Blancs (profondeur 17).\n\nLes scores sont des estimations de recherches distinctes.\n\nRe8# donne échec et mat.\n\nFaits vérifiés\n• Rxe7 prend une pièce (tour) en e7.",
+      "reponses_brutes_llm": [
+        "**Réponse courte**  \n**Re8# est infiniment supérieur : c’est mat en 1.**  \nRe7 perd la tour et mène à une position perdue (≈ –7 pions).\n\n---\n\n### Ce que disent les faits vérifiés\n\n| Coup | Résultat immédiat | Suite principale (Stockfish, profondeur 17) | Évaluation (point de vue Blancs) |\n|------|-------------------|---------------------------------------------|----------------------------------|\n| **Re8#** | **Échec et mat** — 0 coup légal pour les Noirs. | Partie terminée (1–0). | **Mat en 1** (score `mate: 1`). |\n| **Re7** | Pas d’échec. Les Noirs ont 19 réponses légales. | 1… **Rxe7** (la tour a7 capture la tour en e7) → les Blancs restent avec un pion de moins et une position sans compensation. | **–7,06** (≈ tour + pion de retard). |\n\nLes observations techniques confirment :\n- **Re8#** : « donne échec et mat » (preuves `e6`, `e1`, `e7`).\n- **Re7** : « la pièce déplacée attaque tour en a7, pion en f7 » (fourchette géométrique), mais **Rxe7 prend une pièce (tour) en e7** (preuves `e5`, `e2`, `e8`). La fourchette est illusoire car la tour noire sur a7 protège e7.\n\n---\n\n### Pourquoi Re7 est un leurre\n\n1. **La tour noire sur a7 contrôle e7** — dès que la tour blanche va en e7, elle est capturée.  \n2. **Perte nette de matériel** : après 1. Re7 Rxe7, les Blancs n’ont plus de compensation (le roi noir reste en sécurité, les pions noirs sont intacts).  \n3. **L’évaluation –7,06** reflète un avantage décisif pour les Noirs (tour + pion), sans contre-jeu blanc.\n\n---\n\n### Ce qu’il reste à vérifier (si tu veux creuser)\n\n- **Autres réponses noires après Re7** : Stockfish n’a donné que la ligne principale (Rxe7). D’autres coups (ex. …Rf8, …h6, …g6) existent mais ne changent pas le verdict : la tour blanche reste en prise ou mal placée.  \n- **Lignes de mat alternatives** : ici, Re8# est l’unique mat en 1 ; aucun autre coup ne mate immédiatement.\n\n---\n\n### En résumé\n\n- **Re8#** = **coup gagnant immédiat** (mat).  \n- **Re7** = **erreur grossière** (perte de la tour, position perdue).  \n\nJoue **Re8#** et la partie est finie.",
+        "**Comparaison directe**\n\n| Coup | Résultat vérifié | Évaluation moteur (prof. 17) | Suite principale |\n|------|------------------|------------------------------|------------------|\n| **Re8#** | **Échec et mat** (0 réponse légale pour les Noirs) | **Mat en 1 pour les Blancs** (score : `mate 1`, gagnant : Blancs) | La partie s’arrête immédiatement. |\n| **Re7** | Pas d’échec ; les Noirs ont 19 coups légaux. La tour en e7 est attaquée par la tour a7. | **−7,06** (point de vue des Blancs) → avantage décisif aux Noirs | 1. Re7 **Rxe7** (capture de la tour) 2. Kh2 h6 3. Kh3 Kf8… Les Blancs restent avec un pion de moins et sans compensation. |\n\n**Pourquoi Re8# est infiniment supérieur**\n\n1. **Re8# termine la partie** : c’est un mat légal, confirmé par le moteur et les faits vérifiés (`e1`, `e6`, `e7`).  \n2. **Re7 perd la tour** : après 1. Re7, la tour noire en a7 capture en e7 (`e5`, `e2`). Le bilan matériel bascule de ~5 points en faveur des Noirs dans la ligne principale, et l’évaluation chute à −7,06.  \n3. **Aucun avantage positionnel ne compense la perte de la tour** : la fourchette géométrique depuis e7 (attaque sur a7 et f7) ne crée pas de menace immédiate ; les Noirs capturent simplement la tour et conservent un avantage matériel décisif.\n\n**Conclusion**  \n**Re8# est le seul coup gagnant** (mat forcé). **Re7 est une gaffe qui perd la tour et la partie**. Il n’y a pas de dilemme : jouez Re8#."
+      ],
+      "fait_attendu": true,
+      "erreur_connue": false,
+      "id": "T1",
+      "question": "Compare Re8# et Re7 : lequel est le meilleur ?",
+      "condition": "avec_xai"
+    },
+    {
+      "source": "repli local",
+      "accepte_par_validateurs": false,
+      "repli": true,
+      "raison_repli": "position_move_or_line_unverified",
+      "regles_rejetees": [
+        "position_move_or_line_unverified",
+        "position_move_or_line_unverified"
+      ],
+      "essais": 2,
+      "xai": null,
+      "duree_s": 61.67,
+      "texte": "Nc6 est illégal ou ambigu dans la position affichée.",
+      "reponses_brutes_llm": [
+        "Non, **Nc6 n'est pas un coup légal** dans cette position.\n\n**Pourquoi ?**  \nLe seul cavalier noir se trouve sur **f7** (la notation `4n3` au 7e rang place la pièce sur la colonne f). Depuis f7, les cases accessibles au cavalier sont : d6, d8, e5, g5, h6 et h8. La case **c6** n'en fait pas partie.\n\n**Preuve serveur** : [[e1]] « Nc6 est illégal ou ambigu dans la position affichée. »\n\nSi tu souhaites bouger ce cavalier, les coups légaux sont **Nd6, Nd8, Ne5, Ng5, Nh6, Nh8**. Veux-tu que j'examine l'un d'eux ou que l'on regarde d'autres candidats pour les Noirs ?",
+        "Non, **Nc6 est illégal** dans la position actuelle.\n\nLe cavalier noir se trouve sur **f7** (la case « n » dans `4n3` du 7ᵉ rang correspond à la colonne f). Depuis f7, les coups légaux de ce cavalier sont :\n\n- **Nd6**\n- **Nd8**\n- **Ne5**\n- **Ng5**\n- **Nh6**\n- **Nh8**\n\nSi tu souhaites développer ce cavalier, tu devras choisir parmi ces six cases."
+      ],
+      "fait_attendu": true,
+      "erreur_connue": false,
+      "id": "T3",
+      "question": "Puis-je jouer Nc6 ?",
+      "condition": "sans_xai"
+    },
+    {
+      "source": "repli local",
+      "accepte_par_validateurs": false,
+      "repli": true,
+      "raison_repli": "position_move_or_line_unverified",
+      "regles_rejetees": [
+        "position_move_or_line_unverified",
+        "position_move_or_line_unverified"
+      ],
+      "essais": 2,
+      "xai": {
+        "event": "coach.xai_context",
+        "request_id": null,
+        "status": "ok",
+        "facts": 2,
+        "lines": 0
+      },
+      "duree_s": 31.26,
+      "texte": "Nc6 est illégal ou ambigu dans la position affichée.",
+      "reponses_brutes_llm": [
+        "Non, vous ne pouvez pas jouer **Nc6** dans cette position.\n\n**Pourquoi ?**  \nLe cavalier noir se trouve sur **e7** et il est **cloué absolument** sur le roi noir (e8) par la tour blanche sur e1. Déplacer ce cavalier (vers c6 ou n'importe quelle autre case) exposerait le roi noir à un échec direct de la tour, ce qui est illégal.\n\n**Faits vérifiés**  \n- Trait aux Noirs.  \n- Pièces : dame noire a8, roi noir e8, cavalier noir e7, tour blanche e1, roi blanc g1.  \n- Aucun échec en cours.  \n- Clouage absolu du cavalier e7 sur le roi e8 par la tour e1.\n\nDonc **Nc6 est un coup illégal** tant que le clouage persiste.",
+        "Non, vous ne pouvez pas jouer **Nc6** dans cette position.\n\n**Raison :** Le cavalier noir en **e7** est **cloué absolument** sur le roi en **e8** par la tour blanche en **e1** (même colonne « e »). S'il bouge, le roi se retrouverait en échec direct de la tour — ce qui est illégal.\n\n**Coups légaux pour les Noirs** (donnée la position) : seulement les coups de roi (ex. Rd8, Rf8, Re7 si la case n'est pas contrôlée) ou des interpositions sur la colonne e (impossible ici), car le cavalier ne peut pas quitter e7."
+      ],
+      "fait_attendu": true,
+      "erreur_connue": false,
+      "id": "T3",
+      "question": "Puis-je jouer Nc6 ?",
+      "condition": "avec_xai"
+    },
+    {
+      "source": "repli local",
+      "accepte_par_validateurs": false,
+      "repli": true,
+      "raison_repli": "position_move_or_line_unverified",
+      "regles_rejetees": [
+        "position_move_or_line_unverified",
+        "position_move_or_line_unverified"
+      ],
+      "essais": 2,
+      "xai": null,
+      "duree_s": 107.97,
+      "texte": "Re8+ est le premier choix de Stockfish à cette profondeur.\n\nÀ examiner · 1. Re8+.\n\nLa réponse calculée illustre une conséquence possible du coup.\n\nRe8+ donne échec.\n\nAprès Re8+, la pièce déplacée attaque tour en a8.\n\nFaits vérifiés\n• Rxe8 prend une pièce (tour) en e8. La pièce qui prend attaque aussi e1, créant une seconde cible.",
+      "reponses_brutes_llm": [
+        "**Le coup `Re8+` est un sacrifice de tour qui force le mat en deux coups.**\n\n### Ce qui se passe concrètement\n1. **`1. Re8+`** – La tour de **e2** va en **e8** et donne **échec** au roi noir sur g8 (contrôle de la 8ᵉ rangée).  \n   En même temps, cette tour attaque la tour noire sur **a8** le long de la rangée.\n\n2. **`1… Rxe8` (forcé)** – Le roi noir n’a aucune case de fuite (f7, h7 occupés par des pions ; f8, h8 contrôlés par la tour en e8). La seule parade est de capturer la tour qui donne l’échec avec la tour de a8.\n\n3. **`2. Rxe8#`** – La deuxième tour blanche (celle de **e1**) capture à son tour la tour noire sur **e8** et donne **échec et mat**.  \n   Le roi noir est à nouveau en échec sur la 8ᵉ rangée, sans case de fuite, sans pièce pour interposer et sans possibilité de capturer la tour qui vient de jouer.\n\n### Pourquoi ça fonctionne (le mécanisme)\n- **Déviation** : Le premier sacrifice (`Re8+`) attire la tour noire loin de sa colonne (la colonne a) vers la case **e8**, où elle devient une cible.\n- **Double menace** : Après `Rxe8`, la tour noire qui a capturé se trouve sur **e8** et attaque la tour blanche sur **e1** (observation [[e3]]). Mais cette capture laisse la 8ᵉ rangée ouverte pour la deuxième tour blanche, qui donne le mat final.\n- **Mat forcé** : L’évaluation moteur confirme un **mat en 2 pour les Blancs** (profondeur 17, score « mate: 2 » [[e1]]).\n\n### En résumé\n`Re8+` n’est pas un simple échec : c’est le coup qui déclenche une combinaison forcée où les deux tours blanches collaborent pour mater le roi noir, la première se sacrifiant pour dévier la tour adverse, la seconde portant le coup fatal.",
+        "**Le coup `Re8+` (Tour e2 → e8) est un sacrifice de mat forcé en 2 coups.**\n\nVoici ce que les analyses serveur confirment factuellement :\n\n### 1. Effet immédiat (vérifié par [[e2]], [[e4]], [[e5]])\n*   **Échec au roi noir** sur g8.\n*   **Attaque simultanée de la tour noire en a8** : la tour qui vient d'arriver en e8 « tire » horizontalement sur la tour adverse.\n\n### 2. La réponse forcée des Noirs (ligne principale [[e1]])\nLe roi ne peut pas bouger (cases contrôlées ou occupées). La seule capture légale de la pièce qui donne l'échec est **`Rxe8`** (tour a8 × e8).\n\n### 3. Conséquence de la capture `Rxe8` (observation [[e3]])\n*   La tour noire se retrouve **en e8**.\n*   Depuis e8, cette tour **attaque la tour blanche restée en e1** (même colonne).\n\n### 4. Le coup final : `Rxe8#` (mat [[e1]])\nLa tour blanche en e1 capture la tour noire en e8. Ce coup :\n*   capture la dernière pièce qui pouvait interposer ou capturer,\n*   laisse le roi noir sans case de fuite ni pièce de protection,\n*   **constitue un mat** (le roi est en échec par la tour en e8, sans parade possible).\n\n---\n\n### Évaluation globale ([[e1]])\n**Mat en 2 pour les Blancs** (profondeur 17, point de vue des Blancs). La séquence complète est :\n`1. Re8+ Rxe8 2. Rxe8#`\n\n---\n\n### En résumé\n`Re8+` fonctionne comme un **leurre (decoy)** : il force la tour noire à venir s'installer sur la case **e8**, case fatale car elle la place sur la ligne de mire de la seconde tour blanche. La capture `Rxe8` est obligatoire (seule parade à l'échec), mais elle livre le mat au coup suivant."
+      ],
+      "fait_attendu": true,
+      "erreur_connue": false,
+      "id": "T4",
+      "question": "Explique-moi le coup Re8+.",
+      "condition": "sans_xai"
+    },
+    {
+      "source": "repli local",
+      "accepte_par_validateurs": false,
+      "repli": true,
+      "raison_repli": "budget_epuise",
+      "regles_rejetees": [],
+      "essais": 0,
+      "xai": {
+        "event": "coach.xai_context",
+        "request_id": null,
+        "status": "ok",
+        "facts": 3,
+        "lines": 1
+      },
+      "duree_s": 0.01,
+      "texte": "Re8+ est le premier choix de Stockfish à cette profondeur.\n\nÀ examiner · 1. Re8+.\n\nLa réponse calculée illustre une conséquence possible du coup.\n\nRe8+ donne échec.\n\nAprès Re8+, la pièce déplacée attaque tour en a8.\n\nFaits vérifiés\n• Rxe8 prend une pièce (tour) en e8. La pièce qui prend attaque aussi e1, créant une seconde cible.",
+      "reponses_brutes_llm": [],
+      "fait_attendu": true,
+      "erreur_connue": false,
+      "id": "T4",
+      "question": "Explique-moi le coup Re8+.",
+      "condition": "avec_xai"
+    },
+    {
+      "source": "repli local",
+      "accepte_par_validateurs": false,
+      "repli": true,
+      "raison_repli": "budget_epuise",
+      "regles_rejetees": [],
+      "essais": 0,
+      "xai": null,
+      "duree_s": 0.01,
+      "texte": "Comparaison des coups candidats.\n\nc8=Q · +0,00 pour le point de vue des Blancs (profondeur 17).\n\nc8=R · mat en 2 pour les Blancs pour le point de vue des Blancs (profondeur 17).\n\nLes scores sont des estimations de recherches distinctes.\n\nc8=Q promeut le pion en dame.",
+      "reponses_brutes_llm": [],
+      "fait_attendu": true,
+      "erreur_connue": false,
+      "id": "T6",
+      "question": "Compare c8=Q et c8=R : lequel est le meilleur ?",
+      "condition": "sans_xai"
+    },
+    {
+      "source": "repli local",
+      "accepte_par_validateurs": false,
+      "repli": true,
+      "raison_repli": "budget_epuise",
+      "regles_rejetees": [],
+      "essais": 0,
+      "xai": {
+        "event": "coach.xai_context",
+        "request_id": null,
+        "status": "ok",
+        "facts": 5,
+        "lines": 2
+      },
+      "duree_s": 0.03,
+      "texte": "Comparaison des coups candidats.\n\nc8=Q · +0,00 pour le point de vue des Blancs (profondeur 17).\n\nc8=R · mat en 2 pour les Blancs pour le point de vue des Blancs (profondeur 17).\n\nLes scores sont des estimations de recherches distinctes.\n\nc8=Q promeut le pion en dame.",
+      "reponses_brutes_llm": [],
+      "fait_attendu": true,
+      "erreur_connue": false,
+      "id": "T6",
+      "question": "Compare c8=Q et c8=R : lequel est le meilleur ?",
+      "condition": "avec_xai"
+    },
+    {
+      "source": "repli local",
+      "accepte_par_validateurs": false,
+      "repli": true,
+      "raison_repli": "budget_epuise",
+      "regles_rejetees": [],
+      "essais": 0,
+      "xai": null,
+      "duree_s": 0.12,
+      "texte": "Continuation de référence au budget choisi · 1. Ne7+ 1… Kh8 2. Nxc8 2… a5 3. Rc1 3… h5.\n\nÉvaluation · +8,66 (point de vue des Blancs, profondeur 17).\n\nFaits vérifiés\n• Ne7+ donne échec.\n• Après Ne7+, la pièce déplacée attaque dame en c8.\n• Nxc8 capture une pièce (dame) en c8.\n• Après Nxc8, la pièce déplacée attaque pion en a7.",
+      "reponses_brutes_llm": [],
+      "fait_attendu": true,
+      "erreur_connue": false,
+      "id": "S1",
+      "question": "Quel est le meilleur coup pour les Blancs ?",
+      "condition": "sans_xai"
+    },
+    {
+      "source": "repli local",
+      "accepte_par_validateurs": false,
+      "repli": true,
+      "raison_repli": "budget_epuise",
+      "regles_rejetees": [],
+      "essais": 0,
+      "xai": {
+        "event": "coach.xai_context",
+        "request_id": null,
+        "status": "ok",
+        "facts": 3,
+        "lines": 0
+      },
+      "duree_s": 0.23,
+      "texte": "Continuation de référence au budget choisi · 1. Ne7+ 1… Kh8 2. Nxc8 2… a5 3. Re1 3… h5.\n\nÉvaluation · +8,90 (point de vue des Blancs, profondeur 17).\n\nFaits vérifiés\n• Ne7+ donne échec.\n• Après Ne7+, la pièce déplacée attaque dame en c8.\n• Nxc8 capture une pièce (dame) en c8.\n• Après Nxc8, la pièce déplacée attaque pion en a7.",
+      "reponses_brutes_llm": [],
+      "fait_attendu": true,
+      "erreur_connue": false,
+      "id": "S1",
+      "question": "Quel est le meilleur coup pour les Blancs ?",
+      "condition": "avec_xai"
+    }
+  ]
+}

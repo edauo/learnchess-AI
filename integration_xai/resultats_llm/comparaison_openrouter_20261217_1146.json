@@ -1,0 +1,103 @@
+{
+  "provider": "openrouter",
+  "resume": {
+    "sans_xai": {
+      "questions": 2,
+      "sans_appel_llm": 0,
+      "acceptees_1er_essai": 0,
+      "acceptees_total": 0,
+      "replis_locaux": 2,
+      "fait_attendu_present": 2,
+      "erreurs_connues": 0,
+      "rejets_par_regle": {}
+    },
+    "avec_xai": {
+      "questions": 2,
+      "sans_appel_llm": 0,
+      "acceptees_1er_essai": 0,
+      "acceptees_total": 0,
+      "replis_locaux": 2,
+      "fait_attendu_present": 2,
+      "erreurs_connues": 0,
+      "rejets_par_regle": {}
+    }
+  },
+  "details": [
+    {
+      "source": "repli local",
+      "accepte_par_validateurs": false,
+      "repli": true,
+      "raison_repli": "http_404",
+      "regles_rejetees": [],
+      "essais": 0,
+      "xai": null,
+      "duree_s": 2.46,
+      "texte": "Comparaison des coups candidats.\n\nRe8# · mat en 1 pour les Blancs pour le point de vue des Blancs (profondeur 17).\n\nRe7 · -7,30 pour le point de vue des Blancs (profondeur 17).\n\nLes scores sont des estimations de recherches distinctes.\n\nRe8# donne échec et mat.\n\nFaits vérifiés\n• Rxe7 prend une pièce (tour) en e7.",
+      "fait_attendu": true,
+      "erreur_connue": false,
+      "id": "T1",
+      "question": "Compare Re8# et Re7 : lequel est le meilleur ?",
+      "condition": "sans_xai"
+    },
+    {
+      "source": "repli local",
+      "accepte_par_validateurs": false,
+      "repli": true,
+      "raison_repli": "http_404",
+      "regles_rejetees": [],
+      "essais": 0,
+      "xai": {
+        "event": "coach.xai_context",
+        "request_id": null,
+        "status": "ok",
+        "facts": 4,
+        "lines": 2
+      },
+      "duree_s": 1.03,
+      "texte": "Comparaison des coups candidats.\n\nRe8# · mat en 1 pour les Blancs pour le point de vue des Blancs (profondeur 17).\n\nRe7 · -7,06 pour le point de vue des Blancs (profondeur 17).\n\nLes scores sont des estimations de recherches distinctes.\n\nRe8# donne échec et mat.\n\nFaits vérifiés\n• Rxe7 prend une pièce (tour) en e7.",
+      "fait_attendu": true,
+      "erreur_connue": false,
+      "id": "T1",
+      "question": "Compare Re8# et Re7 : lequel est le meilleur ?",
+      "condition": "avec_xai"
+    },
+    {
+      "source": "repli local",
+      "accepte_par_validateurs": false,
+      "repli": true,
+      "raison_repli": "http_404",
+      "regles_rejetees": [],
+      "essais": 0,
+      "xai": null,
+      "duree_s": 0.19,
+      "texte": "Après 1. Re7, Stockfish envisage d’abord Rxe7 pour les Noirs.\n\nRxe7 prend une pièce (tour) en e7.\n\nExemple de réponse et de suite · 1… Rxe7 2. Kf2.\n\nÉvaluation · -7,04 (point de vue des Blancs, profondeur 17).\n\nAprès Re7, la pièce déplacée attaque tour en a7, pion en f7.",
+      "fait_attendu": true,
+      "erreur_connue": false,
+      "id": "T1b",
+      "question": "Que se passe-t-il si je joue Re7 ?",
+      "condition": "sans_xai"
+    },
+    {
+      "source": "repli local",
+      "accepte_par_validateurs": false,
+      "repli": true,
+      "raison_repli": "http_404",
+      "regles_rejetees": [],
+      "essais": 0,
+      "xai": {
+        "event": "coach.xai_context",
+        "request_id": null,
+        "status": "ok",
+        "facts": 3,
+        "lines": 1
+      },
+      "duree_s": 0.17,
+      "texte": "Après 1. Re7, Stockfish envisage d’abord Rxe7 pour les Noirs.\n\nRxe7 prend une pièce (tour) en e7.\n\nExemple de réponse et de suite · 1… Rxe7 2. Kf2.\n\nÉvaluation · -7,06 (point de vue des Blancs, profondeur 17).\n\nAprès Re7, la pièce déplacée attaque tour en a7, pion en f7.",
+      "fait_attendu": true,
+      "erreur_connue": false,
+      "id": "T1b",
+      "question": "Que se passe-t-il si je joue Re7 ?",
+      "condition": "avec_xai"
+    }
+  ]
+}

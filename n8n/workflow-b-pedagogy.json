@@ -1,0 +1,10 @@
+{
+  "name": "LearnChess B - Pedagogical answer",
+  "nodes": [
+    {"parameters": {"httpMethod": "POST", "path": "learnchess/pedagogy", "responseMode": "responseNode", "options": {}}, "id": "pedagogy-webhook", "name": "Question webhook", "type": "n8n-nodes-base.webhook", "typeVersion": 2, "position": [0, 0], "webhookId": "learnchess-pedagogy"},
+    {"parameters": {"jsCode": "const incoming = $input.first().json;\nconst p = incoming.body ?? incoming;\nif (!p.request_id || !p.fen || !p.question) throw new Error('request identity and question required');\nconst q = p.question.toLowerCase();\nconst rag = /opening|ouverture|plan|strat[eé]g|finale|endgame|principe|concept|pourquoi/.test(q);\nconst mode = String(p.router_mode ?? p.provider ?? 'LOCAL').toUpperCase();\nconst provider = ['LOCAL','GEMINI','AUTO','FINETUNED'].includes(mode) ? mode : 'LOCAL';\nreturn [{json:{...p,classification:{needs_rag:rag,kind:rag?'educational':'position'},provider,status:'ready_for_model'}}];"}, "id": "pedagogy-classify", "name": "Classify and choose one route", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [240, 0]},
+    {"parameters": {"respondWith": "json", "responseBody": "={{ {request_id:$json.request_id,game_id:$json.game_id,fen:$json.fen,accepted:false,status:'queued',provider:$json.provider,needs_rag:$json.classification.needs_rag} }}", "options": {"responseCode": 202}}, "id": "pedagogy-queue", "name": "Asynchronous safe handoff", "type": "n8n-nodes-base.respondToWebhook", "typeVersion": 1.1, "position": [520, 0]}
+  ],
+  "connections": {"Question webhook": {"main": [[{"node": "Classify and choose one route", "type": "main", "index": 0}]]}, "Classify and choose one route": {"main": [[{"node": "Asynchronous safe handoff", "type": "main", "index": 0}]]}},
+  "active": false, "settings": {"executionOrder": "v1", "executionTimeout": 10}, "versionId": "learnchess-pedagogy-v1", "meta": {"templateCredsSetupCompleted": false}, "tags": []
+}

@@ -1,0 +1,10 @@
+{
+  "name": "LearnChess A - Fast deterministic facts",
+  "nodes": [
+    {"parameters": {"httpMethod": "POST", "path": "learnchess/facts", "responseMode": "responseNode", "options": {}}, "id": "facts-webhook", "name": "User or position webhook", "type": "n8n-nodes-base.webhook", "typeVersion": 2, "position": [0, 0], "webhookId": "learnchess-facts"},
+    {"parameters": {"jsCode": "const p = $json.body ?? $json;\nif (!p.request_id || !p.fen || !Number.isInteger(p.revision)) throw new Error('request_id, fen and integer revision required');\nif (p.fen.length > 160 || (p.question ?? '').length > 1000) throw new Error('payload limit exceeded');\nreturn [{json:{request_id:p.request_id,game_id:p.game_id ?? null,fen:p.fen,revision:p.revision,ply:p.ply ?? null,question:p.question ?? '',facts:p.facts ?? {},analysis:p.analysis ?? null,status:'facts_only'}}];"}, "id": "facts-validate", "name": "Validate and scope", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [240, 0]},
+    {"parameters": {"respondWith": "json", "responseBody": "={{ $json }}", "options": {"responseCode": 200}}, "id": "facts-response", "name": "Return verified facts", "type": "n8n-nodes-base.respondToWebhook", "typeVersion": 1.1, "position": [500, 0]}
+  ],
+  "connections": {"User or position webhook": {"main": [[{"node": "Validate and scope", "type": "main", "index": 0}]]}, "Validate and scope": {"main": [[{"node": "Return verified facts", "type": "main", "index": 0}]]}},
+  "active": false, "settings": {"executionOrder": "v1", "executionTimeout": 10}, "versionId": "learnchess-facts-v1", "meta": {"templateCredsSetupCompleted": false}, "tags": []
+}

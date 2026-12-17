@@ -1,0 +1,47 @@
+diff --git a/backend/fact_guard.py b/backend/fact_guard.py
+index c78eb68..cfd7eae 100644
+--- a/backend/fact_guard.py
++++ b/backend/fact_guard.py
+@@ -170,7 +170,10 @@ def validate_facts(text, board, evidence=None, *, general=False, history_known=T
+         forced = re.search(r'variante forcee|suite forcee|reponse forcee|seul coup|only move|forced line|forced reply|doit (?:se )?(?:deplacer|jouer|aller)|must (?:move|play)|ne peut que', statement)
+         if not forced:
+             continue
+-        named = tokens(paragraph)
++        # Only the moves named after the forcing words must be unique; the moves that
++        # set up the position ("Après c8=R, le seul coup est Ka6") need not be.
++        cut = re.search(r'seul(?:e)? (?:coup|r[ée]ponse)|only (?:move|reply)|forc[ée]|doi(?:t|vent)|must|ne peu(?:t|vent) que', paragraph, re.I)
++        named = tokens(paragraph[cut.start():]) if cut else tokens(paragraph)
+         destination = re.search(r'(?:sur|en|vers|to)\s+([a-h][1-8])', statement[forced.end():])
+         only = list(board.legal_moves)
+         supported = len(only) == 1 and (not named or board.san(only[0]) in named or only[0].uci() in named)
+diff --git a/backend/factual_validation.py b/backend/factual_validation.py
+index 911a6d5..8993c30 100644
+--- a/backend/factual_validation.py
++++ b/backend/factual_validation.py
+@@ -12,7 +12,7 @@ from .fact_guard import plain, validate_facts
+ 
+ 
+ ENTITY = (r"(?P<piece>cavalier|knight|fou|bishop|tour|rook|dame|queen|roi|king|pion|pawn)"
+-          r"\s+(?:(?P<color>blanc|noir|white|black)\s+)?(?:(?:en|sur|de|depuis|on|at)\s+)?(?P<origin>[a-h][1-8])")
++          r"\s+(?:(?P<color>blanc(?:he)?|noire?|white|black)\s+)?(?:(?:en|sur|de|depuis|on|at)\s+)?(?P<origin>[a-h][1-8])")
+ PRESENCE = re.compile(r"\b" + ENTITY)
+ RELATION = re.compile(ENTITY + r"\s+(?P<negation>ne\s+)?"
+                       r"(?P<verb>controler|attaquer|proteger|defendre|controle|surveille|attaque|vise|protege|defend|controls|attacks|defends)"
+@@ -53,7 +53,7 @@ def geometry(text, board, evidence, *, general):
+             if re.search(r"\b(?:si|imaginons|imagine|hypothese|if)\b[^.!?;]*$", prefix):
+                 continue
+             origin = chess.parse_square(match["origin"])
+-            color = None if match["color"] is None else match["color"] in ("blanc", "white")
++            color = None if match["color"] is None else match["color"].startswith(("blanc", "white"))
+             if not any((piece := position.piece_at(origin)) is not None
+                        and piece.piece_type == _piece_type(match["piece"])
+                        and (color is None or piece.color == color) for position in positions):
+@@ -85,7 +85,7 @@ def geometry(text, board, evidence, *, general):
+             empty = chess.Board.empty()
+             empty.set_piece_at(origin, chess.Piece(kind, chess.WHITE))
+             candidates = [empty]
+-        color = None if match["color"] is None else match["color"] in ("blanc", "white")
++        color = None if match["color"] is None else match["color"].startswith(("blanc", "white"))
+         for name in targets:
+             target = chess.parse_square(name)
+             expected = not bool(match["negation"] and match["negative"])

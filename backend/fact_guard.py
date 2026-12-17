@@ -6,7 +6,8 @@ from .response_validator import SelectionRejected, _normalized, _move_tokens
 
 
 def plain(text):
-    return re.sub(r'[`*_]', '', text).replace('−', '-')
+    # Typographic minus signs and dashes before a number are a minus ("‑7,06", "–5,11").
+    return re.sub(r'(?<![\w½])[\u2010-\u2014\u2212](?=\d)', '-', re.sub(r'[`*_]', '', text))
 
 
 def reject(rule, fragment):
@@ -137,56 +138,114 @@ def validate_facts(text, board, evidence=None, *, general=False, history_known=T
         local = normal[max(0,match.start()-180):match.end()+160]
         if not re.search(r'bilan|materiel|material|gagn|gain|recuper|wins?|los[es]|perd', local):
             continue
-        if re.search(r'ecart|evaluation|score|point de vue|centipion', local) and not re.search(r'bilan materiel|gain materiel|material balance', local):
+        # Sign and beneficiary come from the clause of the number only: "Re7 perd la tour"
+        # in the previous sentence must not flip "5 points en faveur des Noirs".
+        begin = max([normal.rfind(mark, 0, match.start()) for mark in '.!?\n|;'] + [-1]) + 1
+        ends = [i for i in (normal.find(mark, match.end()) for mark in '.!?\n|;') if i != -1]
+        clause = normal[begin:min(ends) if ends else len(normal)]
+        # "un avantage décisif (≈ 7 pions)" is an evaluation; "un avantage matériel de 9 points" is not.
+        if re.search(r'ecart|evaluation|score|point de vue|centipion|avantage(?! materiel)|advantage(?! in material)', clause) and not re.search(r'bilan materiel|gain materiel|material balance', clause):
             continue
+        if match[2].startswith(('pion', 'pawn')) and (
+                re.search(r'[+-]\s*$', normal[max(0, match.start()-3):match.start()]) or re.search(r'[.,]\d', match[1])):
+            continue  # "-7 pions", "8,7 pions": an evaluation in pawns, not a pawn count
         value = words.get(match[1])
         if value is None:
             value = float(match[1].replace(',', '.'))
-        if re.search(r'deficit|perte|perdu|perd|loss|lose', local):
+        white = bool(re.search(r'en faveur des blancs|pour les blancs|blancs (?:gagn|recuper)|white', clause))
+        black = bool(re.search(r'en faveur des noirs|pour les noirs|noirs (?:gagn|recuper)|black', clause))
+        if re.search(r'deficit|perte|perdu|perd|loss|lose', clause) and not re.search(r'en faveur des', clause):
             value = -abs(value)
-        white = bool(re.search(r'en faveur des blancs|pour les blancs|blancs (?:gagn|recuper)|white', local))
-        black = bool(re.search(r'en faveur des noirs|pour les noirs|noirs (?:gagn|recuper)|black', local))
-        candidates = explicit or [(start,line) for start,line in verified if line]
+        # A number may describe a line written in the answer or a verified evidence line.
+        candidates = explicit + [(start,line) for start,line in verified if line]
         deltas = []
         for start, line in candidates:
             end = start.copy()
             for move in line:
                 end.push(move)
+            options = [material(end)-material(start)]
             if match[2].startswith(('pion','pawn')):
-                delta = (len(end.pieces(chess.PAWN, chess.WHITE))-len(start.pieces(chess.PAWN, chess.WHITE))
-                         -len(end.pieces(chess.PAWN, chess.BLACK))+len(start.pieces(chess.PAWN, chess.BLACK)))
-            else:
-                delta = material(end)-material(start)
-            deltas.append(delta if white and not black else -delta if black and not white else delta*(1 if board.turn else -1))
+                # "5 pions" can count pawns or give a piece's value in pawns ("une tour (5 pions)").
+                options.append(len(end.pieces(chess.PAWN, chess.WHITE))-len(start.pieces(chess.PAWN, chess.WHITE))
+                               -len(end.pieces(chess.PAWN, chess.BLACK))+len(start.pieces(chess.PAWN, chess.BLACK)))
+            for delta in options:
+                deltas.append(delta if white and not black else -delta if black and not white else delta*(1 if board.turn else -1))
         if not candidates or not any(abs(delta-value)<.01 for delta in deltas):
             reject('fact_material_change', clean[max(0,match.start()-180):match.end()+160])
 
     # A PV is not a forced line. Specific 'must play' claims require a unique
     # legal response in the verified position before the named move.
-    for paragraph in clean.split('\n'):
+    paragraphs = clean.split('\n')
+    for index, paragraph in enumerate(paragraphs):
         statement = _normalized(paragraph)
-        if re.search(r'pas force|pas impose|pas oblig|not forced|not mandatory|ne prouve pas|ne signifie pas', statement):
+        if re.search(r'pas force|pas impose|pas oblig|not forced|not mandatory|ne prouve pas|ne signifie pas'
+                     r'|pas de (?:suite|variante|reponse) forcee|aucune? (?:suite|variante|reponse) forcee'
+                     r'|(?:suite|variante|reponse) forcee\W+aucune', statement):
             continue
-        forced = re.search(r'variante forcee|suite forcee|reponse forcee|seul coup|only move|forced line|forced reply|doit (?:se )?(?:deplacer|jouer|aller)|must (?:move|play)|ne peut que', statement)
-        if not forced:
+        # "le seul coup qui gagne", "seul coup gagnant": a judgement on quality, checked as a
+        # best-move or result claim elsewhere, not a claim that only one legal move exists.
+        statement = re.sub(r"seul coup (?:qui|gagnant|a |pour |capable|permettant|conservant)", "coup qualifie ", statement)
+        forcing = r'variante forcee|suite forcee|ligne forcee|reponse forcee|seul coup|seule reponse|only move|only reply|forced line|forced reply|doi(?:t|vent) (?:se )?(?:deplacer|jouer|aller)|must (?:move|play)|ne peu(?:t|vent) que'
+        if not re.search(forcing, statement):
             continue
-        named = tokens(paragraph)
-        destination = re.search(r'(?:sur|en|vers|to)\s+([a-h][1-8])', statement[forced.end():])
+        if not tokens(paragraph) and len(paragraph.strip()) < 80:
+            # A heading such as "2. La réponse forcée des Noirs" names its moves in what follows.
+            found = False
+            for following in paragraphs[index + 1:index + 8]:
+                if found and following.strip() and not tokens(following):
+                    break  # a quoted line ends at the first paragraph without moves
+                paragraph += ' ' + following
+                found = found or bool(tokens(following))
+                if found and not re.search(r'variante forcee|suite forcee|ligne forcee|forced line', statement):
+                    break
+            statement = re.sub(r"seul coup (?:qui|gagnant|a |pour |capable|permettant|conservant)", "coup qualifie ",
+                               _normalized(paragraph))
+        forced = list(re.finditer(forcing, statement))[-1]  # the last forcing words govern
+        after_tokens = tokens(paragraph[forced.start():])  # same offsets: only accents are removed
+        before_tokens = tokens(paragraph[:forced.start()])
+        whole_line = re.search(r'variante forcee|suite forcee|ligne forcee|forced line', forced[0])
+        destination = re.match(r'\W*(?:\w+\W+){0,3}?(?:sur|en|vers|to)\s+([a-h][1-8])', statement[forced.end():])
+        if whole_line:
+            # A forced line: every reply by the defending side must be its only legal move.
+            named = after_tokens
+        elif destination and not re.match(r'[^a-h]{0,20}[KQRBNCFTD]?[a-h]?[1-8]?x?[a-h][1-8]', statement[forced.end():destination.start(1)]):
+            named = []  # "doit aller en a6"
+        else:
+            # Only the move named right after the forcing words must be unique; the moves that set
+            # up the position ("Après c8=R, le seul coup est Ka6") need not be.
+            named = after_tokens[:1] or before_tokens[-1:]  # "Rxe8 est le seul coup légal"
+        # "1. c8=R Ka6 (seul coup légal) 2. Ra8#": the remark qualifies the move before it.
+        aside = re.search(r'(\S+)\s*\((?:le |la |c.est le |c.est la )?(?:seul(?:e)? (?:coup|r[ée]ponse)|only (?:move|reply))[^)]*\)', paragraph, re.I)
+        if aside and tokens(aside[1]):
+            named, whole_line = tokens(aside[1]), None
         only = list(board.legal_moves)
-        supported = len(only) == 1 and (not named or board.san(only[0]) in named or only[0].uci() in named)
-        if supported:
-            continue
-        for start, line in [*verified, *explicit]:
+        supported = not whole_line and len(only) == 1 and (not named or board.san(only[0]) in named or only[0].uci() in named)
+        for start, line in [] if supported else [*verified, *explicit]:
             replay = start.copy()
+            sans = []
             for move in line:
-                san = replay.san(move)
-                if (san in named or move.uci() in named or destination and chess.square_name(move.to_square)==destination[1]):
-                    if replay.legal_moves.count() == 1:
-                        supported = True
-                    else:
-                        supported = False
-                        break
+                sans.append((replay.san(move), move.uci(), replay.legal_moves.count(), chess.square_name(move.to_square)))
                 replay.push(move)
+            if whole_line:
+                keys = [token.rstrip('+#') for token in named]
+                for offset in range(len(sans)):
+                    window = sans[offset:offset + len(keys)]
+                    if len(keys) >= 2 and len(window) == len(keys) and all(
+                            key in (san.rstrip('+#'), uci) for key, (san, uci, _, _) in zip(keys, window)):
+                        # Replies are the 2nd, 4th... moves of the quoted line.
+                        supported = all(count == 1 for _, _, count, _ in window[1::2])
+                        break
+            elif not named and not destination:
+                # "La seule réponse légale est la capture de la tour": the reply of a verified line.
+                if len(sans) >= 2 and sans[1][2] == 1 and (
+                        not re.search(r'captur|prend', statement) or 'x' in sans[1][0]):
+                    supported = True
+            else:
+                for san, uci, count, square in sans:
+                    if (san in named or uci in named or san.rstrip('+#') in named
+                            or not named and destination and square == destination[1]):
+                        supported = count == 1
+                        break
             if supported:
                 break
         if not supported:

@@ -1,4 +1,4 @@
-const names = { local: "Analyse locale", ollama: "Ollama", openrouter: "NVIDIA via OpenRouter" };
+const names = { local: "Analyse locale", ollama: "Ollama", openrouter: "OpenRouter", gemini: "Gemini" };
 
 export function providerLabel(data) {
   const requested = names[data.provider_requested];

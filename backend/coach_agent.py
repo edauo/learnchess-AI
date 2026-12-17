@@ -15,7 +15,7 @@ from rag.retriever import attribution
 from .chess_analysis import color_name, move_line
 from .coach_diagnostics import event
 from .coach_tools import TOOLS, CoachTools, ToolError, native_tools
-from .llm_service import COACH_SYSTEM, CONTEXT_SECURITY, LLMUnavailable, complete, conversation_context
+from .llm_service import DEFAULT_OPENROUTER_MODEL, COACH_SYSTEM, CONTEXT_SECURITY, LLMUnavailable, complete, conversation_context
 from .response_validator import SelectionRejected, validate_position_answer
 
 
@@ -38,11 +38,13 @@ class Capabilities:
         self.lock = asyncio.Lock()
 
     async def native(self, provider):
+        if provider == "gemini":
+            return False
         if provider == "ollama":
             model = os.getenv("OLLAMA_MODEL", "qwen2.5:3b").strip()
             endpoint = os.getenv("OLLAMA_URL", "http://127.0.0.1:11434").strip().rstrip("/")
         else:
-            model = os.getenv("OPENROUTER_MODEL", "nvidia/nemotron-3.5-lightning:free").strip()
+            model = os.getenv("OPENROUTER_MODEL", DEFAULT_OPENROUTER_MODEL).strip()
             endpoint = "https://openrouter.ai/api/v1/models/"
             if not os.getenv("OPENROUTER_API_KEY", "").strip():
                 return False

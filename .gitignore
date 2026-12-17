@@ -14,3 +14,6 @@ __pycache__/
 **/.pytest_cache/
 /benchmark_engines/engines/
 /benchmark_engines/downloads/
+
+# Sauvegardes locales de l'intégration XAI
+/integration_xai/originaux/

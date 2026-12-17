@@ -13,7 +13,7 @@ def error_category(reason):
         return "network"
     if reason.startswith("http_") or reason == "ollama_model_missing":
         return "http"
-    if reason in ("invalid_provider_config", "openrouter_key_missing"):
+    if reason in ("invalid_provider_config", "openrouter_key_missing", "gemini_key_missing"):
         return "configuration"
     if reason.startswith(("model_content", "response_envelope")):
         return "response"
@@ -24,7 +24,7 @@ def error_category(reason):
 
 
 def provider_error(provider, reason):
-    label = "Ollama" if provider == "ollama" else "NVIDIA via OpenRouter"
+    label = {"ollama": "Ollama", "openrouter": "OpenRouter", "gemini": "Gemini"}.get(provider, "Coach")
     if reason == "agent_deadline":
         return "Le budget de planification est épuisé : aucune explication rédigée par le modèle n’a pu être validée. Vous pouvez réessayer."
     if error_category(reason) == "validation":
@@ -33,12 +33,14 @@ def provider_error(provider, reason):
         return f"{label} a répondu, mais le format de sa réponse est inexploitable. Vous pouvez réessayer."
     if reason == "openrouter_key_missing":
         return "La clé OpenRouter manque. Renseignez OPENROUTER_API_KEY dans le fichier .env de test et redémarrez le serveur."
+    if reason == "gemini_key_missing":
+        return "Renseignez GEMINI_API_KEY et GEMINI_MODEL, puis redémarrez le serveur."
     if reason == "ollama_model_missing":
         return "Le modèle Ollama configuré est introuvable. Vérifiez ollama list et la valeur de OLLAMA_MODEL."
     if reason == "ConnectError":
         if provider == "ollama":
             return "Impossible de joindre Ollama. Démarrez son serveur et vérifiez OLLAMA_URL."
-        return "Impossible de joindre OpenRouter. Vérifiez la connexion réseau du serveur."
+        return f"Impossible de joindre {label}. Vérifiez la connexion réseau du serveur."
     if error_category(reason) == "timeout":
         return f"{label} a dépassé le délai d’attente. Vous pouvez réessayer."
     if reason == "invalid_provider_config":
@@ -58,10 +60,10 @@ def provider_error(provider, reason):
 def public_answer(answer, requested):
     source = answer["source"]
     failed = source == "repli local"
-    used = source if source in ("ollama", "openrouter") else "local" if source == "local" else None
+    used = source if source in ("ollama", "openrouter", "gemini") else "local" if source == "local" else None
     result = {
         "provider_requested": requested, "provider_called": provider_called.get(),
-        "provider_used": used, "model": model_used.get() if used in ("ollama", "openrouter") else None,
+        "provider_used": used, "model": model_used.get() if used in ("ollama", "openrouter", "gemini") else None,
         "status": "provider_error" if failed else "analysis_error" if used is None else "ok",
     }
     if failed:

@@ -12,7 +12,7 @@ from .fact_guard import plain, validate_facts
 
 
 ENTITY = (r"(?P<piece>cavalier|knight|fou|bishop|tour|rook|dame|queen|roi|king|pion|pawn)"
-          r"\s+(?:(?P<color>blanc|noir|white|black)\s+)?(?:(?:en|sur|de|depuis|on|at)\s+)?(?P<origin>[a-h][1-8])")
+          r"\s+(?:(?P<color>blanc(?:he)?|noire?|white|black)\s+)?(?:(?:en|sur|de|depuis|on|at)\s+)?(?P<origin>[a-h][1-8])")
 PRESENCE = re.compile(r"\b" + ENTITY)
 RELATION = re.compile(ENTITY + r"\s+(?P<negation>ne\s+)?"
                       r"(?P<verb>controler|attaquer|proteger|defendre|controle|surveille|attaque|vise|protege|defend|controls|attacks|defends)"
@@ -53,7 +53,7 @@ def geometry(text, board, evidence, *, general):
             if re.search(r"\b(?:si|imaginons|imagine|hypothese|if)\b[^.!?;]*$", prefix):
                 continue
             origin = chess.parse_square(match["origin"])
-            color = None if match["color"] is None else match["color"] in ("blanc", "white")
+            color = None if match["color"] is None else match["color"].startswith(("blanc", "white"))
             if not any((piece := position.piece_at(origin)) is not None
                        and piece.piece_type == _piece_type(match["piece"])
                        and (color is None or piece.color == color) for position in positions):
@@ -85,7 +85,7 @@ def geometry(text, board, evidence, *, general):
             empty = chess.Board.empty()
             empty.set_piece_at(origin, chess.Piece(kind, chess.WHITE))
             candidates = [empty]
-        color = None if match["color"] is None else match["color"] in ("blanc", "white")
+        color = None if match["color"] is None else match["color"].startswith(("blanc", "white"))
         for name in targets:
             target = chess.parse_square(name)
             expected = not bool(match["negation"] and match["negative"])

@@ -3,6 +3,7 @@ import os
 import sqlite3
 from contextlib import asynccontextmanager
 from pathlib import Path
+from time import perf_counter
 from typing import Annotated, Literal
 from uuid import uuid4
 
@@ -27,6 +28,8 @@ from .conversational_coach import respond as converse, scoped_history, Conversat
 from .game_routes import new_proposal_key, router as games_router
 from .game_store import GameError, GameStore, MAX_PLIES
 from .stockfish_service import EngineUnavailable, Stockfish, StockfishOpponent, engine_path
+from .position_context import build_context
+from .n8n_client import N8nUnavailable, configured as n8n_configured, dispatch, dispatch_background
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -80,6 +83,7 @@ def create_app(engine=None, *, performance=None, games=None, opponent=None, agen
         )
         app.state.opponent = opponent if opponent is not None else StockfishOpponent(engine_path())
         app.state.proposal_key = new_proposal_key()
+        app.state.n8n_jobs = {}
         app.state.annotation_settings = annotation_settings(
             os.getenv("MOVE_ANNOTATION_DEPTH", "15"), os.getenv("MOVE_ANNOTATION_THRESHOLDS", ""),
         )
@@ -196,6 +200,12 @@ def create_app(engine=None, *, performance=None, games=None, opponent=None, agen
 
     @app.post("/api/coach")
     async def ask(data: CoachRequest, request: Request):
+        started = perf_counter()
+        use_default = data.provider == "default"
+        if use_default:
+            configured_provider = os.getenv("LLM_PROVIDER", "openrouter").strip().lower()
+            provider = configured_provider if configured_provider in ("openrouter", "ollama", "local") else "openrouter"
+            data = data.model_copy(update={"provider": provider})
         trace = request_id.set(uuid4().hex)
         model_token = model_used.set(None)
         provider_token = provider_called.set(None)
@@ -251,6 +261,42 @@ def create_app(engine=None, *, performance=None, games=None, opponent=None, agen
                 return public_answer(answer, data.provider)
 
             async def answer_request():
+                if not use_default and data.provider != "gemini" and n8n_configured():
+                    previous = None
+                    last_move = board.peek().uci() if board.move_stack else None
+                    if last_move:
+                        previous = board.copy()
+                        previous.pop()
+                    cached_analysis = None
+                    try:
+                        cached_analysis = await app.state.engine.analyse_multi(board, count=3)
+                    except EngineUnavailable:
+                        pass
+                    structured = build_context(board, data.question.strip(), previous, last_move, cached_analysis)
+                    request_key = uuid4().hex
+                    envelope = {"request_id": request_key, "game_id": data.game_id, "fen": board.fen(),
+                                "revision": data.revision, "ply": data.ply, "question": data.question.strip(),
+                                "provider": data.provider, "mode": data.mode, **structured}
+                    try:
+                        quick = await dispatch("facts", envelope)
+                        if quick.get("request_id", request_key) != request_key or quick.get("fen", board.fen()) != board.fen():
+                            raise N8nUnavailable("stale facts response")
+                        educational = await dispatch("pedagogy", {**envelope, "deterministic_facts": quick})
+                        if educational.get("accepted") is False:
+                            event("n8n.workflow", workflow="pedagogy", outcome="queued_async",
+                                  request_id=request_key, game_id=data.game_id, revision=data.revision)
+                            # The installed prototype has no callback/result channel yet.
+                            # Continue with the established synchronous coach.
+                            raise N8nUnavailable("asynchronous result channel is not configured")
+                        if educational.get("request_id", request_key) != request_key or educational.get("fen", board.fen()) != board.fen():
+                            raise N8nUnavailable("stale pedagogy response")
+                        text = educational.get("text")
+                        if isinstance(text, str) and text.strip():
+                            return checked_public({"text": text.strip(), "source": educational.get("source", "n8n"),
+                                                   "status": "ok", "references": educational.get("references", []),
+                                                   "_evidence": {}})
+                    except N8nUnavailable:
+                        pass
                 if data.coach_mode == "hybrid" and data.conversation_id:
                     answer = await hybrid_respond(data, board, app.state.engine, baseline=baseline_request,
                                                   history=history, player=context.get("player"))
@@ -258,7 +304,9 @@ def create_app(engine=None, *, performance=None, games=None, opponent=None, agen
                 return checked_public(await baseline_request())
 
             answer = await active_coach(request, answer_request())
-            event("coach.result", source=answer["source"], status=answer["status"])
+            latency_ms = round((perf_counter() - started) * 1000)
+            event("coach.result", source=answer["source"], status=answer["status"], duration_ms=latency_ms)
+            answer["latency_ms"] = latency_ms
             return {"revision": data.revision, "fen": board.fen(), "game_id": data.game_id, "ply": data.ply,
                     "solution_hidden": guided_mode(normalized(data.question), data.mode), **answer}
         finally:
@@ -282,6 +330,7 @@ class MoveRequest(Position):
 
 class AnalysisRequest(Position):
     hide_solution: bool = False
+    game_id: str | None = Field(default=None, max_length=32)
 
 
 class AnnotationRequest(MoveRequest):
@@ -307,7 +356,7 @@ class CoachRequest(Position):
     conversation_id: str | None = Field(default=None, min_length=1, max_length=100, pattern=r"^[a-zA-Z0-9_-]+$")
     question: str = Field(min_length=1, max_length=1000, pattern=r"\S")
     mode: Literal["auto", "guided", "direct"] = "auto"
-    provider: Literal["local", "ollama", "openrouter"] = "local"
+    provider: Literal["local", "ollama", "openrouter", "gemini", "default"] = "local"
     hint: int = Field(default=1, ge=1, le=3)
     followup: str = Field(default="", max_length=1000)
     history: list[DialogueTurn] = Field(default_factory=list, max_length=12)

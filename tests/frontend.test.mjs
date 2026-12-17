@@ -24,7 +24,7 @@ test("une réponse du coach reste liée à la partie et au demi-coup consultés"
 });
 test("affiche séparément le fournisseur demandé, utilisé et le modèle déclaré", () => {
   assert.equal(providerLabel({ provider_requested: "openrouter", provider_used: "openrouter",
-    model: "nvidia/nemotron", status: "ok" }), "NVIDIA via OpenRouter · nvidia/nemotron");
+    model: "nvidia/nemotron", status: "ok" }), "OpenRouter · nvidia/nemotron");
   assert.equal(providerLabel({ provider_requested: "ollama", provider_used: null,
     status: "provider_error" }), "Ollama · Échec");
   assert.equal(providerLabel({ provider_requested: "ollama", provider_used: "local",
@@ -34,7 +34,7 @@ test("affiche séparément le fournisseur demandé, utilisé et le modèle décl
 test("une réponse contrôlée partiellement n'est pas affichée comme entièrement validée", () => {
   assert.equal(providerLabel({ provider_requested: "openrouter", provider_used: "openrouter",
     model: "nvidia/test", status: "ok", validation: { complete: false } }),
-  "NVIDIA via OpenRouter · nvidia/test · Vérification factuelle partielle");
+  "OpenRouter · nvidia/test · Vérification factuelle partielle");
 });
 
 test("rejette une ancienne analyse même après retour au même FEN", () => {

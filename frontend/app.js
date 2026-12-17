@@ -597,7 +597,8 @@ async function sendCoach(query, context, label, generic) {
         coachHidesSolution = Boolean(data.solution_hidden);
         refreshSolutionVisibility();
       }
-      const message = appendMessage("assistant", data.text, label + " · " + providerLabel(data));
+      const elapsed = Number.isFinite(data.latency_ms) ? ` · ${data.latency_ms} ms` : "";
+      const message = appendMessage("assistant", data.text, label + " · " + providerLabel(data) + elapsed);
       message.title = context.fen;
       if (data.status === "provider_error") {
         const actions = document.createElement("div");

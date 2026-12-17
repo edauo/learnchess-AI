@@ -20,6 +20,7 @@ from .response_validator import (
 )
 from .stockfish_service import EngineUnavailable
 from .targeted_analysis import candidate_effect, plan, short_line, weakness
+from .xai_context import verified_facts
 
 DIRECT = re.compile(
     r"(?:donne|dis|montre|explique|je veux|quelle est|quel est).{0,45}"
@@ -102,6 +103,7 @@ async def position_response(board, question, provider, fallback, *, evidence=Non
         for _ in recent:
             start.pop()
         evidence.line(start, recent, "played_history")
+    xai_facts = verified_facts(source, question, candidates, evidence) if not guided else None
     if guided:
         # No solution-bearing line, candidate, recent moves, previous answer or
         # annotated RAG example goes into this call.
@@ -125,6 +127,8 @@ async def position_response(board, question, provider, fallback, *, evidence=Non
                 for key, row in rows.items() if row["kind"] != "played_history"
             ][:10],
         }
+        if xai_facts:
+            context["faits_verifies_xai"] = xai_facts
         passages = ([row for row in await references(question, hint=followup) if "fen" not in row][:2]
                     if kind not in ("board", "position", "board_followup") else ())
     repair = None

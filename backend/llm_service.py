@@ -1,3 +1,4 @@
+import asyncio
 import json
 import math
 import os
@@ -10,6 +11,11 @@ import httpx
 from .coach_diagnostics import event
 from .provider_status import model_used, provider_called, error_category
 from rag.retriever import prompt_context
+
+
+DEFAULT_OPENROUTER_MODEL = "meta/muse-ember-1.1:free"
+OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
 
 
 class LLMUnavailable(RuntimeError):
@@ -35,8 +41,16 @@ COACH_SYSTEM = (
     "cela est pertinent. Distingue les faits vérifiés de tes interprétations et ne présente jamais une "
     "analyse non effectuée comme un résultat de Stockfish. Réponds naturellement à l’utilisateur, "
     "en choisissant librement ton style, ton niveau de détail et la structure de tes explications. "
-    "Tu n’as aucun format de réponse obligatoire."
+    "Tu peux choisir la structure de ta réponse."
 )
+
+VERIFIED_POSITION_SYSTEM = (
+    "Pour la position affichée, fonde chaque affirmation sur les faits vérifiés transmis par le serveur. "
+    "Utilise uniquement les coups et variantes fournis pour cette position. Une variante est conditionnelle "
+    "et ne décrit pas ce qui est déjà arrivé. N’invente ni menace, ni capture, ni échec, ni évaluation. "
+    "Conserve le camp et le point de vue des scores. Si une information manque, indique ce qui reste à vérifier."
+)
+
 
 # Functional boundaries apply to both adapters and do not prescribe prose.
 CONTEXT_SECURITY = (
@@ -123,6 +137,7 @@ def generation_settings():
 
 
 async def complete(provider, messages, schema, *, task, tools=None):
+    messages = [*messages[:1], {"role": "system", "content": VERIFIED_POSITION_SYSTEM}, *messages[1:]]
     headers = {}
     temperature, token_budget = generation_settings()
     if task in ("hybrid_specialist", "direct_candidate"):
@@ -143,18 +158,29 @@ async def complete(provider, messages, schema, *, task, tools=None):
             "think": False,
             "options": {"temperature": temperature, "num_predict": token_budget, "num_ctx": 8192},
         }
-    else:
+    elif provider == "openrouter":
         key = os.getenv("OPENROUTER_API_KEY", "").strip()
         if not key:
             event("llm.call", provider_called=None, outcome="skipped", reason="openrouter_key_missing",
                   response_received=False, duration_ms=None)
             raise LLMUnavailable("Clé OpenRouter absente.", reason="openrouter_key_missing")
-        url = "https://openrouter.ai/api/v1/chat/completions"
+        url = OPENROUTER_URL
         headers["Authorization"] = f"Bearer {key}"
         payload = {
-            "model": os.getenv("OPENROUTER_MODEL", "nvidia/nemotron-3.5-lightning:free"),
+            "model": os.getenv("OPENROUTER_MODEL", DEFAULT_OPENROUTER_MODEL),
             "max_tokens": token_budget, "temperature": temperature,
+            "provider": {"max_price": {"prompt": 0, "completion": 0}},
         }
+    elif provider == "gemini":
+        key = os.getenv("GEMINI_API_KEY", "").strip()
+        if not key:
+            raise LLMUnavailable("Clé Gemini absente.", reason="gemini_key_missing")
+        url = GEMINI_URL
+        headers["Authorization"] = f"Bearer {key}"
+        payload = {"model": os.getenv("GEMINI_MODEL", ""),
+                   "max_tokens": token_budget, "temperature": temperature}
+    else:
+        raise LLMUnavailable("Fournisseur inconnu.", reason="invalid_provider_config")
     if schema is not None:
         if provider == "ollama":
             payload["format"] = schema
@@ -171,12 +197,15 @@ async def complete(provider, messages, schema, *, task, tools=None):
         if tools:
             payload["tools"] = tools
         if tools and provider == "openrouter":
-            payload["provider"] = {"require_parameters": True}
+            payload["provider"]["require_parameters"] = True
     try:
-        timeout = float(os.getenv("OLLAMA_TIMEOUT_SECONDS" if provider == "ollama" else
-                                  "OPENROUTER_TIMEOUT_SECONDS", "25"))
+        timeout = float(os.getenv(f"{provider.upper()}_TIMEOUT_SECONDS", "25"))
         endpoint = urlsplit(url)
         endpoint_port = endpoint.port
+        if provider == "openrouter" and (not payload["model"].endswith(":free")
+                or os.getenv("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1").strip().rstrip("/")
+                != "https://openrouter.ai/api/v1"):
+            raise ValueError
         if (not math.isfinite(timeout) or timeout <= 0 or not payload["model"]
                 or endpoint.scheme not in ("http", "https") or not endpoint.hostname):
             raise ValueError
@@ -195,13 +224,13 @@ async def complete(provider, messages, schema, *, task, tools=None):
     event("llm.attempt", provider_called=provider, timeout_seconds=timeout,
           model_requested=safe_model_name(payload["model"]),
           endpoint_host=endpoint.hostname if endpoint.hostname in ("127.0.0.1", "localhost", "::1") else "configured_remote",
-          endpoint_port=endpoint_port, endpoint_path="/api/chat" if provider == "ollama" else "/api/v1/chat/completions",
+          endpoint_port=endpoint_port, endpoint_path=endpoint.path,
           trust_env=provider != "ollama",
           task=task,
           output_format="native_tools" if tools is not None else
           "text" if schema is None else "json_schema" if provider == "ollama" else "json_object")
     try:
-        async with httpx.AsyncClient(timeout=timeout, trust_env=provider != "ollama") as client:
+        async with asyncio.timeout(timeout), httpx.AsyncClient(timeout=timeout, trust_env=provider != "ollama") as client:
             response = await client.post(url, headers=headers, json=payload)
             response_received = True
             status = response.status_code
@@ -252,7 +281,7 @@ async def complete(provider, messages, schema, *, task, tools=None):
                 parsed = content
             else:
                 parsed = {"answer": content, **({"kind": "general"} if task == "general" else {})}
-    except (httpx.HTTPError, httpx.InvalidURL, ValueError, KeyError, IndexError, TypeError, AttributeError) as error:
+    except (httpx.HTTPError, httpx.InvalidURL, TimeoutError, ValueError, KeyError, IndexError, TypeError, AttributeError) as error:
         if isinstance(error, httpx.HTTPStatusError):
             reason = f"http_{status}"
             if provider == "ollama" and status == 404:
@@ -265,7 +294,7 @@ async def complete(provider, messages, schema, *, task, tools=None):
                     pass
         elif isinstance(error, (httpx.InvalidURL, httpx.UnsupportedProtocol)):
             reason = "invalid_provider_config"
-        elif isinstance(error, httpx.HTTPError):
+        elif isinstance(error, (httpx.HTTPError, TimeoutError)):
             reason = type(error).__name__
         elif stage == "model_content_json" and not content_received:
             reason = "model_content_empty_or_wrong_type"
@@ -276,7 +305,7 @@ async def complete(provider, messages, schema, *, task, tools=None):
               error_type=type(error).__name__, http_status=status, response_received=response_received,
               model_content_received=content_received, finish_reason=finish_reason,
               duration_ms=round((perf_counter() - started) * 1000), generation_ms=generation_ms)
-        raise LLMUnavailable("Le fournisseur n’a pas fourni de réponse JSON exploitable.", reason=reason) from error
+        raise LLMUnavailable("Le fournisseur n’a pas fourni de réponse exploitable.", reason=reason) from None
     reported_model = data.get("model")
     model_used.set(safe_model_name(reported_model))
     event("llm.call", provider_called=provider, outcome="success", http_status=status,
